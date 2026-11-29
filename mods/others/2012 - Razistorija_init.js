@@ -30,7 +30,7 @@ campaignTrail_temp.election_json = [
         "fields": {
             "year": 2016,
             "display_year": "2012 - Razistorija",
-            "summary": "<b>The Amerikkklan-backed Milošević Regime crawls posthumously into its 26th year,</b> and there is a sacred, terrible smell in the air. -- What is it? Is it the gentle, boreal tundra of the Nordic countries, with its life-affirming fixtures of welfare & paid paternity leave, promising nothing less than to freeze over all the sick, unpleasant thoughts of humanity? Is it the iron smell of German rationality & efficiency, the scent of the sun scorching miles of blacktop Autobahn? Rose-scented French humanism? Is it the frantic, unknowable, terrifying relay of international commerce, modernity?<br><br>Your heart is sick. You clutch your head, and press down. Humans weren't meant to withstand this. The summer of '89 lives inside of your head, all of its detail frozen in eternity. Like a museum exhibit. An expo dedicated to a lost future. When you close your eyes and envision the streaks of sunlight striking through your childhood apartment bloc, visuals fading into blind paths between points; by the time the smell of Đurđevak fills your nostrils, then you know.<br><br>Finally: There is no going back.",
+            "summary": "<span style='line-height: 1.44em;'><b>The Amerikkklan-backed Milošević Regime crawls posthumously into its 26th year,</b> and there is a sacred, terrible smell in the air. -- What is it? Is it the gentle, boreal tundra of the Nordic countries, with its life-affirming fixtures of welfare & paid paternity leave, promising nothing less than to freeze over all the sick, unpleasant thoughts of humanity? Is it the iron smell of German rationality & efficiency, the scent of the sun scorching miles of blacktop Autobahn? Rose-scented French humanism? Is it the frantic, unknowable, terrifying relay of international commerce, modernity?<br><br>Your heart is sick. You clutch your head, and press down. Humans weren't meant to withstand this. The summer of '89 lives inside of your head, all of its detail frozen in eternity. Like a museum exhibit. An expo dedicated to a lost future. When you close your eyes and envision the streaks of sunlight striking through your childhood apartment bloc, visuals fading into blind paths between points; by the time the smell of Đurđevak fills your nostrils, then you know.<br><br>Finally: There is no going back.</span>",
             "image_url": "https://file.garden/YfskK7H8Sw3Gtah5/KALAJICSMILE.png",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://file.garden/YfskK7H8Sw3Gtah5/SAINTSLOBA.gif",
@@ -46,7 +46,7 @@ document.body.style.cursor = "url('https://file.garden/YfskK7H8Sw3Gtah5/vistared
 
 const innerWindow = document.getElementById("inner_window_1");
 if (innerWindow && innerWindow.children.length > 1) {
-    innerWindow.children[0].textContent = "";     
+    innerWindow.children[0].textContent = "";
     innerWindow.children[1].innerHTML = `<div class="image-animated2"></div>`;
 }
 
@@ -373,9 +373,9 @@ const css = `
 		font-size: 12px;
 		margin-bottom: -1.8em;
 		color: #fff8f8;
-		border-color: #171717;  
-		border-width: 1px;  
-		border-style: solid;  
+		border-color: #171717;
+		border-width: 1px;
+		border-style: solid;
 		display: block;
 		background-color: #040404;
     }
@@ -396,9 +396,9 @@ const css = `
 		font-size: 12px;
 		margin-bottom: -1.8em;
 		color: #fff8f8;
-		border-color: #171717;  
-		border-width: 1px;  
-		border-style: solid;  
+		border-color: #171717;
+		border-width: 1px;
+		border-style: solid;
 		display: block;
 		opacity: 1;
 		background-image: url("https://file.garden/YfskK7H8Sw3Gtah5/gradient.png");
@@ -940,7 +940,7 @@ const css = `
 	.overlay_window p {
 	  padding: 0 1em;
 	}
-	
+
 	.popup-container {
 		position: relative;
 	}
@@ -960,7 +960,7 @@ const css = `
 		padding-left: 1em;
 		padding-right: 1em;
 	}
-	
+
 	.popup-overlay {
 	  background-color: rgba(0, 0, 0, 0.0);
 	  position: absolute;
@@ -1021,18 +1021,18 @@ const css = `
 	  background-size: 6em;
 	  background-blend-mode: difference;
 	}
-	
+
 	td {
 		color: white;
 		background-color: #1E1E1E;
 		border-color: #5b5b5b;
 	}
-	
+
 	th {
 		color: white;
 		background-color: #1E1E1E;
 	}
-	
+
 	@keyframes electionImageFade {
             to {
                 opacity: 1;
@@ -1048,9 +1048,9 @@ const css = `
                 opacity: 1;
             }
         }
-	
+
 	@keyframes headergif {
-	0%   { background-image: url('https://file.garden/YfskK7H8Sw3Gtah5/transition1.gif'); } 
+	0%   { background-image: url('https://file.garden/YfskK7H8Sw3Gtah5/transition1.gif'); }
 	35%  { background-image: url('https://file.garden/YfskK7H8Sw3Gtah5/transition2.gif'); }
 	50%  { background-image: url('https://file.garden/YfskK7H8Sw3Gtah5/transition3.gif');}
 	75%  { background-image: url('https://file.garden/YfskK7H8Sw3Gtah5/transition4.gif'); }
@@ -1086,22 +1086,22 @@ const css = `
     input[type="radio"] {
         position: relative;
         display: inline-block;
-        width: 12px; 
-        height: 12px; 
+        width: 12px;
+        height: 12px;
         background-image: url("https://file.garden/YfskK7H8Sw3Gtah5/unchecked.png");
     }
     input[type="radio"]:after {
         position: relative;
         display: inline-block;
-        width: 12px; 
-        height: 12px; 
+        width: 12px;
+        height: 12px;
 		background-image: url("https://file.garden/YfskK7H8Sw3Gtah5/checked.png");
     }
     input[type="radio"]:checked {
         position: relative;
         display: inline-block;
-        width: 12px; 
-        height: 12px; 
+        width: 12px;
+        height: 12px;
 		background-image: url("https://file.garden/YfskK7H8Sw3Gtah5/checked.png");
 		z-index: 3;
     }
@@ -1124,7 +1124,7 @@ const css = `
 	  background-position-y: -5em;
 	  background-position-x: -10em;
 	}
-	
+
 	.inner_window_question h3 .mytooltip{
             background-color: #993232;
         }
@@ -1196,13 +1196,13 @@ const css = `
 			border-width: 1px;
 			height: 87%;
 		}
-		
+
 		#election_description_window {
 			border-style: solid;
 		    border-color: #2B2B2B;
 			border-width: 1px;
 		}
-		
+
 		#answer_select_button {
 		  font-weight: 600;
 		  padding: 1em;
@@ -1210,7 +1210,7 @@ const css = `
 		  left: 62em;
 		  bottom: -5em;
 		}
-		
+
 		#view_electoral_map {
 		  position: absolute;
 		  left: 59em;
@@ -1219,15 +1219,15 @@ const css = `
 		  font-size: 14px;
 		  max-width: 11em;
 		}
-		
+
 		#title {
 		  font-size: 0.8em;
 		}
-		
+
 		#artist {
 		  font-size: 0.8em;
 		}
-		
+
 		#dodik_compass {
 		  position: absolute;
 		  left: 59em;
@@ -1236,7 +1236,7 @@ const css = `
 		  font-size: 14px;
 		  max-width: 9em;
 		}
-	
+
 	#candidate_form h3 {
 		visibility: hidden;
 	}
@@ -1275,7 +1275,7 @@ const css = `
 	  width: 100%;
 	  visibility: visible;
 	}
-		
+
 	#results_container {color:#000000;} .inner_window_w_desc {background-color:#552828!important;}
 `;
 
@@ -1283,7 +1283,7 @@ ensureMetaViewport();
 applyGlobalStyles(css);
 
 // MUSIC PLAYER
-  
+
 class Track {
     constructor(title, artist, coverLink, audioLink) {
         this.title = title;
@@ -1364,7 +1364,7 @@ function updateUI(playlist) {
     const track = playlist.getCurrentTrack();
     const player = document.getElementById("player");
     if (!player) return;
-    
+
     player.querySelector("#cover").src = track.coverLink;
     player.querySelector("#title").textContent = track.title;
     player.querySelector("#artist").textContent = track.artist;
@@ -1372,7 +1372,7 @@ function updateUI(playlist) {
 
 function playCurrentTrack() {
     if (!currentPlaylist || !audioElement) return;
-    
+
     const track = currentPlaylist.getCurrentTrack();
     audioElement.src = track.audioLink;
     audioElement.play();
@@ -1384,7 +1384,7 @@ function changePlaylist(newPlaylist) {
         console.error("Invalid playlist provided.");
         return;
     }
-    
+
     currentPlaylist = newPlaylist;
     currentPlaylist.currentTrackIndex = 0;
     playCurrentTrack();
@@ -1433,7 +1433,7 @@ function setupMusicPlayer() {
     // insert player
     const gameWindow = document.getElementById("game_window");
     gameWindow.insertAdjacentElement("afterend", playerContainer);
-    
+
     // DOM references
     progressBar = playerContainer.querySelector("#progress-bar");
     playPauseButton = playerContainer.querySelector("#playPauseButton");
@@ -1659,7 +1659,7 @@ window.Playlist = Playlist;
 window.changePlaylist = changePlaylist;
 window.updateUI = updateUI;
 setupMusicPlayer();
-  
+
 function applyAllModifications() {
     // modify game type form
     const form = document.querySelector('form[name="game_type_selection"]');
@@ -1668,7 +1668,7 @@ function applyAllModifications() {
         const option = select?.querySelector('option[value="2"]');
         const optionToRemove = select?.querySelector('option[value="1"]');
         const h3 = form.querySelector('h3');
-        
+
         if (option?.textContent !== 'Proportional Representation') {
             option.textContent = 'Proportional Representation';
         }
@@ -1687,7 +1687,7 @@ function applyAllModifications() {
     // change election system selection description
     const systemDesc = document.getElementById("opponent_selection_description_window");
     const expectedSystemHTML = `<p><strong>Use the default method of allocating seats in the Yugoslav Skupština.</strong></p><p>Yugoslavia uses a proportional representation system nationally as of the 1992 constitutional amendment. While it is de-jure a multi-party democracy, the Skupština is consistently dominated by the SPJ - Socijalistička Partija Jugoslavije, a merger of all federal Leagues of Communists with the SSRNJ, the worker's mass organization of a bygone era.</p><p><strong>The opposition is weak and splintered across options of autochauvinists and delusional monarchists. United behind the right candidate, however...</strong></p>`;
-    
+
     if (systemDesc && !systemDesc.innerHTML.includes("Yugoslav Skupština")) {
         systemDesc.innerHTML = expectedSystemHTML;
     }
@@ -1701,7 +1701,7 @@ function applyAllModifications() {
     // running mate summary
     const runningMateSummary = document.querySelector("#candidate_summary ul");
     if (runningMateSummary) {
-        const homeStateLi = [...runningMateSummary.children].find(li => 
+        const homeStateLi = [...runningMateSummary.children].find(li =>
             li.textContent.includes("Home State")
         );
         if (homeStateLi) {
@@ -1723,7 +1723,7 @@ e.ElectionPopup = "It'll all be over soon."
 document.body.addEventListener('mousemove', (e) => {
     const button = e.target.closest('button');
     if (!button) return;
-    
+
     const rect = button.getBoundingClientRect();
     const x = e.clientX - rect.left - rect.width / 2;
     const y = e.clientY - rect.top - rect.height / 2;
@@ -1760,103 +1760,103 @@ campaignTrail_temp.achievements = {
   "description" : "Remission is unlikely.",
   "cannotBeCheated" : true
   },
-  
+
   "Emperor of Conscience" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/NARKOMAN.png",
   "description" : "Bend the knee.",
   "cannotBeCheated" : true
   },
-  
+
   "Transition Tarnished" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/TRANZICIONAR.png",
   "description" : "Pull the trigger.",
   "cannotBeCheated" : true
   },
-  
+
   "Mayor Mourning" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/SERBSLOVENE.png",
   "description" : "Try to stay positive.",
   "cannotBeCheated" : true
   },
-  
+
   "Civicide" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/PSIHOLOG.png",
   "description" : "Blockade the Road to Damascus.",
   "cannotBeCheated" : true
   },
-  
+
   "Agrohomicidal" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/BIZNISMEN.png",
   "description" : "Slay the dragon.",
   "cannotBeCheated" : true
   },
-  
+
   "Radicality of Loss" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/FILOZOF.png",
   "description" : "Forever, and ever, and ever.",
   "cannotBeCheated" : true
   },
-  
+
   "Vidovdan" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/KINGMAKER.png",
   "description" : "Forwards, into the past.",
   "cannotBeCheated" : true
   },
-  
+
   "Kenoma" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/AH.png",
   "description" : "Hold the bottle to your lips until you die.",
   "cannotBeCheated" : true
   },
-  
+
   "Back in Tresnjica" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/RESTART.png",
   "description" : "On LiveLeak, a video. An anonymous commander ties a young Muslim to the ground, and hammers a nail through his sleeping forehead. His whole body bolts up on impact, as if possessed, and then goes limp. There is nothing.",
   "cannotBeCheated" : true
   },
-  
+
   "Overpenetration" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/EVILVANQUISHED.png",
   "description" : "He attempted to crawl away, spine paralyzed, too shocked to weep.",
   "cannotBeCheated" : true
   },
-  
+
   "Yesh Sof" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/YESHSOF.png",
   "description" : "Reverse the Vođa’s only mistake.",
   "cannotBeCheated" : true
   },
-  
+
   "Prevrat" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/ROTTEN.png",
   "description" : "Depose a rotten dynasty.",
   "cannotBeCheated" : true
   },
-  
+
   "Prodigal Son" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/BRAT.png",
   "description" : "Put the claimant in his place.",
   "cannotBeCheated" : true
   },
-  
+
   "Tomislav III" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/SIEG.png",
   "description" : "Make things okay.",
   "cannotBeCheated" : true
   },
-  
+
   "Inheritance" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/BITCHES.png",
   "description" : "They grow up so fast.",
   "cannotBeCheated" : true
   },
-  
+
   "Persist to Pride" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/SUCKYOUOFF.png",
   "description" : "Under the star of victory. Are you happy?",
   "cannotBeCheated" : true
   },
-  
+
   "Razistorija" : {
   "image" : "https://file.garden/YfskK7H8Sw3Gtah5/IMISSYOU.png",
   "description" : "I’m sorry.",
@@ -1882,8 +1882,8 @@ tooltipList = [
 	{searchString: "Banja Luka", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/BANJA.png><br>The Serbest little city in the world."},
 	{searchString: "Laktasi", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/LKATR.png><br>A place you don't like thinking about."},
     {searchString: "not a particularly unique experiment", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/hello.png>"},
-    {searchString: "Slovenian Secession", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/SECESSION.png><br>A powder keg defused."},    
-	{searchString: "President Bush", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/terrible.png><br>1989-1996<br>Champion of Yugoslavian Unitarism"}, 
+    {searchString: "Slovenian Secession", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/SECESSION.png><br>A powder keg defused."},
+	{searchString: "President Bush", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/terrible.png><br>1989-1996<br>Champion of Yugoslavian Unitarism"},
 	{searchString: "America", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/BABYLON.png><br>Babylon"},
 	{searchString: "Germany", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/SUMER.png><br>Sumer"},
 	{searchString: "material & social conditions", explanationText: "<img src= https://file.garden/YfskK7H8Sw3Gtah5/KARL.png><br>A memory bubbles up from under the detritus of your mind. You remember childhood, and high-school. The sun filtering in through the leaves of the courtyard. You remember studying Kapital for your exams. At some point between then and now, your younger self died and woke up as you."},
@@ -2038,97 +2038,97 @@ tooltipList = [
 	{searchString: "Pioneer's Oath", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/Pioneers.png><br>Today, as I become a Pioneer,<br>I give my Pioneer's word of honour -<br>That I shall study and work diligently,<br>respect parents and my seniors,<br>and be a loyal and honest friend.<br>That I shall love our homeland<br>self-managed Socialist Federal Republic of Yugoslavia.<br>That I shall spread brotherhood and unity<br>and the principles for which comrade Tito fought.<br>And that I shall value all peoples of the world who respect freedom and peace!<br>Please, God, Remember..."},
 	{searchString: "Everything! Everybody!", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/EVERYTHING.png><br>The electric rallies in Belgrade, Zagreb, Sarajevo, Skopje, Ljubljana, Titograd... the students and workers still in their uniforms, melting into one-another. Holding signs, yelling with their entire lives. ''NE DAMO JUGOSLAVIJU!''; ''NE DAMO SOCIJALIZAM!'', the chrysanthemums in full bloom. The walkways warmed by the sun. The smell of the sun. The blinding mass demonstrations... Tito's signature woven from human bodies and flowers. Good god. You don't want to die! You want to live, more than anything, more than anyone... Suicide is all-too-often seen as a rejection of life, and not a symptom of being denied it. Not as a desperate search for it in a milieu where there is no life anywhere. Only Hell."},
 	{searchString: "In a Heaven that can exist in your mind. On Earth.", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/HEAVEN.png><br>A knock comes from the door, and Zoran opens it with the sheepish hesitance of a schoolboy. He's outside, and inside is just black. Just you. He forces out: ''Everything... okay, Dodi?'' - ''That's not my f..fffucking name,'' you establish, almost neutrally, almost without malice. Your thumb & index finger rest on your forehead in a spread-apart way. Something about his eyes makes you angry and possessive. He sighs and gets closer and the World stops spinning. Just for you."},
-	
+
 	//JANKOVIC
 	{searchString: "he and Vucic are buddy-buddy", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/STICKTOGETHER.png><br>Their kind has to stick together, I guess."},
-	
+
 	{searchString: "Gauleiter of Ljubljana", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/MEINHITLE.png><br>We wuz fuhrers n shit"},
-	
+
 	{searchString: "No one's undesirable for us", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/ANGEL.png><br>''I still remain against those people, or rather against the things they propagate, I don't have anything against them as people, they're free to practice whatever they want in their private lives, sue me if you want,'' Dodik said alongside other comments, adding that he found same-sex marriage laws unacceptable. ''You have your places, islands. This is our way of life, go over there instead'' said Dodik."},
-	
+
 	{searchString: "UOJ", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/UOJ.png><br>Уједињена Опозиција Југославије<br>Ujedinjena Opozicija Jugoslavije<br>United Opposition of Yugoslavia."},
-	
+
 	{searchString: "Zoran Jankovic", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/MILANOVIC.png><br>Zoran Janković, Director of Mercator d.o.o. 1997-2005, Mayor of Ljubljana 2009-2012, Presidential Candidate of the United Opposition of Yugoslavia 2012-<br>Cherubic complexion.<br>Basically you if you were German."},
-	
+
 	{searchString: "wide smile and glazed, professional eyes", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/WIDEYES.png><br>It'll all be over soon"},
-	
+
 	{searchString: "With his sons", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/UHOH.png><br>''In 1998, the left liberal magazine Mladina accused Janković of having used his influence as businessman in order to secure his younger son's participation in the spring matura state exams, although he should have first passed two retake exams.''"},
-	
+
 	{searchString: "No, not that one", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/UHOHH.png><br>''At a celebration of his father's second victory at the Ljubljana local elections, his younger son Jure Janković publicly threatened to murder the Finance journalist Jaka Elikan, who investigated and wrote about the alleged corruption of the Janković family and who was present at the event; the threat was recorded by the journalist and made public.''"},
-	
+
 	{searchString: "Maybe that one", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/UHOHHH.png><br>''[...] he built it [Stožice Stadium] with taxpayers' money, and his family and companies owned by them have benefited to the tune of many millions from kickbacks paid by building contractors engaged to construct it, while subcontractors were not paid for their work, supposedly for lack of funds.''"},
-	
+
 	{searchString: "Try all of them", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/FUCKTEUTONS.png><br>Unlimited Genocide Upon $$lovenian$$."},
-	
+
 	{searchString: "Mercator", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/MERCATOR.png><br>I am going to kill myself for Mercator Group."},
-	
+
 	{searchString: "Janko here is half-Serb", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/IMUSTSCREAM.png><br>I HAVE NO NATIONALITY, AND I MUST SCREAM."},
-	
+
 	{searchString: "15 miles south", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/SARAORCI.png><br>Сараорци<br>The Heart of Darkness."},
-	
+
 	{searchString: "Smederevo", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/SMEDEREVO.png><br>Смедерево<br>As bumpkin as bumpkin gets."},
-	
+
 	{searchString: "Election Observation Mission", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/CIVILIZING.png><br>Civilizing the frontier."},
-	
+
 	{searchString: "with Merkel's help", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/WANTED.png><br>We should kill him."},
-	
+
 	{searchString: "Barroso", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/CHALONIAN.png><br>José Manuel Durão Barroso, President of the European Commission 2004-<br>Deeply Chelonian man."},
-	
+
 	{searchString: "beamingly but insincerely", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/GRIN.png><br>:D"},
-	
+
 	{searchString: "FSB", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/NEARABROAD.png><br>Guardians of the Near Abroad."},
-	
+
 	{searchString: "RTB", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/RTB.png><br>Радио-телевизија Београд<br>Radio-televizija Beograd<br>Radio-Television Belgrade<br>State-owned; Shockingly biased towards the state?"},
-	
+
 	{searchString: "The military line", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/MILITARYLINE.png><br>A grouping of explicitly nationalist Serb officers who flirted with Milosevic while it still seemed he might be forced to retreat to Greater Serbianism, before the Styrian Counterrevolution was quashed. Over the years, they've become more tacit. Started as a movement among the junior officers, but enough time has passed that most have graduated to the mid-leagues - with friends and contacts even higher above."},
-	
+
 	//TADIC
 	{searchString: "Boris... Tadic?", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/TADIC.png><br>Boris Tadić, Presidential Candidate of the United Opposition of Yugoslavia 2012-<br>A socially & economically liberal anti-Westerner.<br>First and last of his kind; A lone Wolf Warrior."},
 	{searchString: "Tadic", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/TADIC.png><br>Boris Tadić, Presidential Candidate of the United Opposition of Yugoslavia 2012-<br>A socially & economically liberal anti-Westerner.<br>First and last of his kind; A lone Wolf Warrior."},
-	
+
 	{searchString: "Demokratska Stranka", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/DEMOKRATSKAFINAL.gif><br>Демократска Странка<br>Demokratska Stranka<br>The Democratic Party<br>A former party, and now a constituent faction of the United Opposition. Vaguely social-democratic or market liberal or something. Who knows."},
-	
+
 	{searchString: "a Croat running mate?", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/STJEPAN.png><br>Stjepan 'Stipe' Mesić, Prime-Ministerial Candidate of the United Opposition of Yugoslavia 2012-<br>Nazi who is also maybe a Communist, or a Communist who is also maybe a Nazi, but also definitely a centrist Christian democrat at the same time.<br>Married to a Serb woman, which raises some interesting questions.<br>Nega-Zoran."},
 	{searchString: "Mesic", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/STJEPAN.png><br>Stjepan 'Stipe' Mesić, Prime-Ministerial Candidate of the United Opposition of Yugoslavia 2012-<br>Nazi who is also maybe a Communist, or a Communist who is also maybe a Nazi, but also definitely a centrist Christian democrat at the same time.<br>Married to a Serb woman, which raises some interesting questions.<br>Nega-Zoran."},
-	
+
 	{searchString: "Jasenovac", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/JASENOVAC.png><br>It WAS NOT a death camp or a concentration camp. It was actually just a forced labour camp, which is much better."},
-	
+
 	{searchString: "declaring a Lost Cause", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/WEWUZ.png><br>We wuz goths n shiet"},
-	
+
 	{searchString: "declaring a Lost Cause", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/WEWUZ.png><br>We wuz goths n shiet"},
-	
+
 	{searchString: "You can't count on them anymore", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/THELASTWALL.png><br>The last wall to fall."},
-	
+
 	{searchString: "Xanadu", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/XANADU.png><br>So twice five miles of fertile ground<br>With walls and towers were girdled round;<br>And here were gardens bright with sinuous rills<br>Where blossom'd many an incense-bearing tree;<br>And here were forests ancient as the hills,<br>Enfolding sunny spots of greenery."},
-	
+
 	{searchString: "Homo Yugoeticus", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/YUGOHOMOETICUS.png><br>[...] ''characterised by his tendency to follow the authority of the state in its assessment of reality, to adopt an attitude of mistrust and anxiety towards anything foreign and unknown, and is convinced of his own powerlessness and inability to affect the surrounding reality; from here, it is only a step towards lacking any sense of responsibility for that reality. His suppressed aggression, birthed by his chronic dissatisfaction with life, his intense sense of injustice and his inability to achieve self-realisation, and his great envy, all erupt into a fascination with force and violence.''"},
-	
+
 	{searchString: "Jagodina", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/JAGODINA.png><br>Јагодина<br>Palma's realm."},
-	
+
 	{searchString: "Zajecar", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/ZAJECAR.png><br>Зајечар<br>Felix Romuliana."},
-	
+
 	{searchString: "Sokobanja", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/SOKOBANJA.png><br>Сокобања<br>An idea in the hearts of tourists."},
-	
+
 	{searchString: "Prokuplje", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/PROKUPLJE.png><br>Прокупље<br>Komplos."},
-	
+
 	{searchString: "The Anti-Western Westerner", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/ANTIWESTERN.png><br>It's always the thing you least expect."},
-	
+
 	{searchString: "looking to Europe was the solution", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/DEAD.png><br>Now, with Hollande praising the SPJ, people really don't know what to do. Biologically, their brains are struggling to compute the implications of the contradiction Tadic is opening their eyes to."},
-	
+
 	{searchString: "Dalmatia and Herzegovina I completely understand", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/SHTOVAKIA.png><br>Hello I am Shtokavian hitler. I am hitler from Shtokavia"},
-	
+
 	{searchString: "'U' graffiti", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/ZADOM.png><br>Ne, za štalu."},
-	
+
 	{searchString: "YUTEL", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/YUTEL.png><br>An 'All-Yugoslavian' news channel. State-owned in theory; kept close to TV Sarajevo's chest in practice."},
-	
+
 	{searchString: "the presidential palace in flames", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/PALACE.png><br>The smell of iron and gunpowder. Tito's portrait set alight, smoke billowing from its zagging bayonet scars. Where are you hiding?"},
-	
+
 	{searchString: "considered to be extraordinarily attractive by the general public", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/ATTRACTIVE.png><br>Somewhere in Kruševac, within the damp inside of a boxy little office, the president of a local SPJ board is nervously explaining to Vučić over phone-call that their numbers look bad because, uhm, well sir, women are voting overwhelmingly for Tadić."},
-	
+
 	{searchString: "EFJ", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/EFJ.png><br>Fédération européenne des journalistes<br>Europäische Journalisten-Föderation<br>European Federation of Journalists<br>A revolutionary achievement — the first ever successful attempt at unionizing lumpenproles."},
-	
+
 	{searchString: "Politika", explanationText: "<img src = https://file.garden/YfskK7H8Sw3Gtah5/POLITIKA.png><br>Политика<br>Respected, popular, and owned by a nationalist. Your kind of nationalist, I mean."},
-	
+
 	// Djindjic
     {
         searchString: "Zoran Djindjic",

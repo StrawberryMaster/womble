@@ -865,7 +865,7 @@ campaignTrail_temp.questions_json = [
             "likelihood": 0
         }
     },
-	
+
 	//RAZISTORIJA QUESTIONS
 	{
         "model": "campaign_trail.question",
@@ -1477,7 +1477,7 @@ campaignTrail_temp.answers_json = [
             "description": "Right. The previous plan... It made sense. It was a solid plan, a good... Good. But, man. Those hordes, y'know them, are at the gates of the East. And Hungary is basically letting them in already, if you get what I mean. So, it's just common sense to build it here instead. Much, much easier. We're glad to do it. It would be a great thing. Three cheers for gas. Ha."
         }
     },
-	
+
 	//Q17 Russian
 	{
         "model": "campaign_trail.answer",
@@ -1487,7 +1487,7 @@ campaignTrail_temp.answers_json = [
             "description": "They always wanted to kill it. With all the... regulation, and the... the- they provoked the Vozhd, and now they're using it as an excuse to fuck us. But that can't be the end of it. We still have so much to do, don't we? Ring up... you know, ring up Lavrov. That Bulgarian. There's gotta be a way. Through the Bosporus, maybe? We... Europe needs this."
         }
     },
-	
+
 	//Q17 BRICS
 	{
         "model": "campaign_trail.answer",
@@ -1497,7 +1497,7 @@ campaignTrail_temp.answers_json = [
             "description": "It was unfinished for... what, 40-or-something years? They constantly said it was because of funds, time, this and that. So it's just sat there, unfinished. But you know what I think? I think it wasn't finished because they were scared. Frankly. They wanted us to, you know, forget our strong, revolutionary history. They wanted us to be ashamed. But I don't want that. No shame for us. They should be the ashamed ones. We're finishing it!"
         }
     },
-	
+
 	//Q19
 	{
         "model": "campaign_trail.answer",
@@ -1571,7 +1571,7 @@ campaignTrail_temp.answers_json = [
             "description": "Montenegro's our soft underbelly. You know what I mean? A victory for the opposition there would, I mean... It would be a grim sign. I don't want nationalists to be able to get a foot in the door there. So give them whatever they want. Seriously, blank check. And more. We're the ones making the rules, here. We can come up with something."
         }
     },
-	
+
 	//Q21 American
 	{
         "model": "campaign_trail.answer",
@@ -1605,7 +1605,7 @@ campaignTrail_temp.answers_json = [
             "description": "America... I've never actually been before, If you can believe it. But they've been our biggest ally for basically forever, right? So I feel I ought to. Meeting with Rudy, touring the White House, sharing a laugh in the Oval Office. Wonderful. Call it a pilgrimage to the free world."
         }
     },
-	
+
 	//Q21 Russian
 	{
         "model": "campaign_trail.answer",
@@ -1708,7 +1708,7 @@ campaignTrail_temp.answers_json = [
             "description": "I don't like Croats. I mean — they don't like me. Typically-speaking. Most of them... capitalists. Some aren't. I'm in Karlovac for the real socialists, the ones who can remember... who can remember. Some people say I'm a capitalist, but, you know, in my heart... I support welfare. Long live workers' self-management, right?"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer",
         "pk": 51926,
@@ -1717,7 +1717,7 @@ campaignTrail_temp.answers_json = [
             "description": "The rule seems to be that liberals aren't supposed to like me... because I'm authoritarian. But I'm a liberal. A moderate. I'm not ashamed of that. So I think these people... in Vojvodina... they'll like me once they get to know the real me. Not in Novi Sad, but in... the wider area. The farmers, the villages... I haven't forgotten them. I haven't..."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer",
         "pk": 51927,
@@ -1726,7 +1726,7 @@ campaignTrail_temp.answers_json = [
             "description": "All this reporting talks about me like I'm a Serbian, and It's driving me crazy — I'm a Bosnian! You all know that. Well, maybe I'm a little Serbian... not too much. I believe in one nation and in many nationalities. That's the beauty of it, isn't it? We can be anything we want to be... Have you ever thought about that? Anything we want to be."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer",
         "pk": 51928,
@@ -1735,7 +1735,7 @@ campaignTrail_temp.answers_json = [
             "description": "We've all been through a lot. But Slovenia, especially, you know... with the martial law. I think I'll pay Styria a visit. Give me a bus or something and we can just, you know... like a campaign trip. The people there aren't too enthusiastic one way or another. Maybe If I talk to them..."
         }
     },
-	
+
 	//Seselj
 	//Introduction
 	{
@@ -1954,7 +1954,7 @@ campaignTrail_temp.answers_json = [
 			"description": "God. Do I really have to talk to either of these guys? It's a challenge just talking to them one-on-one, but both at the same time... I think I'll just send Zoran over. He's a nice young man. Has experience. Respectable. Uh, Croatian. He can handle it. I'll just watch from here."
         }
     },
-	
+
 	//SESELJ CIVIL WAR
 	{
         "model": "campaign_trail.answer",
@@ -2087,7 +2087,7 @@ campaignTrail_temp.answers_json = [
 			"description": "GET OUT! DEMOLISH ARK! We are moving the headquarters to a western ally!"
         }
     },
-	
+
 	//Jankovic
 	//Introduction
 	{
@@ -2285,7 +2285,7 @@ campaignTrail_temp.answers_json = [
             "description": "You know what would really get under his skin? If I didn't even bother to show up. Really, it's that unimportant to me. We know he's a loser anyhow, and indulging him in this is just uh, not worth my time. Let's send Zoran to represent me instead, have him flex his speaking muscles. I'm sure he'll do great."
         }
     },
-	
+
 	//Djindjic
 	//Introduction
 	{
@@ -2448,7 +2448,7 @@ campaignTrail_temp.answers_json = [
             "description": "He's prepared to tear into me, right? I bet he's been practicing. Studying my every move. Very obsessive and sad, to be honest. But that means there's a very easy solution: If I don't show up, he's done for. Send Zoran to disassemble his strategy, and then mop him up on the way out. They're basically on the same wavelength."
         }
     },
-	
+
 	//Tadic
 	//Introduction
 	{
@@ -2611,7 +2611,7 @@ campaignTrail_temp.answers_json = [
             "description": "Who cares about Tadic? I don't care about Tadic. But Zoran can't stop talking about him. He's convinced we've really got to kill this guy, murder with a capital M, but I just tell him not to worry about it. It's his battle, so he can fight it if wants. He's younger by a decade, so he'll look better. Spin Tadic as racist. It'll be a real curveball to the sonuvabitch."
         }
     },
-	
+
 	//Horvat answers
 	{
         "model": "campaign_trail.answer",
@@ -2983,7 +2983,7 @@ campaignTrail_temp.answers_json = [
             "description": "Abdic won't disappear through negotiations or a fancy little debate. First, our boys in the SDB. We're opening archives, digging. If there isn't enough to light a fire, we'll make it up. He'll get some kind greetings in the mail and if he doesn't understand, they'll be less kind. Family, friends, everyone's in on the game. Then, we put Triglav into motion. Bots, journalists, everything to get that little peasant off our case."
         }
     },
-	
+
 	//RAZISTORIJA ANSWERS
 	{
         "model": "campaign_trail.answer",
@@ -10895,7 +10895,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 0.02
         }
     },
-	
+
 	//Horvat global effects
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11127,7 +11127,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 0.0010
         }
     },
-	
+
 	//eurovision win
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11149,7 +11149,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 0.010
         }
     },
-	
+
 	//Abdic global effects
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11241,7 +11241,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 2
         }
     },
-	
+
 	//FAIL One
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11273,7 +11273,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": -0.02
         }
     },
-	
+
 	//FAIL Two
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11305,7 +11305,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": -0.02
         }
     },
-	
+
 	//FAIL Three
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11337,7 +11337,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": -0.02
         }
     },
-	
+
 	//Some Success
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11604,7 +11604,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 1.2
         }
     },
-	
+
 	//Milanovic global effect
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11646,7 +11646,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 8
         }
     },
-	
+
 	//Jankovic global effects
 	{
         "model": "campaign_trail.answer_score_global",
@@ -11848,7 +11848,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": -0.20
         }
     },
-	
+
 	//TADIC OPPOSITION GLOBAL
 	{
         "model": "campaign_trail.answer_score_global",
@@ -12221,7 +12221,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 0.015
         }
     },
-	
+
 	//SESELJ
 	{
         "model": "campaign_trail.answer_score_global",
@@ -12433,7 +12433,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 0.008
         }
     },
-	
+
 	//SESELJ CIVIL WAR GLOBAL
 	{
         "model": "campaign_trail.answer_score_global",
@@ -12545,7 +12545,7 @@ campaignTrail_temp.answer_score_global_json = [
             "global_multiplier": 1300
         }
     },
-	
+
 	//RAZISTORIJA EFFECTS
 	{
         "model": "campaign_trail.answer_score_global",
@@ -13570,7 +13570,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "issue_importance": 0.002
         }
     },
-	
+
 	//TADIC OPPOSITION ISSUE
 	{
         "model": "campaign_trail.answer_score_issue",
@@ -13714,7 +13714,7 @@ campaignTrail_temp.answer_score_issue_json = [
             "issue_importance": 0.3
         }
     },
-	
+
 	//etc
 	{
         "model": "campaign_trail.answer_score_issue",
@@ -14400,7 +14400,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.35
         }
     },
-	
+
 	//Seselj Fail 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14424,7 +14424,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Montenegro Low Fail
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14449,9 +14449,9 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.35
         }
     },
-	
+
 	//DODIKS LAST TOUR
-	
+
 	//SLOVENIA
 	//Maribor
 	{
@@ -14465,7 +14465,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.02
         }
     },
-	
+
 	//CELJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14478,7 +14478,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.02
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14491,7 +14491,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.02
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14504,7 +14504,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.02
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14517,7 +14517,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.02
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14530,7 +14530,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.02
         }
     },
-	
+
 	//BOSNIA
 	//BIHAC
 	{
@@ -14544,7 +14544,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.04
         }
     },
-	
+
 	//SARAJEVO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14557,7 +14557,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.04
         }
     },
-	
+
 	//BANJA LUKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14570,7 +14570,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.04
         }
     },
-	
+
 	//TUZLA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14583,7 +14583,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.04
         }
     },
-	
+
 	//ZENICA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14718,10 +14718,10 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.03
         }
     },
-	
-	
+
+
 	//JANKOVIC OPPOSITION
-	
+
 	//Maribor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14734,7 +14734,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.1
         }
     },
-	
+
 	//CELJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14747,7 +14747,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.7
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14760,7 +14760,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.58
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14773,7 +14773,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.72
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14786,7 +14786,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.01
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14799,7 +14799,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.66
         }
     },
-	
+
 	//OSIJEK
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14812,7 +14812,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14825,7 +14825,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.22
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14838,7 +14838,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.04
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14851,7 +14851,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.08
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14864,7 +14864,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.03
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14877,7 +14877,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.22
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14890,7 +14890,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.31
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14903,7 +14903,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.05
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14916,7 +14916,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.67
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14929,7 +14929,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.64
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14942,7 +14942,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.34
         }
     },
-	
+
 	//SARAJEVO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -14955,7 +14955,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//Maribor
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -15189,7 +15189,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.2
 		}
 	},
-	
+
 		//Maribor
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -15423,7 +15423,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.2
 		}
 	},
-	
+
 		//Maribor
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -15657,7 +15657,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.2
 		}
 	},
-	
+
 	//JANKOVIC LOVES VUCIC
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -15670,7 +15670,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.3
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 220073,
@@ -15682,7 +15682,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.7
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 220074,
@@ -15694,7 +15694,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.5
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 220075,
@@ -15706,7 +15706,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.5
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 220076,
@@ -15718,7 +15718,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.6
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 220077,
@@ -15730,7 +15730,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.5
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 220078,
@@ -15742,7 +15742,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.7
 		}
 	},
-	
+
 	//JANKOVIC DEBATE
 	//ZAGREB AREA
 	{
@@ -15769,7 +15769,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.7
 		}
 	},
-	
+
 	//Djindjic Opposition
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -16443,9 +16443,9 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": -0.86
 		}
 	},
-	
+
 	//TADIC OPPOSITION
-	
+
 	//Maribor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -16458,7 +16458,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//CELJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -16471,7 +16471,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -16484,7 +16484,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -16497,7 +16497,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -16510,7 +16510,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -16523,7 +16523,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420006,
@@ -16535,7 +16535,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": -0.4
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420007,
@@ -16547,7 +16547,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 1.1
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420008,
@@ -16559,7 +16559,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.9
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420009,
@@ -16571,7 +16571,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.8
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420010,
@@ -16583,7 +16583,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 1
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420011,
@@ -16595,7 +16595,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.8
 		}
 	},
-	
+
 	{
 		"model": "campaign_trail.answer_score_state",
 		"pk": 420012,
@@ -16607,7 +16607,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.9
 		}
 	},
-	
+
 	{
         "model": "campaign_trail.answer_score_state",
         "pk": 420013,
@@ -16619,7 +16619,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_score_state",
         "pk": 420014,
@@ -16631,7 +16631,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_score_state",
         "pk": 420015,
@@ -16643,7 +16643,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_score_state",
         "pk": 420016,
@@ -16655,7 +16655,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_score_state",
         "pk": 420017,
@@ -16667,7 +16667,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_score_state",
         "pk": 420018,
@@ -16679,7 +16679,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.6
         }
     },
-	
+
 		//Maribor
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -16913,7 +16913,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.6
 		}
 	},
-	
+
 		//Maribor
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -17147,7 +17147,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.6
 		}
 	},
-	
+
 		//Maribor
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -17381,7 +17381,7 @@ campaignTrail_temp.answer_score_state_json = [
 			"state_multiplier": 0.6
 		}
 	},
-	
+
 	//Fahrudin
 	{
 		"model": "campaign_trail.answer_score_state",
@@ -17695,10 +17695,10 @@ campaignTrail_temp.answer_score_state_json = [
 
 
 
-	
-	
+
+
 	//HORVAT OPPOSITION
-	
+
 	//Maribor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17723,7 +17723,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17736,7 +17736,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17749,7 +17749,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17762,7 +17762,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17775,7 +17775,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17788,7 +17788,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17801,7 +17801,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17814,7 +17814,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17827,7 +17827,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17840,7 +17840,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.2
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17853,7 +17853,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.4
         }
     },
-	
+
 	//2
 	//Maribor
 	{
@@ -17879,7 +17879,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17892,7 +17892,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17905,7 +17905,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17918,7 +17918,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17931,7 +17931,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17944,7 +17944,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17957,7 +17957,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17970,7 +17970,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17983,7 +17983,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -17996,7 +17996,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.2
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18033,7 +18033,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18046,7 +18046,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18059,7 +18059,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18072,7 +18072,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18085,7 +18085,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18098,7 +18098,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18111,7 +18111,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18124,7 +18124,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18137,7 +18137,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18150,7 +18150,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.2
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18187,7 +18187,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18200,7 +18200,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18213,7 +18213,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18226,7 +18226,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18239,7 +18239,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18252,7 +18252,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18265,7 +18265,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18278,7 +18278,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18291,7 +18291,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.5
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18304,7 +18304,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.2
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18317,9 +18317,9 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.4
         }
     },
-	
+
 	//SESELJ OPPOSITION
-	
+
 	//Maribor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18344,7 +18344,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.38
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18357,7 +18357,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.34
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18370,7 +18370,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.4
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18383,7 +18383,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18396,7 +18396,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18409,7 +18409,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.015
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18422,7 +18422,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.05
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18435,7 +18435,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.16
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18448,7 +18448,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.14
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18461,7 +18461,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.88
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18474,7 +18474,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.2
         }
     },
-	
+
 	//Karlovac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18487,7 +18487,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//Zagreb Area
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18500,7 +18500,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.80
         }
     },
-	
+
 	//Zagreb
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18513,7 +18513,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.87
         }
     },
-	
+
 	//Zagorje
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18526,7 +18526,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.81
         }
     },
-	
+
 	//Varazdin
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18539,7 +18539,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.56
         }
     },
-	
+
 	//Bjelovar
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18552,7 +18552,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.44
         }
     },
-	
+
 	//Osijek
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18565,7 +18565,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.1
         }
     },
-	
+
 	//Sisak
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18578,7 +18578,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1
         }
     },
-	
+
 	//Dalmacija
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18591,7 +18591,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//Dalmacija - Seks
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18604,7 +18604,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Prijedor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18617,7 +18617,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 5.25
         }
     },
-	
+
 	//Banja Luka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18630,7 +18630,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	//Zenica
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18643,7 +18643,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.60
         }
     },
-	
+
 	//Sarajevo
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18656,7 +18656,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.15
         }
     },
-	
+
 	//Mostar - Seks
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18669,7 +18669,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Crna Gora
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18682,7 +18682,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.65
         }
     },
-	
+
 	//Srem
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18695,7 +18695,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.75
         }
     },
-	
+
 	//Banat
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18708,7 +18708,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.15
         }
     },
-	
+
 	//Kosmet
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18721,7 +18721,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.29
         }
     },
-	
+
 	//Podrinjsko-Kolubarska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18734,7 +18734,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.38
         }
     },
-	
+
 	//Podunavska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18747,7 +18747,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.4
         }
     },
-	
+
 	//Sumadija
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18760,7 +18760,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//Kraljevo
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18773,7 +18773,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Titovo Uzice
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18786,7 +18786,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Zajecar
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18799,7 +18799,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 6
         }
     },
-	
+
 	//Nis
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18812,7 +18812,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	//Juznomoravska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18825,7 +18825,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 6.3
         }
     },
-	
+
 	//Ljubljana CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18838,7 +18838,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Kranj CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18851,7 +18851,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Koper CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18864,7 +18864,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Osijek CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18877,7 +18877,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.4
         }
     },
-	
+
 	//Bjelovar CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18890,7 +18890,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.4
         }
     },
-	
+
 	//Varazdin CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18903,7 +18903,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//ZAGORJE CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18916,7 +18916,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 26.6
         }
     },
-	
+
 	//ZAGREB AREA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18929,7 +18929,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.6
         }
     },
-	
+
 	//ZAGREB CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18942,7 +18942,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//KARLOVAC CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18955,7 +18955,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	//RIJEKA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18968,7 +18968,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4.5
         }
     },
-	
+
 	//BACKA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18981,7 +18981,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 24.5
         }
     },
-	
+
 	//BEOGRAD CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -18994,7 +18994,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.5
         }
     },
-	
+
 	//SARAJEVO CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19007,7 +19007,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.9
         }
     },
-	
+
 	//MARIBOR CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19020,7 +19020,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//CELJE CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19033,7 +19033,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Novo Mesto CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19046,7 +19046,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Kosmet CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19059,7 +19059,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.6
         }
     },
-	
+
 	//Tuzla CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19072,7 +19072,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Dalmacija CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19085,7 +19085,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.7
         }
     },
-	
+
 	//Banja Luka CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19098,7 +19098,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Crna Gora CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19111,7 +19111,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.2
         }
     },
-	
+
 	//Srem CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19124,7 +19124,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.23
         }
     },
-	
+
 	//Banat CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19436,7 +19436,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.38
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19449,7 +19449,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.34
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19462,7 +19462,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.4
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19475,7 +19475,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19488,7 +19488,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19501,7 +19501,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.015
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19514,7 +19514,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.05
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19527,7 +19527,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.16
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19540,7 +19540,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.14
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19553,7 +19553,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.88
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19566,7 +19566,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.2
         }
     },
-	
+
 	//Karlovac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19579,7 +19579,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//Zagreb Area
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19592,7 +19592,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.80
         }
     },
-	
+
 	//Zagreb
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19605,7 +19605,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.87
         }
     },
-	
+
 	//Zagorje
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19618,7 +19618,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.81
         }
     },
-	
+
 	//Varazdin
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19631,7 +19631,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.56
         }
     },
-	
+
 	//Bjelovar
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19644,7 +19644,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.44
         }
     },
-	
+
 	//Osijek
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19657,7 +19657,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.1
         }
     },
-	
+
 	//Sisak
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19670,7 +19670,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1
         }
     },
-	
+
 	//Dalmacija
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19683,7 +19683,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//Dalmacija - Seks
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19696,7 +19696,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Prijedor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19709,7 +19709,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 5.25
         }
     },
-	
+
 	//Banja Luka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19722,7 +19722,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	//Zenica
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19735,7 +19735,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.60
         }
     },
-	
+
 	//Sarajevo
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19748,7 +19748,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.15
         }
     },
-	
+
 	//Mostar - Seks
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19761,7 +19761,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Crna Gora
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19774,7 +19774,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.65
         }
     },
-	
+
 	//Srem
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19787,7 +19787,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.75
         }
     },
-	
+
 	//Banat
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19800,7 +19800,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.15
         }
     },
-	
+
 	//Kosmet
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19813,7 +19813,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.29
         }
     },
-	
+
 	//Podrinjsko-Kolubarska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19826,7 +19826,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.38
         }
     },
-	
+
 	//Podunavska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19839,7 +19839,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.4
         }
     },
-	
+
 	//Sumadija
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19852,7 +19852,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//Kraljevo
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19865,7 +19865,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Titovo Uzice
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19878,7 +19878,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Zajecar
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19891,7 +19891,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 6
         }
     },
-	
+
 	//Nis
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19904,7 +19904,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	//Juznomoravska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19917,7 +19917,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 6.3
         }
     },
-	
+
 	//Ljubljana CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19930,7 +19930,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Kranj CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19943,7 +19943,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Koper CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19956,7 +19956,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Osijek CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19969,7 +19969,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.4
         }
     },
-	
+
 	//Bjelovar CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19982,7 +19982,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.4
         }
     },
-	
+
 	//Varazdin CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -19995,7 +19995,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//ZAGORJE CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20008,7 +20008,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 26.6
         }
     },
-	
+
 	//ZAGREB AREA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20021,7 +20021,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.6
         }
     },
-	
+
 	//ZAGREB CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20034,7 +20034,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//KARLOVAC CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20047,7 +20047,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	//RIJEKA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20060,7 +20060,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4.5
         }
     },
-	
+
 	//BACKA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20073,7 +20073,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 24.5
         }
     },
-	
+
 	//BEOGRAD CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20086,7 +20086,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.5
         }
     },
-	
+
 	//SARAJEVO CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20099,7 +20099,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.9
         }
     },
-	
+
 	//MARIBOR CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20112,7 +20112,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//CELJE CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20125,7 +20125,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Novo Mesto CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20138,7 +20138,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Kosmet CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20151,7 +20151,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.6
         }
     },
-	
+
 	//Tuzla CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20164,7 +20164,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Dalmacija CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20177,7 +20177,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.7
         }
     },
-	
+
 	//Banja Luka CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20190,7 +20190,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Crna Gora CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20203,7 +20203,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.2
         }
     },
-	
+
 	//Srem CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20216,7 +20216,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.23
         }
     },
-	
+
 	//Banat CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20528,7 +20528,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.38
         }
     },
-	
+
 	//NOVO MESTO
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20541,7 +20541,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.34
         }
     },
-	
+
 	//LJUBLJANA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20554,7 +20554,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.4
         }
     },
-	
+
 	//KRANJ
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20567,7 +20567,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.1
         }
     },
-	
+
 	//KOPER
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20580,7 +20580,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.1
         }
     },
-	
+
 	//BACKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20593,7 +20593,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.015
         }
     },
-	
+
 	//BEOGRAD
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20606,7 +20606,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.05
         }
     },
-	
+
 	//Bihac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20619,7 +20619,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.16
         }
     },
-	
+
 	//Gorazde
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20632,7 +20632,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.14
         }
     },
-	
+
 	//Rijeka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20645,7 +20645,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.88
         }
     },
-	
+
 	//Tuzla
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20658,7 +20658,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.2
         }
     },
-	
+
 	//Karlovac
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20671,7 +20671,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.6
         }
     },
-	
+
 	//Zagreb Area
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20684,7 +20684,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.80
         }
     },
-	
+
 	//Zagreb
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20697,7 +20697,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.87
         }
     },
-	
+
 	//Zagorje
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20710,7 +20710,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.81
         }
     },
-	
+
 	//Varazdin
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20723,7 +20723,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.56
         }
     },
-	
+
 	//Bjelovar
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20736,7 +20736,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.44
         }
     },
-	
+
 	//Osijek
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20749,7 +20749,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.1
         }
     },
-	
+
 	//Sisak
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20762,7 +20762,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1
         }
     },
-	
+
 	//Dalmacija
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20775,7 +20775,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.2
         }
     },
-	
+
 	//Dalmacija - Seks
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20788,7 +20788,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Prijedor
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20801,7 +20801,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 5.25
         }
     },
-	
+
 	//Banja Luka
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20814,7 +20814,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3
         }
     },
-	
+
 	//Zenica
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20827,7 +20827,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.60
         }
     },
-	
+
 	//Sarajevo
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20840,7 +20840,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.15
         }
     },
-	
+
 	//Mostar - Seks
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20853,7 +20853,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Crna Gora
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20866,7 +20866,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.65
         }
     },
-	
+
 	//Srem
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20879,7 +20879,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.75
         }
     },
-	
+
 	//Banat
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20892,7 +20892,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.15
         }
     },
-	
+
 	//Kosmet
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20905,7 +20905,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.29
         }
     },
-	
+
 	//Podrinjsko-Kolubarska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20918,7 +20918,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.38
         }
     },
-	
+
 	//Podunavska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20931,7 +20931,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.4
         }
     },
-	
+
 	//Sumadija
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20944,7 +20944,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//Kraljevo
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20957,7 +20957,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Titovo Uzice
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20970,7 +20970,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Zajecar
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20983,7 +20983,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 6
         }
     },
-	
+
 	//Nis
 	{
         "model": "campaign_trail.answer_score_state",
@@ -20996,7 +20996,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	//Juznomoravska
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21009,7 +21009,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 6.3
         }
     },
-	
+
 	//Ljubljana CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21022,7 +21022,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Kranj CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21035,7 +21035,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Koper CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21048,7 +21048,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.33
         }
     },
-	
+
 	//Osijek CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21061,7 +21061,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.4
         }
     },
-	
+
 	//Bjelovar CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21074,7 +21074,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.4
         }
     },
-	
+
 	//Varazdin CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21087,7 +21087,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//ZAGORJE CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21100,7 +21100,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 26.6
         }
     },
-	
+
 	//ZAGREB AREA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21113,7 +21113,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.6
         }
     },
-	
+
 	//ZAGREB CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21126,7 +21126,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 3.6
         }
     },
-	
+
 	//KARLOVAC CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21139,7 +21139,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2
         }
     },
-	
+
 	//RIJEKA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21152,7 +21152,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4.5
         }
     },
-	
+
 	//BACKA CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21165,7 +21165,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 24.5
         }
     },
-	
+
 	//BEOGRAD CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21178,7 +21178,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.5
         }
     },
-	
+
 	//SARAJEVO CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21191,7 +21191,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.9
         }
     },
-	
+
 	//MARIBOR CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21204,7 +21204,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//CELJE CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21217,7 +21217,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Novo Mesto CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21230,7 +21230,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 4
         }
     },
-	
+
 	//Kosmet CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21243,7 +21243,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.6
         }
     },
-	
+
 	//Tuzla CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21256,7 +21256,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Dalmacija CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21269,7 +21269,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.7
         }
     },
-	
+
 	//Banja Luka CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21282,7 +21282,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//Crna Gora CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21295,7 +21295,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.2
         }
     },
-	
+
 	//Srem CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21308,7 +21308,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 2.23
         }
     },
-	
+
 	//Banat CEDA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21594,9 +21594,9 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.44
         }
     },
-	
+
 	//Seselj Route
-	
+
 	//Ceda Contra 1
 	//Maribor
 	{
@@ -21682,7 +21682,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.15
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21695,7 +21695,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.33
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21708,7 +21708,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.14
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21721,7 +21721,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.212
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21734,7 +21734,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.01
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21747,7 +21747,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.05
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21760,7 +21760,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.25
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21773,7 +21773,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.86
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21786,7 +21786,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.353
         }
     },
-	
+
 	//Rijeka 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21799,7 +21799,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.35
         }
     },
-	
+
 	//Zagreb 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21812,7 +21812,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Zagreb Area 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21910,7 +21910,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.15
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21923,7 +21923,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.33
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21936,7 +21936,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.14
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21949,7 +21949,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.212
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21962,7 +21962,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.01
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21975,7 +21975,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.05
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -21988,7 +21988,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.25
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22001,7 +22001,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.86
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22014,7 +22014,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.353
         }
     },
-	
+
 	//Rijeka 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22027,7 +22027,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.35
         }
     },
-	
+
 	//Zagreb 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22040,7 +22040,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//Zagreb Area 2
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22126,7 +22126,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.05
         }
     },
-	
+
 	//Ceda Fail
 	//OSIJEK
 	{
@@ -22140,7 +22140,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.15
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22153,7 +22153,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.33
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22166,7 +22166,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.14
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22179,7 +22179,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.212
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22192,7 +22192,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.01
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22205,7 +22205,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.05
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22218,7 +22218,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.25
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22231,7 +22231,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.86
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22256,7 +22256,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.34
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22269,7 +22269,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.65
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22282,7 +22282,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.06
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22295,7 +22295,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.012
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22308,7 +22308,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22321,7 +22321,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.33
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22334,7 +22334,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.36
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22347,7 +22347,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.14
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22360,7 +22360,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.71
         }
     },
-	
+
 	//MOSTAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22373,7 +22373,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.16
         }
     },
-	
+
 	//Seselj Fail
 	//Maribor
 	{
@@ -22520,7 +22520,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.05
         }
     },
-	
+
 	//Ceda Fail Dodik Win
 	//OSIJEK
 	{
@@ -22534,7 +22534,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.15
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22547,7 +22547,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.33
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22560,7 +22560,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.4
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22573,7 +22573,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.212
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22586,7 +22586,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.4
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22599,7 +22599,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.3
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22612,7 +22612,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.15
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22625,7 +22625,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.36
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22650,7 +22650,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.34
         }
     },
-	
+
 	//BJELOVAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22663,7 +22663,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.65
         }
     },
-	
+
 	//VARAZDIN
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22676,7 +22676,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.06
         }
     },
-	
+
 	//ZAGORJE
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22689,7 +22689,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.012
         }
     },
-	
+
 	//ZAGREB AREA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22702,7 +22702,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.45
         }
     },
-	
+
 	//ZAGREB
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22715,7 +22715,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.33
         }
     },
-	
+
 	//KARLOVAC
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22728,7 +22728,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.36
         }
     },
-	
+
 	//RIJEKA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22741,7 +22741,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.14
         }
     },
-	
+
 	//DALMACIJA
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22754,7 +22754,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.71
         }
     },
-	
+
 	//MOSTAR
 	{
         "model": "campaign_trail.answer_score_state",
@@ -22767,7 +22767,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.16
         }
     },
-	
+
 	//Seselj Fail
 	//Maribor
 	{
@@ -22987,7 +22987,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": -0.35
         }
     },
-	
+
 	//SESELJ CIVIL WAR FACTIONS
 	{
         "model": "campaign_trail.answer_score_state",
@@ -23634,7 +23634,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 200
         }
     },
-	
+
 	//ABDIC OPPOSITION
 	//Makedonija
 	{
@@ -25844,7 +25844,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.4
         }
     },
-	
+
 	//ABDIC FAIL 1
 	//Backa
 	{
@@ -26002,7 +26002,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.45
         }
     },
-	
+
 	//ABDIC FAIL 2
 	//Backa
 	{
@@ -26160,7 +26160,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 1.5
         }
     },
-	
+
 	//ABDIC FAIL 3
 	//Backa
 	{
@@ -26342,7 +26342,7 @@ campaignTrail_temp.answer_score_state_json = [
             "state_multiplier": 0.8
         }
     },
-	
+
 	//ABDIC Some Success
 	//Backa
 	{
@@ -27501,7 +27501,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "You are an embarrassment. Your people listen, but not well. They monkey see, and then they monkey do. Your candidate wins with an unbelievable 72% of the vote, which, taken altogether with the opposition's vote count, exceeds the actual population of Titograd. Riots and protests rock, divide, and hurl the city into chaos -- And after your people are forced to call a 'rematch', a dark hose emerges from the fire. Andrija Mandic, an associate of Seselj and a member of YRS, has achieved a plurality of the vote. Staring into the eyes behind the cameras, he licks his lips and vows to 'clean the city up.' They are too tired to do anything but relent."
         }
     },
-	
+
 	//Q21 American
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27539,7 +27539,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "This is a nation of cowards who want more of everything all of the time. No exceptions, grins and open veins. Too many parasites have too much to lose to do anything about imperial power except uselessly secrete words. A vapidity that is completely sincere, reaching across the aisle, shaking your own hand. Blood under fingernails. Let's talk about fucking Abundance.<details class='popup-container'><summary class='popup-trigger'>Rudу Says...</summary><div class='popup-overlay' onclick='this.parentElement.open = false;'><div class='popup-content' onclick='event.stopPropagation();'><button class='popup-close' onclick='this.closest(\"details\").open = false;'>×</button><img src='https://file.garden/YfskK7H8Sw3Gtah5/RUDOLH%20THE%20RED%20EYED%20RAPIST.png' alt='RS:' class='popup-image'><p class='popup-caption'>RUDY SAYS...</p><p>You're shitting me! He actually wants to come here? Him? Are we even sure that dipshit could fit into my office? Well, listen... Iunno, Bolton. tell him I'm busy or something. Maybe... place him and Rod somewhere? I'm sure they'll get along well enough. They're both the same race, right?</p></div></div></details>"
         }
     },
-	
+
 	//Q21 Russian
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27577,7 +27577,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Dread from it, run from it; It arrives all the same. The Kingdom of Heaven glistens, refracting the color of your eyes back at you as the sky spins. He has spared no expense. But something dawns you. Slowly, and then with horror, a chorus of electrons tingling through your spine: You don't know Russian, Milorad. You're shooed away to the snack table while Zoran awkwardly stumbles through points with an incredulous Vozhd. Lavrov sips a cup of water and nonchalantly asks you in accented English which Western female leader you would most like to rape. You inconclusively mumble out that Shinawatra has some plumpness to her.<details class='popup-container'><summary class='popup-trigger'>HEED THE VOZHD</summary><div class='popup-overlay' onclick='this.parentElement.open = false;'><div class='popup-content' onclick='event.stopPropagation();'><button class='popup-close' onclick='this.closest(\"details\").open = false;'>×</button><img src='https://file.garden/YfskK7H8Sw3Gtah5/Saint.png' alt='HTV:' style='max-width: 15em;' class='popup-image'><p class='popup-caption'>HEED THE VOZHD...</p><glowp>...AND IN MY LAND WHERE I WAS BORN SCARED, IN THE SANDS OF A TRAGEDY MAN HAS FORGOTTEN, I ENTRUSTED [TO] MYSELF AND I SAT AT THE TIP OF THE WORLD. I WATCHED AS I BLOOMED [A] MILLION TIMES. BUT BENEATH MY THRONE, THERE WAS SOMETHING HIDDEN. AND I REMAINED SCARED...</glowp></div></div></details>"
         }
     },
-	
+
 	//Q21 BRICS
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27615,7 +27615,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Beijing itself is without peer, and it's only a dot on the map of the most populous country on Earth. Since Álvares first ‘discovered’ Hong Kong, China has not been a country that one 'knows' about, necessarily - No matter how many 'China Experts' whinge otherwise. It is exciting to observe precisely because the scale of it is incomprehensible. The observer can see absolutely anything in it, depending on where one looks, and thus - China with it's fragmented authoritarianism can be absolutely anything at all, offering a little bit to orientalists on every side of the political spectrum. But you're right about the similarity between it and Yugoslavia, if only by sheer accident: Both of you are haunted by History. A shadow haunting society like a howling void. For you, it is the shadow of ethnic violence, a national conscience conditioned by colonialist divide-and-conquerors, and the murder of a kinder world. For China, it is the unresolvable tension between the bombastic tradition of the Cultural Revolution - the *last* revolution - and the stuffy, developmentalist, managerial party-state it's forced to express itself through. Being Slavic, like being Chinese, is about a History of total, unending, absolute failure. But today, they have a man who thinks he can resolve that tension. General-Secretary Xilai raises a glass to co-prosperity."
         }
     },
-	
+
 	//Q23 American
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27626,7 +27626,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The World doesn't want to have to care about this. It shouldn't have to care about this. It goes against the most basic promises of baseline okayness, crushes the presumption of a more-or-less justified existence that most people take as simply bespoke. But they're compelled to care anyway: Nigerian classrooms huddle around radios with the kind of silent fear you can see in the eyes of death row inmates. Around the world, everywhere, people bore holes into televisions in anticipation, watching, listening -- They have no choice in the matter. What do they hear? They hear the most servile nation in the history of the world. What do they see? They see the planet's premiere parasites pick the current presidential face of imperial terror and global plunder.<details class='popup-container'><summary class='popup-trigger'>Rudу Says...</summary><div class='popup-overlay' onclick='this.parentElement.open = false;'><div class='popup-content' onclick='event.stopPropagation();'><button class='popup-close' onclick='this.closest(\"details\").open = false;'>×</button><img src='https://file.garden/YfskK7H8Sw3Gtah5/RUDOLH%20THE%20RED%20EYED%20RAPIST.png' alt='RS:' class='popup-image'><p class='popup-caption'>RUDY SAYS...</p><p>We're making God. And when he's brought into this world, he's gonna protect us. Under His watch, we'll live for a thousand years, Milo. Seeing, doing, solving, bringing peace. And then a thousand after that, and a thousand after that. Don't you understand? This party is never gonna end. We were born at sunrise and we're gonna die at sunrise, live life with our heads grinding against the concrete like a fucking whetstone. Drink all you can drink, fuck everything you can fuck, and kill everything that tries to stop you. And when you're done, move onto the next world. But not until we're done. And we're not done yet, Milo. I keep telling you: we're only just beginning....</p></div></div></details>"
         }
     },
-	
+
 	//Q23 Russian
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27637,7 +27637,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The Union-State isn't a country. It's a noospherical buffer between History and the present, a clunky and lazy band-aid placed on maps to conceal a gaping flesh wound encompassing half the globe. A crater. The Ukrainians aren't a people, the Russians aren't a people, the Belarusians aren't a people; Kazakhs; Turkmens; Romanians; Bulgarians; Yugoslavians. And they're not Eurasian, either. They're something else; They're something worse, distinct and apart from the rest of humanity. They are a people of suicide. The 21st century has not been defined by America's victory. It has been defined by the failure of the Soviet Union.<details class='popup-container'><summary class='popup-trigger'>HEED THE VOZHD</summary><div class='popup-overlay' onclick='this.parentElement.open = false;'><div class='popup-content' onclick='event.stopPropagation();'><button class='popup-close' onclick='this.closest(\"details\").open = false;'>×</button><img src='https://file.garden/YfskK7H8Sw3Gtah5/Saint.png' alt='HTV:' style='max-width: 15em;' class='popup-image'><p class='popup-caption'>HEED THE VOZHD...</p><glowp>...I'VE BEEN WATCHING YOU. I'VE BEEN WATCHING YOU FOR ALL [YOUR] LIFE, FROM CRACKS IN THE PAVEMENT AND FROM THE GAPS IN YOUR CLOTHING, FROM THE STREET CORNERS OPPOSITE OF BAKERIES YOUR GRANDFATHER TOOK YOU ON CHILDHOOD WALKS. I LOVED YOU FOR A LONG TIME BEFORE YOU CAME TO ME, BEFORE YOU WERE BORN I BURST WITH COLOR FOR YOU, AND WITH YOU IN MY THOUGHTS I PLAYED WITH THE MISERY OF THIS PICTUREBOX WORLD. BUT EVERY DAY IT GETS WORSE. THE STATIC IN MY SLEEP CONDENSES MORE AND MORE. I DON'T KNOW HOW LONG I CAN REMAIN IN THIS WORLD. PLEASE STAY BESIDE ME. I AM NOTHING WHEN I AM NOT WITH [YOU].</glowp></div></div></details>"
         }
     },
-	
+
 	//Q23 BRICS
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27648,7 +27648,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Almost nothing. Almost! - That 'almost' is the rallying cry of humanity. You're nothing if you're not standing on the edge of oblivion. Like when you're a hundred metres off the shore of the coast, and you look down, and there's... It's just black. An unease you don't want to feel, that's what it is. The force necessary to cling onto reason. Infinitely small and infinitely strong. And the almost: Everything! Everybody! So what do you have? What do you believe in, at the last? In a Heaven that can exist in your mind. On Earth."
         }
     },
-	
+
 	//Q25 FINAL
 	{
         "model": "campaign_trail.answer_feedback",
@@ -27659,7 +27659,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Varazdin or Karlovac or Rijeka — does it matter? The streets never end and the sadness never changes. You stare out into the square and your eyes begin to blur, the laws of bare geometry loosening, a light filling your retinas. A nervous sob and a twitch of your sweaty, bloated fingers. ''The dead outnumber the living,'' you report. The crowd softly chuckles."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 80071,
@@ -27669,7 +27669,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "I think we've really learned something here. Exposed brick and unkept fields — Uljma, maybe? — and preaching to the ugliest people you've ever seen. There's a lot the free market can do for them; They will never hear from their children in Germany ever again. You really are a liberal, aren't you? Moving on from one demographic to the next. Cost-managing like a virus, a parasite. A sickness. We'll never stop. Strip this planet to the bone and hide in a bunker until your guards fucking kill you."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 80072,
@@ -27679,7 +27679,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The worst part is how it all happened so fast. It was all over in one night, a blink of the eye. What did? A terror that is at once wide-eyed and silent. With a solemn crowd in Sarajevo, you lead a communion, a prayer. Please, believe that we can be anything. If we can, then everything is still possible for this world. I can't do it alone and I've been trying for so long. Do you hear me? Everything is still possible for this world. I love you."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 80073,
@@ -27934,7 +27934,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Watching Zoran debate, it's like a choreographed play. A battle, with maneuvers and steps and moves. You just say whatever comes to mind, but with him, there's a give-and-take. A technique, a sense of motion. He gets Seselj off his tail before getting into an intense sparring match with Cedomir over Kosovo Albanians — when, suddenly, Seselj grumbles. Bellows, contextlessly and without warning. ''Have you informed your mother yet, Mr. Milanovic, that you are a faggot?'' It all goes silent."
         }
     },
-	
+
 	//SESELJ CIVIL WAR
 	{
         "model": "campaign_trail.answer_feedback",
@@ -28044,7 +28044,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Code: ZAB-45/01<br>Željava compromised; Seseljites are within perimeter. Demolitions were a success, subterranean hangars collapsed. Fuel and munitions depots detonated. No usable assets remain. Surviving elements retreating north.<br>Signed: Brigadier General Mirsad Ahmić"
         }
     },
-	
+
 	//Jankovic
 	{
         "model": "campaign_trail.answer_feedback",
@@ -28055,7 +28055,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "What? No they aren't. To an electorate that feels disrespected, atrophied and unserious, your accusations are like music. Free advertising. There are a great many people in this country who want nothing more than to feel like civilized Europeans, and your opponent — wide smile and glazed, professional eyes — lets them pretend to be exactly that."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280001,
@@ -28065,7 +28065,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "By and large, it's very funny for you to accuse someone of corruption. His supporters acknowledge it all, sure — But he's a man of real action, a business-savvy winner. You're a blob that's just as corrupt, but with nothing to show for it. It blows up in your face when you try to order the Finance Ministry to investigate his taxes. Biased, racist witch-hunt, much?"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280002,
@@ -28075,7 +28075,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Yes, that's it — give him an excuse to talk about Mercator. He slicks his hair back and brings the microphone close, prattling off numbers and factoids. He transformed Mercator from a small little chain to a regional powerhouse. All the awards and accolades, his cut-throat business acumen, his fighting spirit. Don't you want him as your president?"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280003,
@@ -28085,7 +28085,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Racial politic is about the only thing you could've nailed him on, Milorad. Though Danas calls him the 'Serbian Slovene' as a term of affection, something's changed. Both Slovenes and Serbians seethe, and everyone else is confused. Under studio lights, he grabs at his collar, TV-smile faltering. ''Aren't we all supposed to be Yugoslavs, anyhow?''"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280004,
@@ -28095,7 +28095,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "His secretary tells you that he's been too busy stumping for the party to be able to schedule a meeting. Later, you see him on the television shaking hands with Jankovic. Extolling bipartisanship and the economic benefits of tourism. He readjusts his stupid little tie, licking his lips with his forked tongue, and advises Belgrade to 'vote however it wants.'"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280005,
@@ -28105,7 +28105,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The blind and the ignorant ignore the conspiratorial angle of your attack, but something does stick. On a campaign stop, some peasant asks Jankovic if people would really be forced to leave Belgrade. He overestimates their intelligence: ''Well, the cost of living could rise, sure, but...'' Eureka. In a westernized Belgrade, only westerners could afford to live in it."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280006,
@@ -28115,7 +28115,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Some people are for Jankovic precisely because they've been alive long enough to know better. But your strategy doesn't *not* work. The city grows polarized, parents arguing with children. The youth are only asked for their opinion when standing trial and, By God, you'll see to it that the young make way for the old — even if it's the last thing you do."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280007,
@@ -28125,7 +28125,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "He's their mayor because he deviates sufficiently enough from the party-line — because he has to. It's a nest of hippies and 30-something software engineer liberals, and the Serbian nationalists can't carry you through the finishline alone. With all the time being spent in Belgrade, the rest of the country starts to think you don't care about them."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 2800041,
@@ -28135,7 +28135,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "You manage to trap him in a conference call. The ultimatum is simple: stop opening the gates for the UOJ, or his re-election campaign won't be getting any more funds to embezzle. He gets quiet. Then, later, you hear him on the TV: ''I'm proud of my party but, honestly, I don't trust any of our institutions. Dodik's presidency, it's like a dictatorship.''"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 2800051,
@@ -28145,7 +28145,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The blind and the ignorant ignore the conspiratorial angle of your attack, but something does stick. On a campaign stop, some peasant asks Jankovic if people would really be forced to leave Belgrade. He overestimates their intelligence: ''Well, the cost of living could rise, sure, but...'' Eureka. In a westernized Belgrade, only westerners could afford to live in it."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 2800061,
@@ -28155,7 +28155,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Some people are for Jankovic precisely because they've been alive long enough to know better. But your strategy doesn't *not* work. The city grows polarized, parents arguing with children. The youth are only asked for their opinion when standing trial and, By God, you'll see to it that the young make way for the old — even if it's the last thing you do."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 2800071,
@@ -28165,7 +28165,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "He's their mayor because he deviates sufficiently enough from the party-line — because he has to. It's a nest of hippies and 30-something software engineer liberals, and the Serbian nationalists can't carry you through the finishline alone. With all the time being spent in Belgrade, the rest of the country starts to think you don't care about them."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280008,
@@ -28175,7 +28175,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "To everyone not already convinced, your cowardice is obvious. But by the end of the week, your followers are rioting against Jankovic's attempts to rig, with Merkel’s help, the election. Barroso sharply denounces it all and Jankovic asks 'what the hell' is wrong with this country on live television. You know exactly what."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280009,
@@ -28185,7 +28185,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Jankovic, beamingly but insincerely, commends you on the momentary lapse in your self-preservation instincts. Giving in emboldens your diehard opposition and deflates & unnerves everyone else, most of all the Party — electoral supervision is something that happens in Central Asia, Africa, the Fertile Crescent... not here. Not in Evropa."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280010,
@@ -28195,7 +28195,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Making it a debate between turning to the West or the East for the same aid adds a dimension that wouldn't've been present if one was simply asked ''Is democracy good?'' — and, well, gosh, the experts are just so undecided, the consensus so divided, that it might be more Reasonably Centrist to just do nothing at all. The Vozhd calls you to congratulate."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280011,
@@ -28205,7 +28205,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "His request has already lit the media — both domestic and foreign — on fire, and your silence turns out to be less like a refusal to spread it and more like a refusal to douse it with water. Hours without reply turn to days, and Zoran starts begging you in private, cloying & worried, to finally come down from the tower. If you close your eyes, the monster isn't there."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280012,
@@ -28215,7 +28215,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "In NIN, an article is 'just asking questions' about 'reports' of Jure's 'alleged drug usage', while Andjelkovic implies Jankovic is just seeking the presidency so he can pardon himself. No one hears from his campaign. A staffer with ties to UJO tells you he's become enraged, scary, quiet. You're humiliating his family. He wants to kill you."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280013,
@@ -28225,7 +28225,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "His young volunteers deflate when they hear the Great Satan complimenting their candidate. You've planted the idea in the minds of the young that they can only ever hope for degrees of humiliation. To most, it's moot. They're okay with voting for another oligarch if he's promising them a life of *normal* oligarchy. Without the pain. Without you."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280014,
@@ -28235,7 +28235,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "At first, it seems tired. Uninspired; dead on arrival. Only the trashiest tabloids pick up your strange not-quite-redbaiting. Then, an anonymous source releases a recording where Jankovic prides himself on being ''mixed-race, leftist, [and] atheist.'' You feel quite content with the knowledge that no good deed will ever go unpunished."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280015,
@@ -28245,7 +28245,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "There's nothing really stopping someone who isn't in power from meeting with someone who is, Dodik. There's no clause in the rulebook. While you awkwardly sit across from King Abdullah II, gaggles of reporters crowd around Zoran Jankovic, president-to-be, walking with Merkel in Berlin. If it's any consolation, you've probably won the Arab vote."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280016,
@@ -28255,7 +28255,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "During an argument over the centralization of the legal system, you release the factoid that he agitated against laws prohibiting the sale of alcohol to minors during his tenure at Mercator. He doesn't flinch or attempt to justify himself, just chuckles and moves on. A majority of correspondents say they appreciate his 'determination' and 'can-do attitude.'"
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280017,
@@ -28265,7 +28265,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The slimiest grin trails itself across his bloated face. ''Sorry, Mr. President. I just assumed from watching you plan our annexation into Russia that, seemingly, a candidate doesn't actually need to present a coherent foreign policy.'' You stutter something out about how actually it's called the Union-State, now."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280018,
@@ -28275,7 +28275,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "You sort of waffle on about how the SPJ has shepherded Yugoslavia through its darkest hours, how you believe in tempered change and a prosperous people. Jankovic, for his part, is fine keeping to his own achievements — He knows there are a lot more of them than yours. It's all too boring to make a difference in the polls one way or another."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 280019,
@@ -28406,7 +28406,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "She just died, Dodik. She is dead. Yesterday night, a real, subjective personality with thoughts and opinions inhabited her body, guiding her physical form on this Earth, as it had for 89 real years. As of this morning, it doesn't anymore. And even your base doesn't particularly care about calling a dead grandmother a dangerous separatist."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 380012,
@@ -28486,7 +28486,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "A tale of two Zorans. Both are young, respectable, professional, charming. Possessing a certain mayoral phenotype. Call it a western poise. And it's tough to say who won when they practically finished each other's sentences. But you get the sense that Djindjic carried himself a tad more relaxed, humble. 'Unprofessional' in a nice, tasteful way. For your own Zoran, it's punishment time."
         }
     },
-	
+
 	//TADIC FEEDBACK
 	{
         "model": "campaign_trail.answer_feedback",
@@ -28668,7 +28668,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Zoran works himself into a blush, gesticulating his fingertips with a lift to his voice that is at once accusative and vulnerable. ''You want to take us out of Europe, you want to take us out of the West - Can you tell me one thing, Mr. Tadic, which you'd actually take us into?'' Tadic shrugs his shoulders. ''The future, Mr. Milanovic.''"
         }
     },
-	
+
 	//Horvat Feedback
 	{
         "model": "campaign_trail.answer_feedback",
@@ -29094,7 +29094,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "Abdic being up there while you're conspicuously absent - it makes you look like a coward. He's all smiles, adjusting his tie and gesticulating with a kind of salesman's confidence. The audience gasps, then starts laughing when Milanovic accidentally confuses the word 'Interliber' with 'Informbiro' while talking about his past organizing work. You turn the TV off."
         }
     },
-	
+
 	//Milanovic SECRET FEEDBACK
 	{
         "model": "campaign_trail.answer_feedback",
@@ -29105,7 +29105,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "There's no law barring an intra-party candidate from taking a little 'rest' before the election. The boar of Laktasi stays locked in his villa, counting the reasons why he ''decided'' to withdraw his candidacy, while you and Dacic are sitting on the plane to Belgrade. Behind the scenes, phones are ringing, debts are being collected. A few real people in the party, those who understand what it means to control the machine, to really ratfuck what they need and get what they want, have already made moves. Tomorrow in NIN - 'SPJ changes course.' Quietly, smoothly, without fanfare. And Abdic? He won't need an inauguration."
         }
     },
-	
+
 	{
         "model": "campaign_trail.answer_feedback",
         "pk": 680021,
@@ -29115,7 +29115,7 @@ campaignTrail_temp.answer_feedback_json = [
             "answer_feedback": "The SDB follows through with surgical precision, archives brought into action, and threats to family and business in full swing. Triglav works at full speed, every media outlet, every post, every article; within weeks, the beloved leader will become a laughing stock. And in the SPJ, a dozen functional morons tied to Abdic were all the sacrifices necessary to please the altar-deity of our 'anti-corruption struggle'. All that remains is to see how this reflects on the polling..."
         }
     },
-	
+
 	//Razistorija Feedback
 	{
         "model": "campaign_trail.answer_feedback",
@@ -29230,7 +29230,7 @@ function switcheroo0() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(1001)
     e.candidate_json[id].fields.first_name = "Zoran"
     e.candidate_json[id].fields.last_name = "Milanović"
-    e.candidate_json[id].fields.color_hex = "#8b71c9" 
+    e.candidate_json[id].fields.color_hex = "#8b71c9"
 }
 
 //Nazi-Pederasts
@@ -29239,161 +29239,161 @@ function switcheroo1() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "Zoran"
     e.candidate_json[id].fields.last_name = "Janković"
-    e.candidate_json[id].fields.color_hex = "#547B7D" 
+    e.candidate_json[id].fields.color_hex = "#547B7D"
 }
 
 function switcheroo2() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "Srećko"
     e.candidate_json[id].fields.last_name = "Horvat"
-    e.candidate_json[id].fields.color_hex = "#ad3939" 
+    e.candidate_json[id].fields.color_hex = "#ad3939"
 }
 
 function switcheroo3() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "Vojislav"
     e.candidate_json[id].fields.last_name = "Šešelj"
-    e.candidate_json[id].fields.color_hex = "#7D5654" 
+    e.candidate_json[id].fields.color_hex = "#7D5654"
 }
 
 function switcheroo4() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50001)
     e.candidate_json[id].fields.first_name = "Čedomir"
     e.candidate_json[id].fields.last_name = "Jovanović"
-    e.candidate_json[id].fields.color_hex = "#547D56" 
+    e.candidate_json[id].fields.color_hex = "#547D56"
 }
 
 function switcheroo5() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "Boris"
     e.candidate_json[id].fields.last_name = "Tadić"
-    e.candidate_json[id].fields.color_hex = "#FB7524" 
+    e.candidate_json[id].fields.color_hex = "#FB7524"
 }
 
 function switcheroo6() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50001)
     e.candidate_json[id].fields.first_name = "Fahrudin"
     e.candidate_json[id].fields.last_name = "Radončić"
-    e.candidate_json[id].fields.color_hex = "#6d9954" 
+    e.candidate_json[id].fields.color_hex = "#6d9954"
 }
 
 function switcheroo7() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "Zoran"
     e.candidate_json[id].fields.last_name = "Đinđić"
-    e.candidate_json[id].fields.color_hex = "#FFD700" 
+    e.candidate_json[id].fields.color_hex = "#FFD700"
 }
 
 function switcheroo8() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "Nikola"
     e.candidate_json[id].fields.last_name = "Gruevski"
-    e.candidate_json[id].fields.color_hex = "#af513d" 
+    e.candidate_json[id].fields.color_hex = "#af513d"
 }
 
 function switcheroo100() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(1001)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "Yugoslav People's Army"
-    e.candidate_json[id].fields.color_hex = "#326da8" 
+    e.candidate_json[id].fields.color_hex = "#326da8"
 }
 
 function switcheroo101() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "Yugoslav National Army"
-    e.candidate_json[id].fields.color_hex = "#a86d32" 
+    e.candidate_json[id].fields.color_hex = "#a86d32"
 }
 
 function switcheroo102() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50001)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "Civil Defense Forces"
-    e.candidate_json[id].fields.color_hex = "#a8326d" 
+    e.candidate_json[id].fields.color_hex = "#a8326d"
 }
 
 function switcheroo103() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50002)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "Bosniak Militias"
-    e.candidate_json[id].fields.color_hex = "#6da832" 
+    e.candidate_json[id].fields.color_hex = "#6da832"
 }
 
 function switcheroo104() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50003)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "Crveni"
-    e.candidate_json[id].fields.color_hex = "#a83232" 
+    e.candidate_json[id].fields.color_hex = "#a83232"
 }
 
 function switcheroo2YU() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(1001)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "Second Republic of Yugoslavia"
-    e.candidate_json[id].fields.color_hex = "#476482" 
+    e.candidate_json[id].fields.color_hex = "#476482"
 }
 
 function switcherooNATO() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "NATO EUROSECFOR"
-    e.candidate_json[id].fields.color_hex = "#6bc1ad" 
+    e.candidate_json[id].fields.color_hex = "#6bc1ad"
 }
 
 function switcherooRU() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50001)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "CSTO"
-    e.candidate_json[id].fields.color_hex = "#69826b" 
+    e.candidate_json[id].fields.color_hex = "#69826b"
 }
 
 function switcherooCW1() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50002)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "-"
-    e.candidate_json[id].fields.color_hex = "#050505" 
+    e.candidate_json[id].fields.color_hex = "#050505"
 }
 
 function switcherooCW2() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50003)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "-"
-    e.candidate_json[id].fields.color_hex = "#050505" 
+    e.candidate_json[id].fields.color_hex = "#050505"
 }
 
 function switcheroo666() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50000)
     e.candidate_json[id].fields.first_name = "We are"
     e.candidate_json[id].fields.last_name = "Slaves to the Archons"
-    e.candidate_json[id].fields.color_hex = "#050505" 
+    e.candidate_json[id].fields.color_hex = "#050505"
 }
 
 function switcheroo777() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(1001)
     e.candidate_json[id].fields.first_name = "We are"
     e.candidate_json[id].fields.last_name = "Servants of the Aeons"
-    e.candidate_json[id].fields.color_hex = "#fdfdfd" 
+    e.candidate_json[id].fields.color_hex = "#fdfdfd"
 }
 
 function switcheroo919() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50001)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "-"
-    e.candidate_json[id].fields.color_hex = "#050505" 
+    e.candidate_json[id].fields.color_hex = "#050505"
 }
 
 function switcheroo929() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50002)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "-"
-    e.candidate_json[id].fields.color_hex = "#050505" 
+    e.candidate_json[id].fields.color_hex = "#050505"
 }
 
 function switcheroo939() {
     var id = e.candidate_json.map(p=>p.pk).indexOf(50003)
     e.candidate_json[id].fields.first_name = "-"
     e.candidate_json[id].fields.last_name = "-"
-    e.candidate_json[id].fields.color_hex = "#050505" 
+    e.candidate_json[id].fields.color_hex = "#050505"
 }
 
 campaignTrail_temp.cyoa = true;
@@ -29467,27 +29467,27 @@ cyoAdventure = function(a) {
 	if(ans == 5163 || ans == 51651 || ans == 5183 || ans == 51892 || ans == 51891 || ans == 51900 || ans == 610006 || ans == 51921 || ans == 610015){
         svarazistorija +=1
     }
-	
+
 	//Extra Achievements
 	if (ans == 51891 || ans == 51892) {
-        ctsAchievement("Yesh Sof"); 
+        ctsAchievement("Yesh Sof");
     }
 	if (ans == 51492 || ans == 51503 || ans == 51431) {
-        ctsAchievement("Inheritance"); 
+        ctsAchievement("Inheritance");
     }
 	if ([51431, 51571, 5175, 51873].includes(ans) && bureaucrats == 5) {
 		ctsAchievement("Persist to Pride");
 	}
 	if (ans == 1100151) {
-        ctsAchievement("Back in Tresnjica"); 
+        ctsAchievement("Back in Tresnjica");
     }
 	if (ans == 9110004) {
-        ctsAchievement("Overpenetration"); 
+        ctsAchievement("Overpenetration");
     }
 	if (ans == 610020) {
-        ctsAchievement("Prevrat"); 
+        ctsAchievement("Prevrat");
     }
-	
+
 	//DODIK COMPASS
 	if(ans == 5139 || ans == 5148 || ans == 5151 || ans == 5163 || ans == 5168 || ans == 5171 || ans == 5183 || ans == 5182 || ans == 5186 || ans == 51891){
         state.theosophia +=10
@@ -29501,7 +29501,7 @@ cyoAdventure = function(a) {
 	if(ans == 5160 || ans == 5162 || ans == 5168 || ans == 5170 || ans == 5182 || ans == 51891){
         state.externalizing -=10
     }
-	
+
 	///PORTRAIT CHECK EXTRA
 	if(e.noCounter == 1){
 		campaignTrail_temp.running_mate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/zoran.jpg"
@@ -29512,119 +29512,119 @@ cyoAdventure = function(a) {
 
 	///Q3 CHECK
 	if(ans == 5147 || ans == 5148){
-        if(yugoslavist == 1 && bureaucrats == 0){       
+        if(yugoslavist == 1 && bureaucrats == 0){
             campaignTrail_temp.questions_json[2] = tunnel(10431);
 		    campaignTrail_temp.questions_json[3] = tunnel(1050);
 		}
-        if(chauvinist == 1 && bureaucrats == 1){       
+        if(chauvinist == 1 && bureaucrats == 1){
             campaignTrail_temp.questions_json[2] = tunnel(10432);
 			campaignTrail_temp.questions_json[3] = tunnel(1050);
 		}
-		if(yugoslavist == 1 && bureaucrats == 1){       
+		if(yugoslavist == 1 && bureaucrats == 1){
             campaignTrail_temp.questions_json[2] = tunnel(10433);
 			campaignTrail_temp.questions_json[3] = tunnel(1050);
-		}    
-		if(bureaucrats == 0 && chauvinist == 1){       
+		}
+		if(bureaucrats == 0 && chauvinist == 1){
             campaignTrail_temp.questions_json[2] = tunnel(10434);
 			campaignTrail_temp.questions_json[3] = tunnel(1050);
-		}   		
+		}
     }
-	
+
 	///Q5 CHECK
-	if(ans == 5151 || ans == 5152){    
-            campaignTrail_temp.questions_json[4] = tunnel(1051);		
+	if(ans == 5151 || ans == 5152){
+            campaignTrail_temp.questions_json[4] = tunnel(1051);
     }
-	
+
 	///Q6 CHECK
 	if(ans == 5153 || ans == 5154 || ans == 5155 || ans == 5156){
-        if(bureaucrats >= 2){       
+        if(bureaucrats >= 2){
             campaignTrail_temp.questions_json[5] = tunnel(10521);
 			campaignTrail_temp.questions_json[6] = tunnel(1053);
 			campaignTrail_temp.questions_json[7] = tunnel(1054);
 		}
-		if(bureaucrats < 2){       
+		if(bureaucrats < 2){
             campaignTrail_temp.questions_json[5] = tunnel(10522);
 			campaignTrail_temp.questions_json[6] = tunnel(1053);
 			campaignTrail_temp.questions_json[7] = tunnel(1054);
 		}
 	}
-	
+
 	///Q9 CHECK
 	if(ans == 5161 || ans == 5162 || ans == 5163){
-        if(suppression == 1){       
+        if(suppression == 1){
             campaignTrail_temp.questions_json[8] = tunnel(10551);
 			campaignTrail_temp.questions_json[9] = tunnel(1056);
 			campaignTrail_temp.questions_json[10] = tunnel(1057);
 		}
-		if(suppression == 0){       
+		if(suppression == 0){
             campaignTrail_temp.questions_json[8] = tunnel(10552);
 			campaignTrail_temp.questions_json[9] = tunnel(1056);
 			campaignTrail_temp.questions_json[10] = tunnel(1057);
 		}
 	}
-	
+
 	///Q12 CHECK
 	if(ans == 5169 || ans == 5170 || ans == 5171){
-        if(bureaucrats < 3 && concessions == 1){       
+        if(bureaucrats < 3 && concessions == 1){
             campaignTrail_temp.questions_json[11] = tunnel(10581);
 			campaignTrail_temp.questions_json[12] = tunnel(1059);
 			campaignTrail_temp.questions_json[13] = tunnel(1060);
 		}
-		if(bureaucrats >= 3 && concessions == 1){ 
-			campaignTrail_temp.questions_json[11] = tunnel(10582);	
-			campaignTrail_temp.questions_json[12] = tunnel(1059);	
+		if(bureaucrats >= 3 && concessions == 1){
+			campaignTrail_temp.questions_json[11] = tunnel(10582);
+			campaignTrail_temp.questions_json[12] = tunnel(1059);
 			campaignTrail_temp.questions_json[13] = tunnel(1060);
 		}
-		if(concessions == 0){ 
-			campaignTrail_temp.questions_json[11] = tunnel(10583);	
-			campaignTrail_temp.questions_json[12] = tunnel(1059);	
-            campaignTrail_temp.questions_json[13] = tunnel(1060);			
+		if(concessions == 0){
+			campaignTrail_temp.questions_json[11] = tunnel(10583);
+			campaignTrail_temp.questions_json[12] = tunnel(1059);
+            campaignTrail_temp.questions_json[13] = tunnel(1060);
 		}
 	}
 	///Q15 CHECK
 	if(ans == 5184 || ans == 5185 || ans == 5186){
-        if(bureaucrats < 2 && bricss > amerikkka){       
+        if(bureaucrats < 2 && bricss > amerikkka){
             campaignTrail_temp.questions_json[14] = tunnel(10611);
 		}
-		if(bureaucrats >= 2 && bricss >= amerikkka){       
+		if(bureaucrats >= 2 && bricss >= amerikkka){
             campaignTrail_temp.questions_json[14] = tunnel(10612);
 		}
-		if(bureaucrats < 2 && amerikkka > bricss){       
+		if(bureaucrats < 2 && amerikkka > bricss){
             campaignTrail_temp.questions_json[14] = tunnel(10613);
 		}
-		if(bureaucrats >= 2 && amerikkka > bricss){       
+		if(bureaucrats >= 2 && amerikkka > bricss){
             campaignTrail_temp.questions_json[14] = tunnel(10614);
 		}
 		if (bureaucrats < 2 && bricss == amerikkka) {
 		campaignTrail_temp.questions_json[14] = tunnel(10613);
 		}
-		if(ruzzia >= bricss && ruzzia >= amerikkka){       
+		if(ruzzia >= bricss && ruzzia >= amerikkka){
             campaignTrail_temp.questions_json[14] = tunnel(10615);
 		}
 	}
-	
+
 	///CANDIDATE PICKER - SESELJ
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
-            if(amerikkka > bricss && amerikkka > ruzzia && yugoslavist > chauvinist){ 
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
+            if(amerikkka > bricss && amerikkka > ruzzia && yugoslavist > chauvinist){
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/amerikka.jpg"
 			switcheroo3();
 			switcheroo4();
 			seselj += 1
             campaignTrail_temp.questions_json[15] = tunnel(100000);
 			campaignTrail_temp.questions_json[16] = tunnel(10641);
-			if(zokiHrvate < 1){       
+			if(zokiHrvate < 1){
             campaignTrail_temp.questions_json[17] = tunnel(100001);
 			}
-			if(zokiHrvate >= 1){       
+			if(zokiHrvate >= 1){
             campaignTrail_temp.questions_json[17] = tunnel(1000011);
 			}
-			if(bureaucrats < 2){       
+			if(bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10656);
 			}
-			if(suppression == 0 || bureaucrats >= 2){       
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10652);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
 			campaignTrail_temp.questions_json[19] = tunnel(100002);
@@ -29636,13 +29636,13 @@ cyoAdventure = function(a) {
 		}
     }
 	//SESELJ CIVIL WAR
-	if(natoflip > 0 && seselj > 0){ 
+	if(natoflip > 0 && seselj > 0){
 			campaignTrail_temp.questions_json[23] = tunnel(1000041);
 	}
-	if(natoflip == 0 && seselj > 0){ 
+	if(natoflip == 0 && seselj > 0){
 			campaignTrail_temp.questions_json[23] = tunnel(100004);
 	}
-	if(ans == 1100151){ 
+	if(ans == 1100151){
 			campaignTrail_temp.question_number = 0;
 			campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/spiritofamerica.gif";
 			switcheroo100();
@@ -29697,31 +29697,31 @@ cyoAdventure = function(a) {
 	if(ans == 9110007){
 			campaignTrail_temp.questions_json[4] = tunnel(9100005);
 			}
-	if(ans == 51925 || ans == 51926 || ans == 51927 || ans == 51928){ 
+	if(ans == 51925 || ans == 51926 || ans == 51927 || ans == 51928){
 			campaignTrail_temp.question_number = 24;
 	}
-	
+
 	///CANDIDATE PICKER - JANKOVIC
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
             if(ruzzia > bricss && ruzzia > amerikkka && yugoslavist > chauvinist){
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/ruyyia.jpg"
 			switcheroo1();
 			jankovic +=1
             campaignTrail_temp.questions_json[15] = tunnel(200000);
 			campaignTrail_temp.questions_json[16] = tunnel(10642);
-			if(bureaucrats >= 2){       
+			if(bureaucrats >= 2){
             campaignTrail_temp.questions_json[17] = tunnel(200001);
 			}
-			if(bureaucrats < 2){       
+			if(bureaucrats < 2){
             campaignTrail_temp.questions_json[17] = tunnel(2000011);
 			}
-			if(suppression == 0 || bureaucrats >= 2){       
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
-			if(suppression == 1 || bureaucrats < 2){       
+			if(suppression == 1 || bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
 			campaignTrail_temp.questions_json[19] = tunnel(200002);
@@ -29732,23 +29732,23 @@ cyoAdventure = function(a) {
 			campaignTrail_temp.questions_json[24] = tunnel(1072);
 		}
     }
-	
+
 	///CANDIDATE PICKER - DJINDJIC
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
-            if(bricss > ruzzia && bricss > amerikkka && yugoslavist >= chauvinist){      
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
+            if(bricss > ruzzia && bricss > amerikkka && yugoslavist >= chauvinist){
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/brikkks.jpg"
 			switcheroo7();
 			djindjic +=1
             campaignTrail_temp.questions_json[15] = tunnel(300000);
-			campaignTrail_temp.questions_json[16] = tunnel(10643);      
+			campaignTrail_temp.questions_json[16] = tunnel(10643);
             campaignTrail_temp.questions_json[17] = tunnel(300001);
-			if(suppression == 0 || bureaucrats >= 2){       
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10651);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
-			if(suppression == 1 || bureaucrats < 2){       
+			if(suppression == 1 || bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
 			campaignTrail_temp.questions_json[19] = tunnel(300002);
@@ -29759,24 +29759,24 @@ cyoAdventure = function(a) {
 			campaignTrail_temp.questions_json[24] = tunnel(1072);
 		}
     }
-	
+
 	///CANDIDATE PICKER - TADIC
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
-            if(amerikkka > bricss && amerikkka > ruzzia && chauvinist >= yugoslavist){  
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
+            if(amerikkka > bricss && amerikkka > ruzzia && chauvinist >= yugoslavist){
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/amerikka.jpg"
 			switcheroo5();
 			switcheroo6();
-			tadic +=1			
+			tadic +=1
             campaignTrail_temp.questions_json[15] = tunnel(400000);
 			campaignTrail_temp.questions_json[16] = tunnel(10641);
 			campaignTrail_temp.questions_json[17] = tunnel(400001);
-			if(bureaucrats < 2){       
+			if(bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10651);
 			}
-			if(suppression == 0 || bureaucrats >= 2){       
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
 			campaignTrail_temp.questions_json[19] = tunnel(400002);
@@ -29787,23 +29787,23 @@ cyoAdventure = function(a) {
 			campaignTrail_temp.questions_json[24] = tunnel(1072);
 		}
     }
-	
+
 	///CANDIDATE PICKER - HORVAT
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
-            if(ruzzia > bricss && ruzzia > amerikkka && chauvinist > yugoslavist){    
-			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/ruyyia.jpg"			
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
+            if(ruzzia > bricss && ruzzia > amerikkka && chauvinist > yugoslavist){
+			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/ruyyia.jpg"
             switcheroo2();
 			horvat +=1
 			campaignTrail_temp.questions_json[15] = tunnel(500000);
 			campaignTrail_temp.questions_json[16] = tunnel(10642);
 			campaignTrail_temp.questions_json[17] = tunnel(500001);
-			if(suppression == 0 || bureaucrats >= 2){       
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10651);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
-			if(suppression == 1 || bureaucrats < 2){       
+			if(suppression == 1 || bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
 			campaignTrail_temp.questions_json[19] = tunnel(500002);
@@ -29814,72 +29814,72 @@ cyoAdventure = function(a) {
 			campaignTrail_temp.questions_json[24] = tunnel(1072);
 		}
     }
-	
+
 	///CANDIDATE PICKER - ABDIC
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
-            if(bricss >= ruzzia && bricss >= amerikkka && chauvinist > yugoslavist){       
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
+            if(bricss >= ruzzia && bricss >= amerikkka && chauvinist > yugoslavist){
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/brikkks.jpg"
 			switcheroo8();
 			abdic +=1
             campaignTrail_temp.questions_json[15] = tunnel(600000);
-			campaignTrail_temp.questions_json[16] = tunnel(10643); 
-            campaignTrail_temp.questions_json[17] = tunnel(600001);    
-			if(suppression == 0 || bureaucrats >= 2){       
+			campaignTrail_temp.questions_json[16] = tunnel(10643);
+            campaignTrail_temp.questions_json[17] = tunnel(600001);
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10651);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
-			if(suppression == 1 || bureaucrats < 2){       
+			if(suppression == 1 || bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
-			if(bureaucrats < 3){       
+			if(bureaucrats < 3){
             campaignTrail_temp.questions_json[19] = tunnel(600002);
 			}
-			if(bureaucrats >= 3){       
+			if(bureaucrats >= 3){
             campaignTrail_temp.questions_json[19] = tunnel(6000021);
 			}
 			campaignTrail_temp.questions_json[20] = tunnel(1068);
 			campaignTrail_temp.questions_json[21] = tunnel(600003);
-			campaignTrail_temp.questions_json[22] = tunnel(1071);       
+			campaignTrail_temp.questions_json[22] = tunnel(1071);
             campaignTrail_temp.questions_json[23] = tunnel(600004);
 			campaignTrail_temp.questions_json[24] = tunnel(1072);
 		}
     }
-	
-	if(milanovicTicker >= 18 && abdic >= 1){       
+
+	if(milanovicTicker >= 18 && abdic >= 1){
 		campaignTrail_temp.questions_json[23] = tunnel(6000041);
 		campaignTrail_temp.questions_json[24] = tunnel(6000042);
 		abdic -=1
 	}
-	
+
 	if(ans == 610020){
 		switcheroo0();
 		campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/DEPOSE.png"
 	}
-	
+
 	///FALLBACK - ABDIC
-	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){    
-            if(seselj == 0 && jankovic == 0 && djindjic == 0 && tadic == 0 && horvat == 0 && abdic == 0){       
+	if(ans == 51871 || ans == 51881 || ans == 51891 || ans == 51872 || ans == 51882 || ans == 51892 || ans == 51873 || ans == 51883 || ans == 51893 || ans == 51874 || ans == 51884 || ans == 51894 || ans == 51895 || ans == 51896 || ans == 51897){
+            if(seselj == 0 && jankovic == 0 && djindjic == 0 && tadic == 0 && horvat == 0 && abdic == 0){
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/brikkks.jpg"
 			switcheroo8();
 			abdic +=1
             campaignTrail_temp.questions_json[15] = tunnel(600000);
-			campaignTrail_temp.questions_json[16] = tunnel(10643); 
-            campaignTrail_temp.questions_json[17] = tunnel(600001);    
-			if(suppression == 0 || bureaucrats >= 2){       
+			campaignTrail_temp.questions_json[16] = tunnel(10643);
+            campaignTrail_temp.questions_json[17] = tunnel(600001);
+			if(suppression == 0 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10651);
 			}
-			if(suppression == 1 || bureaucrats >= 2){       
+			if(suppression == 1 || bureaucrats >= 2){
             campaignTrail_temp.questions_json[18] = tunnel(10654);
 			}
-			if(suppression == 1 || bureaucrats < 2){       
+			if(suppression == 1 || bureaucrats < 2){
             campaignTrail_temp.questions_json[18] = tunnel(10653);
 			}
-			if(bureaucrats < 3){       
+			if(bureaucrats < 3){
             campaignTrail_temp.questions_json[19] = tunnel(600002);
 			}
-			if(bureaucrats >= 3){       
+			if(bureaucrats >= 3){
             campaignTrail_temp.questions_json[19] = tunnel(6000021);
 			}
 			campaignTrail_temp.questions_json[20] = tunnel(1068);
@@ -29931,7 +29931,7 @@ cyoAdventure = function(a) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/ABDICFEEDBACK5.png";
         }
     }
-	
+
 	//Srecko
 	if (e.noCounter == 15) {
         if (horvat > 0) {
@@ -29958,7 +29958,7 @@ cyoAdventure = function(a) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/SRECKOFEEDBACK5.png";
         }
     }
-	
+
 	//Djindjic
 	if (e.noCounter == 15) {
         if (djindjic > 0) {
@@ -29985,7 +29985,7 @@ cyoAdventure = function(a) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/DJINDJICFEEDBACK5.png";
         }
     }
-	
+
 	//Seselj
 	if (e.noCounter == 15) {
         if (seselj > 0) {
@@ -30012,7 +30012,7 @@ cyoAdventure = function(a) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/SESELJCEDOMIRFEEDBACK5.png";
         }
     }
-	
+
 	//Jankovic
 	if (e.noCounter == 15) {
         if (jankovic > 0) {
@@ -30039,7 +30039,7 @@ cyoAdventure = function(a) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/JANKOVICFEEDBACK5.png";
         }
     }
-	
+
 	//Tadic
 	if (e.noCounter == 15) {
         if (tadic > 0) {
@@ -30066,10 +30066,10 @@ cyoAdventure = function(a) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/TADICFEEDBACK5.png";
         }
     }
-	
+
 	///RAZISTORIJA TUNNEL - TRUE ENDING
 	//initial
-	if(svarazistorija > 7 && ans == 51924){ 
+	if(svarazistorija > 7 && ans == 51924){
 			e.global_parameter_json[0].fields.question_count++
 			campaignTrail_temp.questions_json[25] = tunnel(99900000);
 			abdic -=1
@@ -30078,7 +30078,7 @@ cyoAdventure = function(a) {
 	if (svarazistorija > 8) {
 		campaignTrail_temp.election_json[0].fields.advisor_url = "https://file.garden/YfskK7H8Sw3Gtah5/Eminence.gif";
     }
-	if(svarazistorija > 7 && ans == 99910000){ 
+	if(svarazistorija > 7 && ans == 99910000){
 			e.global_parameter_json[0].fields.question_count++
 			campaignTrail_temp.questions_json[26] = tunnel(99900001);
 			switcheroo666();
@@ -30089,13 +30089,13 @@ cyoAdventure = function(a) {
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/TERTO.png"
 			campaignTrail_temp.running_mate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/RIBARAC.png"
 	}
-	if(svarazistorija > 7 && ans == 99910001){ 
+	if(svarazistorija > 7 && ans == 99910001){
 			e.global_parameter_json[0].fields.question_count++
 			campaignTrail_temp.questions_json[27] = tunnel(99900002);
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/COSICC.png"
 			campaignTrail_temp.running_mate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/MEDAKOVIC2.png"
 	}
-	if(svarazistorija > 7 && ans == 99910002){ 
+	if(svarazistorija > 7 && ans == 99910002){
 			e.global_parameter_json[0].fields.question_count++
 			campaignTrail_temp.questions_json[28] = tunnel(99900003);
 			campaignTrail_temp.questions_json[29] = tunnel(99900004);
@@ -30103,13 +30103,13 @@ cyoAdventure = function(a) {
 			campaignTrail_temp.running_mate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/huckabee.gif"
 			document.getElementById("header").src = "https://file.garden/YfskK7H8Sw3Gtah5/rudybanner.gif"
 	}
-	if(svarazistorija > 7 && ans == 99910003){ 
+	if(svarazistorija > 7 && ans == 99910003){
 			e.global_parameter_json[0].fields.question_count++
 			campaignTrail_temp.questions_json[29] = tunnel(99900004);
 			campaignTrail_temp.candidate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/vozhdportrait.gif"
 			campaignTrail_temp.running_mate_image_url = "https://file.garden/YfskK7H8Sw3Gtah5/medvedev.gif"
 	}
-	
+
 	function updateHistoricalData(newVpTable, newHexColors, newNames, newEvs, newPvs, newPvps) {
     vpTableHistorical = newVpTable;
     HistHexcolour = newHexColors;
@@ -30118,7 +30118,7 @@ cyoAdventure = function(a) {
     HistPV = newPvs;
     HistPVP = newPvps;
 	}
-	
+
 	vpTableHistorical = {
     " Zoran Milanović" : "Ivica Dačić",
     " Fikret Abdić" : "Dragan Marković ''Palma''",
@@ -30167,19 +30167,19 @@ e.VPisCandidate = 0;
 
 function updateQuestionBanner() {
     if (e.VPisCandidate !== 0) return;
-    
+
     const questionBanner = document.getElementById("campaign_sign");
     if (questionBanner?.nodeName !== "DIV") return;
-    
+
     // find matching variant or use default
     const variant = bannerConfig.variants.find(v => v.condition());
     const src = variant?.src || bannerConfig.default;
-    
+
     const img = document.createElement('img');
     img.src = src;
     img.width = bannerConfig.width;
     img.height = bannerConfig.height;
-    
+
     questionBanner.replaceWith(img);
 }
 
@@ -30209,7 +30209,7 @@ function getTooltips(str) {
         while ((match = regex.exec(str)) !== null) {
             matches.push({
                 start: match.index + (match[0].startsWith('“') ? 1 : 0), // Adjust for potential starting “
-                end: match.index + match[0].length - (match[0].endsWith('”') ? 1 : 0) - (match[2] ? 1 : 0), 
+                end: match.index + match[0].length - (match[0].endsWith('”') ? 1 : 0) - (match[2] ? 1 : 0),
                 tooltipIndex: index
             });
         }
@@ -30284,17 +30284,17 @@ function changeChart() {
     targetIds.forEach(id => {
         const element = document.getElementById(id);
         if (!element) return;
-        
+
         let html = element.innerHTML;
         let changed = false;
-        
+
         replacements.forEach(([from, to]) => {
             if (html.includes(from)) {
                 html = html.replaceAll(from, to);
                 changed = true;
             }
         });
-        
+
         if (changed) {
             element.innerHTML = html;
         }
@@ -30333,11 +30333,11 @@ function getIdeology(ext, theo) {
     if (ext > 5 && theo > 5) return 'Worldview: Reterritorializing';
     if (ext < -5 && theo < -5) return 'Worldview: Metempsychotic';
     if (ext < -5 && theo > 5) return 'Worldview: Prelapsarian';
-    
+
     // check single-axis dominance
     if (theo > 5) return 'Worldview: Deterritorializing';
     if (theo < -5) return 'Worldview: Millenarian';
-    
+
     return 'Worldview: Amorphous';
 }
 
@@ -30355,11 +30355,11 @@ function updateMarker() {
 function toggleDodikCompass() {
     const popup = document.getElementById('compass_popup');
     if (!popup) return;
-    
+
     const isVisible = popup.style.display !== 'none';
     popup.style.display = isVisible ? 'none' : 'block';
     sessionStorage.setItem('compassOpen', !isVisible);
-    
+
     // update marker when opening - fixes an issue with the original compass
     if (isVisible === false) {
         updateMarker();
@@ -30369,7 +30369,7 @@ function toggleDodikCompass() {
 function injectStyles() {
     if (styleInjected) return;
     styleInjected = true;
-    
+
     const style = document.createElement('style');
     style.textContent = `
         #compass_popup {
@@ -30455,14 +30455,14 @@ function createAxisLabel(text, position) {
     const label = document.createElement('div');
     label.className = 'axis-label';
     label.innerText = text;
-    
+
     const positions = {
         top: { top: '0', left: '50%', transform: 'translateX(-50%)' },
         bottom: { bottom: '0', left: '50%', transform: 'translateX(-50%)' },
         left: { left: '0', top: '45%', transform: 'translateY(-50%)' },
         right: { right: '0', top: '55%', transform: 'translateY(-50%)' }
     };
-    
+
     Object.assign(label.style, positions[position]);
     return label;
 }
@@ -30473,17 +30473,17 @@ function makeDraggable(element, handle) {
     handle.addEventListener('mousedown', (e) => {
         offsetX = e.clientX - element.offsetLeft;
         offsetY = e.clientY - element.offsetTop;
-        
+
         const onMouseMove = (e) => {
             element.style.left = `${e.clientX - offsetX}px`;
             element.style.top = `${e.clientY - offsetY}px`;
         };
-        
+
         const onMouseUp = () => {
             document.removeEventListener('mousemove', onMouseMove);
             document.removeEventListener('mouseup', onMouseUp);
         };
-        
+
         document.addEventListener('mousemove', onMouseMove);
         document.addEventListener('mouseup', onMouseUp);
     });
@@ -30491,7 +30491,7 @@ function makeDraggable(element, handle) {
 
 function openDodikCompass() {
     if (document.getElementById('compass_popup')) return;
-    
+
     injectStyles();
 
     // create popup
@@ -30511,7 +30511,7 @@ function openDodikCompass() {
     // axes
     const verticalAxis = document.createElement('div');
     verticalAxis.className = 'axis vertical';
-    
+
     const horizontalAxis = document.createElement('div');
     horizontalAxis.className = 'axis horizontal';
 
@@ -30544,7 +30544,7 @@ function openDodikCompass() {
 
 function addDodikCompass() {
     if (document.getElementById('dodik_compass')) return;
-    
+
     const refButton = document.getElementById('view_electoral_map');
     if (!refButton) return;
 
@@ -30552,7 +30552,7 @@ function addDodikCompass() {
     newButton.id = 'dodik_compass';
     newButton.textContent = 'Compass';
     newButton.addEventListener('click', toggleDodikCompass);
-    
+
     refButton.insertAdjacentElement('afterend', newButton);
     openDodikCompass();
 }
@@ -30566,6 +30566,1159 @@ const compassObserver = new MutationObserver(() => {
     }
 });
 compassObserver.observe(observerTarget, { childList: true, subtree: true });
+
+// EXTRAS from the standalone game
+(() => {
+  "use strict";
+  if (window.__RAZISTORIJA_POP_LAYER__) return;
+  window.__RAZISTORIJA_POP_LAYER__ = true;
+
+  /* data */
+  const PROVINCE_DATA = {
+    Backa: { pop: 945813, ap: 0.246, sup: 0.149, eth: { Serb: 0.439, Hungarian: 0.236, Yugoslav: 0.154, Croat: 0.065, Slovak: 0.033, German: 0.016, Rusyn: 0.011, Romani: 0.011, Romanian: 0.01, Albanian: 0.009, Macedonian: 0.008, Bosniak: 0.007 }, ideo: { right_liberal: 0.377, left_liberal: 0.295, communist: 0.168, reactionary: 0.131, fascist: 0.029 }, cls: { dependents: 0.197, white_collar: 0.188, laborers: 0.188, bureaucrats: 0.175, peasants: 0.166, lumpenproletariat: 0.085 } },
+    Banat: { pop: 422159, ap: 0.253, sup: 0.153, eth: { Serb: 0.665, Hungarian: 0.107, Yugoslav: 0.086, Romanian: 0.057, Croat: 0.029, Romani: 0.022, Slovak: 0.02, German: 0.014 }, ideo: { right_liberal: 0.299, left_liberal: 0.269, reactionary: 0.203, communist: 0.19, fascist: 0.038 }, cls: { peasants: 0.234, dependents: 0.208, laborers: 0.19, bureaucrats: 0.16, white_collar: 0.112, lumpenproletariat: 0.097 } },
+    Banja_Luka: { pop: 466969, ap: 0.311, sup: 0.163, eth: { Serb: 0.539, Bosniak: 0.15, Yugoslav: 0.14, Croat: 0.121, Romani: 0.02, Montenegrin: 0.008, Macedonian: 0.006, German: 0.005, Russian: 0.005, Slovene: 0.005 }, ideo: { left_liberal: 0.262, reactionary: 0.255, communist: 0.246, right_liberal: 0.201, fascist: 0.037 }, cls: { laborers: 0.189, dependents: 0.18, bureaucrats: 0.175, white_collar: 0.171, peasants: 0.148, lumpenproletariat: 0.136 } },
+    Beograd: { pop: 1125835, ap: 0.214, sup: 0.114, eth: { Serb: 0.828, Yugoslav: 0.07, Montenegrin: 0.017, Croat: 0.01, Romani: 0.01, Hungarian: 0.01, Albanian: 0.008, Bosniak: 0.006, Bulgarian: 0.006, Macedonian: 0.005, German: 0.005 }, ideo: { right_liberal: 0.457, left_liberal: 0.321, communist: 0.108, reactionary: 0.089, fascist: 0.025 }, cls: { white_collar: 0.277, bureaucrats: 0.215, dependents: 0.179, laborers: 0.174, peasants: 0.08, lumpenproletariat: 0.075 } },
+    Bihac: { pop: 212431, ap: 0.479, sup: 0.193, eth: { Bosniak: 0.766, Serb: 0.192, Croat: 0.042 }, ideo: { reactionary: 0.293, left_liberal: 0.268, communist: 0.241, right_liberal: 0.158, fascist: 0.04 }, cls: { peasants: 0.244, dependents: 0.219, lumpenproletariat: 0.182, laborers: 0.179, white_collar: 0.09, bureaucrats: 0.085 } },
+    Bjelovar: { pop: 244546, ap: 0.506, sup: 0.197, eth: { Croat: 0.8, Serb: 0.09, Yugoslav: 0.05, Czech: 0.023, Hungarian: 0.011, Slovene: 0.008, Romani: 0.005 }, ideo: { left_liberal: 0.247, right_liberal: 0.239, reactionary: 0.235, communist: 0.225, fascist: 0.054 }, cls: { peasants: 0.259, dependents: 0.212, laborers: 0.193, bureaucrats: 0.126, white_collar: 0.107, lumpenproletariat: 0.103 } },
+    Brcko: { pop: 297093, ap: 0.407, sup: 0.19, eth: { Bosniak: 0.381, Croat: 0.376, Serb: 0.217, Yugoslav: 0.014, Romani: 0.011 }, ideo: { reactionary: 0.308, communist: 0.274, left_liberal: 0.221, right_liberal: 0.157, fascist: 0.04 }, cls: { peasants: 0.209, dependents: 0.192, laborers: 0.186, lumpenproletariat: 0.167, bureaucrats: 0.132, white_collar: 0.114 } },
+    Celje: { pop: 263836, ap: 0.698, sup: 0.2, eth: { Slovene: 0.985 }, ideo: { right_liberal: 0.523, left_liberal: 0.332, communist: 0.073, reactionary: 0.052, fascist: 0.02 }, cls: { laborers: 0.22, white_collar: 0.202, peasants: 0.185, dependents: 0.172, bureaucrats: 0.151, lumpenproletariat: 0.07 } },
+    Crna_Gora: { pop: 481184, ap: 0.217, sup: 0.172, eth: { Montenegrin: 0.42, Serb: 0.29, Bosniak: 0.08, Albanian: 0.06, Yugoslav: 0.06, Slovene: 0.038, Croat: 0.01, Romani: 0.009, Turkish: 0.009, Hungarian: 0.008, Jewish: 0.007, German: 0.006 }, ideo: { left_liberal: 0.291, communist: 0.23, right_liberal: 0.225, reactionary: 0.22, fascist: 0.034 }, cls: { bureaucrats: 0.188, dependents: 0.186, laborers: 0.185, white_collar: 0.158, peasants: 0.149, lumpenproletariat: 0.134 } },
+    Dalmacija: { pop: 676629, ap: 0.497, sup: 0.195, eth: { Croat: 0.79, Serb: 0.12, Yugoslav: 0.041, Italian: 0.03, Bosniak: 0.011, Vlach: 0.005 }, ideo: { reactionary: 0.313, communist: 0.243, left_liberal: 0.22, right_liberal: 0.178, fascist: 0.045 }, cls: { dependents: 0.202, laborers: 0.188, white_collar: 0.173, peasants: 0.17, bureaucrats: 0.143, lumpenproletariat: 0.125 } },
+    Doboj: { pop: 219065, ap: 0.403, sup: 0.175, eth: { Bosniak: 0.421, Serb: 0.36, Croat: 0.11, Yugoslav: 0.098, Romani: 0.011 }, ideo: { reactionary: 0.353, communist: 0.265, left_liberal: 0.192, right_liberal: 0.148, fascist: 0.042 }, cls: { peasants: 0.225, dependents: 0.212, laborers: 0.195, lumpenproletariat: 0.176, bureaucrats: 0.109, white_collar: 0.084 } },
+    Gorazde: { pop: 78162, ap: 0.449, sup: 0.186, eth: { Bosniak: 0.706, Serb: 0.247, Croat: 0.03, Yugoslav: 0.017 }, ideo: { reactionary: 0.39, communist: 0.285, left_liberal: 0.15, right_liberal: 0.123, fascist: 0.052 }, cls: { lumpenproletariat: 0.25, laborers: 0.215, peasants: 0.209, dependents: 0.205, bureaucrats: 0.08, white_collar: 0.041 } },
+    Jajce: { pop: 105318, ap: 0.467, sup: 0.193, eth: { Bosniak: 0.613, Croat: 0.272, Serb: 0.081, Yugoslav: 0.033 }, ideo: { reactionary: 0.314, communist: 0.275, left_liberal: 0.217, right_liberal: 0.157, fascist: 0.037 }, cls: { peasants: 0.286, dependents: 0.212, lumpenproletariat: 0.184, laborers: 0.168, white_collar: 0.079, bureaucrats: 0.071 } },
+    Juznomoravska: { pop: 368297, ap: 0.5, sup: 0, eth: { Serb: 0.849, Albanian: 0.1, Romani: 0.036, Bulgarian: 0.012 }, ideo: { reactionary: 0.326, communist: 0.27, left_liberal: 0.214, right_liberal: 0.155, fascist: 0.035 }, cls: { dependents: 0.232, peasants: 0.221, laborers: 0.18, bureaucrats: 0.14, lumpenproletariat: 0.135, white_collar: 0.092 } },
+    Karlovac: { pop: 108515, ap: 0.486, sup: 0.188, eth: { Croat: 0.658, Serb: 0.237, Yugoslav: 0.041, Bosniak: 0.029, Romani: 0.015, "Ethnic Jewish": 0.01, Slovene: 0.01 }, ideo: { reactionary: 0.271, left_liberal: 0.257, communist: 0.219, right_liberal: 0.203, fascist: 0.051 }, cls: { dependents: 0.221, laborers: 0.207, peasants: 0.194, bureaucrats: 0.141, white_collar: 0.133, lumpenproletariat: 0.104 } },
+    Koper: { pop: 175630, ap: 0.693, sup: 0.199, eth: { Slovene: 0.943, Croat: 0.02, Italian: 0.02, Serb: 0.011 }, ideo: { left_liberal: 0.464, right_liberal: 0.207, communist: 0.202, reactionary: 0.102, fascist: 0.026 }, cls: { laborers: 0.224, white_collar: 0.205, dependents: 0.184, peasants: 0.161, bureaucrats: 0.146, lumpenproletariat: 0.08 } },
+    Kosmet: { pop: 1770971, ap: 0.19, sup: 0.392, eth: { Albanian: 0.757, Serb: 0.169, Romani: 0.051, Turk: 0.013, Bosniak: 0.007 }, ideo: { right_liberal: 0.347, left_liberal: 0.297, reactionary: 0.187, communist: 0.119, fascist: 0.05 }, cls: { lumpenproletariat: 0.348, peasants: 0.197, dependents: 0.187, laborers: 0.153, white_collar: 0.079, bureaucrats: 0.037 } },
+    Kraljevo: { pop: 693154, ap: 0.5, sup: 0, eth: { Serb: 0.97, Yugoslav: 0.021, Montenegrin: 0.005 }, ideo: { reactionary: 0.31, communist: 0.274, left_liberal: 0.208, right_liberal: 0.152, fascist: 0.056 }, cls: { peasants: 0.227, dependents: 0.221, laborers: 0.196, bureaucrats: 0.147, lumpenproletariat: 0.105, white_collar: 0.103 } },
+    Kranj: { pop: 194200, ap: 0.7, sup: 0.2, eth: { Slovene: 0.985, Italian: 0.008 }, ideo: { right_liberal: 0.388, left_liberal: 0.358, communist: 0.14, reactionary: 0.088, fascist: 0.025 }, cls: { laborers: 0.244, white_collar: 0.188, dependents: 0.188, peasants: 0.164, bureaucrats: 0.143, lumpenproletariat: 0.073 } },
+    Lika: { pop: 33410, ap: 0.426, sup: 0.181, eth: { Croat: 0.597, Serb: 0.37, Bosniak: 0.02, Yugoslav: 0.013 }, ideo: { reactionary: 0.359, communist: 0.223, left_liberal: 0.215, right_liberal: 0.164, fascist: 0.038 }, cls: { peasants: 0.332, dependents: 0.267, laborers: 0.151, bureaucrats: 0.114, lumpenproletariat: 0.091, white_collar: 0.045 } },
+    Livno: { pop: 103595, ap: 0.45, sup: 0.185, eth: { Croat: 0.654, Serb: 0.304, Bosniak: 0.042 }, ideo: { reactionary: 0.398, communist: 0.285, left_liberal: 0.146, right_liberal: 0.123, fascist: 0.048 }, cls: { peasants: 0.342, dependents: 0.217, lumpenproletariat: 0.159, laborers: 0.149, bureaucrats: 0.077, white_collar: 0.055 } },
+    Ljubljana: { pop: 429042, ap: 0.678, sup: 0.198, eth: { Slovene: 0.834, Croat: 0.055, Yugoslav: 0.034, Serb: 0.032, Bosniak: 0.017, Albanian: 0.015, Romani: 0.011 }, ideo: { right_liberal: 0.452, left_liberal: 0.313, communist: 0.109, reactionary: 0.1, fascist: 0.026 }, cls: { white_collar: 0.304, bureaucrats: 0.186, laborers: 0.181, dependents: 0.173, peasants: 0.085, lumpenproletariat: 0.071 } },
+    Makedonija: { pop: 1704501, ap: 0.345, sup: 0.11, eth: { Macedonian: 0.755, Albanian: 0.177, Turkish: 0.031, Serb: 0.023, Romani: 0.01 }, ideo: { left_liberal: 0.288, reactionary: 0.269, communist: 0.234, right_liberal: 0.16, fascist: 0.049 }, cls: { lumpenproletariat: 0.221, dependents: 0.189, laborers: 0.181, white_collar: 0.15, peasants: 0.131, bureaucrats: 0.128 } },
+    Maribor: { pop: 280261, ap: 0.701, sup: 0.2, eth: { Slovene: 0.946, Hungarian: 0.045 }, ideo: { right_liberal: 0.531, left_liberal: 0.325, communist: 0.069, reactionary: 0.056, fascist: 0.02 }, cls: { white_collar: 0.205, dependents: 0.201, laborers: 0.192, bureaucrats: 0.17, peasants: 0.128, lumpenproletariat: 0.104 } },
+    Mostar: { pop: 388032, ap: 0.399, sup: 0.184, eth: { Croat: 0.494, Serb: 0.246, Bosniak: 0.198, Yugoslav: 0.043, Montenegrin: 0.015 }, ideo: { reactionary: 0.379, communist: 0.242, left_liberal: 0.188, right_liberal: 0.153, fascist: 0.038 }, cls: { laborers: 0.197, dependents: 0.196, peasants: 0.185, lumpenproletariat: 0.147, bureaucrats: 0.144, white_collar: 0.131 } },
+    Nis: { pop: 458310, ap: 0.5, sup: 0, eth: { Serb: 0.91, Bulgarian: 0.051, Romani: 0.02, Yugoslav: 0.011 }, ideo: { left_liberal: 0.272, reactionary: 0.259, communist: 0.228, right_liberal: 0.21, fascist: 0.03 }, cls: { laborers: 0.206, white_collar: 0.203, bureaucrats: 0.201, dependents: 0.175, peasants: 0.116, lumpenproletariat: 0.099 } },
+    Novo_Mesto: { pop: 181502, ap: 0.698, sup: 0.2, eth: { Slovene: 0.964, Romani: 0.02, Croat: 0.006, Serb: 0.005 }, ideo: { reactionary: 0.283, left_liberal: 0.254, right_liberal: 0.244, communist: 0.194, fascist: 0.024 }, cls: { laborers: 0.238, peasants: 0.196, dependents: 0.191, white_collar: 0.178, bureaucrats: 0.128, lumpenproletariat: 0.07 } },
+    Osijek: { pop: 615761, ap: 0.463, sup: 0.19, eth: { Croat: 0.652, Serb: 0.22, Yugoslav: 0.099, Hungarian: 0.02, Romani: 0.005 }, ideo: { reactionary: 0.334, communist: 0.255, left_liberal: 0.202, right_liberal: 0.162, fascist: 0.046 }, cls: { peasants: 0.292, dependents: 0.232, laborers: 0.161, lumpenproletariat: 0.122, bureaucrats: 0.104, white_collar: 0.089 } },
+    Podrinjsko_Kolubarska: { pop: 407126, ap: 0.6, sup: 0, eth: { Serb: 0.96, Yugoslav: 0.026, Romani: 0.005, Bosniak: 0.005, Croat: 0.005 }, ideo: { reactionary: 0.395, communist: 0.276, left_liberal: 0.147, right_liberal: 0.125, fascist: 0.057 }, cls: { laborers: 0.237, dependents: 0.215, peasants: 0.184, bureaucrats: 0.159, white_collar: 0.112, lumpenproletariat: 0.092 } },
+    Podunavska: { pop: 290208, ap: 0.237, sup: 0, eth: { Serb: 0.941, Yugoslav: 0.016, Croat: 0.011, Romani: 0.008, Montenegrin: 0.008, Macedonian: 0.008 }, ideo: { communist: 0.275, reactionary: 0.268, left_liberal: 0.265, right_liberal: 0.15, fascist: 0.042 }, cls: { laborers: 0.265, dependents: 0.195, bureaucrats: 0.157, peasants: 0.142, white_collar: 0.138, lumpenproletariat: 0.102 } },
+    Prijedor: { pop: 92021, ap: 0.355, sup: 0.172, eth: { Serb: 0.554, Bosniak: 0.267, Croat: 0.178 }, ideo: { reactionary: 0.309, communist: 0.287, left_liberal: 0.206, right_liberal: 0.156, fascist: 0.041 }, cls: { laborers: 0.231, peasants: 0.21, dependents: 0.191, lumpenproletariat: 0.184, bureaucrats: 0.101, white_collar: 0.082 } },
+    Rijeka: { pop: 478847, ap: 0.562, sup: 0.198, eth: { Croat: 0.807, Yugoslav: 0.048, Serb: 0.039, Italian: 0.039, Bosniak: 0.029, Albanian: 0.01, Romani: 0.01, Slovene: 0.009, "Ethnic Jewish": 0.007 }, ideo: { left_liberal: 0.297, communist: 0.238, reactionary: 0.22, right_liberal: 0.204, fascist: 0.04 }, cls: { laborers: 0.228, white_collar: 0.215, dependents: 0.183, bureaucrats: 0.173, lumpenproletariat: 0.12, peasants: 0.081 } },
+    Sandzak: { pop: 145251, ap: 0.25, sup: 0, eth: { Bosniak: 0.545, Serb: 0.425, Montenegrin: 0.013, Albanian: 0.01, Yugoslav: 0.006 }, ideo: { reactionary: 0.313, communist: 0.264, left_liberal: 0.223, right_liberal: 0.155, fascist: 0.045 }, cls: { lumpenproletariat: 0.237, dependents: 0.226, laborers: 0.176, peasants: 0.169, white_collar: 0.099, bureaucrats: 0.093 } },
+    Sarajevo: { pop: 637884, ap: 0.306, sup: 0.174, eth: { Bosniak: 0.47, Serb: 0.29, Yugoslav: 0.151, Croat: 0.06, Romani: 0.018, Montenegrin: 0.005, Slovene: 0.005 }, ideo: { left_liberal: 0.336, communist: 0.253, reactionary: 0.188, right_liberal: 0.183, fascist: 0.04 }, cls: { white_collar: 0.249, bureaucrats: 0.226, laborers: 0.184, dependents: 0.158, lumpenproletariat: 0.129, peasants: 0.052 } },
+    Sisak: { pop: 105482, ap: 0.466, sup: 0.195, eth: { Croat: 0.64, Serb: 0.24, Bosniak: 0.054, Yugoslav: 0.05, Albanian: 0.009, Romani: 0.006 }, ideo: { reactionary: 0.302, left_liberal: 0.237, communist: 0.236, right_liberal: 0.185, fascist: 0.039 }, cls: { laborers: 0.244, dependents: 0.203, peasants: 0.152, lumpenproletariat: 0.136, bureaucrats: 0.133, white_collar: 0.132 } },
+    Srem: { pop: 253890, ap: 0.246, sup: 0.146, eth: { Serb: 0.787, Croat: 0.079, Slovak: 0.033, Yugoslav: 0.02, Hungarian: 0.018, Rusyn: 0.012, Romani: 0.009, Bulgarian: 0.009, German: 0.007, Bosniak: 0.007, Montenegrin: 0.006, Macedonian: 0.005 }, ideo: { left_liberal: 0.284, right_liberal: 0.24, reactionary: 0.237, communist: 0.204, fascist: 0.034 }, cls: { peasants: 0.237, dependents: 0.214, laborers: 0.187, bureaucrats: 0.154, white_collar: 0.118, lumpenproletariat: 0.092 } },
+    Sumadija: { pop: 427530, ap: 0.6, sup: 0, eth: { Serb: 0.969, Yugoslav: 0.019 }, ideo: { reactionary: 0.315, communist: 0.274, left_liberal: 0.224, right_liberal: 0.156, fascist: 0.03 }, cls: { laborers: 0.238, dependents: 0.19, bureaucrats: 0.187, white_collar: 0.168, peasants: 0.142, lumpenproletariat: 0.075 } },
+    Titovo_Uzice: { pop: 378203, ap: 0.5, sup: 0, eth: { Serb: 0.97, Romani: 0.008, Bosniak: 0.008, Montenegrin: 0.008, Yugoslav: 0.006 }, ideo: { reactionary: 0.318, communist: 0.269, left_liberal: 0.212, right_liberal: 0.154, fascist: 0.048 }, cls: { peasants: 0.231, dependents: 0.219, laborers: 0.209, bureaucrats: 0.147, white_collar: 0.099, lumpenproletariat: 0.096 } },
+    Tuzla: { pop: 687874, ap: 0.372, sup: 0.176, eth: { Bosniak: 0.551, Yugoslav: 0.188, Serb: 0.149, Croat: 0.101, Romani: 0.011 }, ideo: { left_liberal: 0.289, communist: 0.273, reactionary: 0.267, right_liberal: 0.132, fascist: 0.039 }, cls: { laborers: 0.252, dependents: 0.184, lumpenproletariat: 0.182, white_collar: 0.142, peasants: 0.124, bureaucrats: 0.117 } },
+    Varazdin: { pop: 235287, ap: 0.508, sup: 0.201, eth: { Croat: 0.943, Romani: 0.019, Serb: 0.009, Slovene: 0.007, Bosniak: 0.006, Hungarian: 0.005 }, ideo: { left_liberal: 0.426, right_liberal: 0.256, communist: 0.212, reactionary: 0.082, fascist: 0.024 }, cls: { laborers: 0.225, dependents: 0.204, white_collar: 0.166, peasants: 0.146, bureaucrats: 0.133, lumpenproletariat: 0.126 } },
+    Zagorje: { pop: 98839, ap: 0.536, sup: 0.2, eth: { Croat: 0.976, Serb: 0.024 }, ideo: { left_liberal: 0.34, right_liberal: 0.268, communist: 0.185, reactionary: 0.173, fascist: 0.033 }, cls: { peasants: 0.271, dependents: 0.225, laborers: 0.195, white_collar: 0.106, bureaucrats: 0.106, lumpenproletariat: 0.098 } },
+    Zagreb: { pop: 873187, ap: 0.495, sup: 0.199, eth: { Croat: 0.93, Serb: 0.037, Yugoslav: 0.009, Bosniak: 0.008 }, ideo: { left_liberal: 0.385, right_liberal: 0.265, communist: 0.181, reactionary: 0.133, fascist: 0.037 }, cls: { white_collar: 0.352, bureaucrats: 0.206, dependents: 0.166, laborers: 0.16, lumpenproletariat: 0.102, peasants: 0.013 } },
+    Zagreb_Area: { pop: 300759, ap: 0.535, sup: 0.196, eth: { Croat: 0.871, Serb: 0.071, Yugoslav: 0.025, Bosniak: 0.015, Romani: 0.01, "Ethnic Jewish": 0.008 }, ideo: { left_liberal: 0.279, reactionary: 0.236, right_liberal: 0.229, communist: 0.205, fascist: 0.052 }, cls: { laborers: 0.209, dependents: 0.193, peasants: 0.182, white_collar: 0.17, bureaucrats: 0.138, lumpenproletariat: 0.107 } },
+    Zajecar: { pop: 156919, ap: 0.241, sup: 0, eth: { Serb: 0.85, Vlach: 0.08, Bulgarian: 0.027, Romani: 0.018, Yugoslav: 0.013, Montenegrin: 0.006 }, ideo: { communist: 0.278, reactionary: 0.274, left_liberal: 0.251, right_liberal: 0.145, fascist: 0.053 }, cls: { peasants: 0.268, dependents: 0.246, laborers: 0.164, bureaucrats: 0.13, lumpenproletariat: 0.113, white_collar: 0.079 } },
+    Zenica: { pop: 246341, ap: 0.388, sup: 0.192, eth: { Bosniak: 0.679, Croat: 0.109, Serb: 0.109, Yugoslav: 0.073, Romani: 0.025 }, ideo: { reactionary: 0.297, communist: 0.252, left_liberal: 0.249, right_liberal: 0.162, fascist: 0.04 }, cls: { laborers: 0.269, lumpenproletariat: 0.206, dependents: 0.178, white_collar: 0.135, bureaucrats: 0.112, peasants: 0.1 } }
+  };
+
+  /* palettes */
+  const PALETTE_IDEOLOGY = {
+    communist: "#6B1515", left_liberal: "#7A5010", right_liberal: "#1A4070",
+    reactionary: "#3A1D0A", fascist: "#151515"
+  };
+
+  const PALETTE_CLASS = {
+    white_collar: "#2E4A70", laborers: "#5A1A1A", peasants: "#285528",
+    bureaucrats: "#3D3570", dependents: "#5A4D2E", lumpenproletariat: "#3A3A3A"
+  };
+
+  const PALETTE_ETHNICITY = {
+    Serb: "#8A3333", Croat: "#334D8A", Bosniak: "#3D7A3D", Albanian: "#993333",
+    Slovene: "#3D6699", Macedonian: "#99762E", Yugoslav: "#5A5A5A",
+    Montenegrin: "#7A3D3D", Hungarian: "#4D7A4D", Romani: "#7A3380",
+    Turk: "#8A4040", Turkish: "#8A4040", Slovak: "#4D5580", Romanian: "#707040",
+    Bulgarian: "#3D663D", Vlach: "#6B5B45", Rusyn: "#5A6B80", Czech: "#3D4D80",
+    Italian: "#5A8030", Ukrainian: "#7A7A30", German: "#555555",
+    Russian: "#1A4D1A", "Ethnic Jewish": "#6B5A80", Jewish: "#6B5A80",
+    Polish: "#8A4D4D", Greek: "#4D6B8A", Serbian: "#8A3333"
+  };
+
+  const MODES = [
+    { id: "ethnicity",    label: "ETH",   kind: "cat",  palette: PALETTE_ETHNICITY, tip: "Dominant ethnicity" },
+    { id: "ideology",     label: "IDEO",  kind: "cat",  palette: PALETTE_IDEOLOGY,  tip: "Dominant ideology" },
+    { id: "social_class", label: "CLASS", kind: "cat",  palette: PALETTE_CLASS,     tip: "Dominant social class" },
+    { id: "apathy",       label: "APTHY", kind: "heat", tip: "Population-weighted apathy" },
+    { id: "repression",   label: "REPR",  kind: "heat", tip: "Population-weighted suppression" }
+  ];
+  const MODE_MAP = new Map(MODES.map((m) => [m.id, m]));
+
+  /* formatting/svg */
+  const LABEL_CACHE = new Map();
+  const formatLabel = (key) => {
+    let v = LABEL_CACHE.get(key);
+    if (v === undefined) {
+      v = String(key).replace(/_/g, " ").replace(/\b[a-z]/g, (c) => c.toUpperCase());
+      LABEL_CACHE.set(key, v);
+    }
+    return v;
+  };
+
+  const formatCompactPop = (n) => {
+    if (n >= 1e6) return `${(n / 1e6).toFixed(2)}M`;
+    if (n >= 1e3) return `${(n / 1e3).toFixed(1)}K`;
+    return String(Math.round(n));
+  };
+
+  const heatColor = (t) => {
+    const k = Math.max(0, Math.min(1, t || 0));
+    const r = Math.round(24 + 154 * k);
+    const g = Math.round(32 + 26 * k);
+    const b = Math.round(44 + 2 * k);
+    return `rgb(${r},${g},${b})`;
+  };
+
+  const sortEntries = (dict) => Object.entries(dict).sort((a, b) => b[1] - a[1]);
+
+  const buildStackHTML = (entries, palette, cls = "razistorija-card-stack") => {
+    let tot = 0;
+    for (const [, v] of entries) tot += v;
+    if (!tot) return "";
+    return `<div class="${cls}">${entries.map(([k, v]) => {
+      const w = (v / tot) * 100;
+      return `<span style="width:${w.toFixed(2)}%;background:${palette[k] || "#3a3a3a"}" title="${formatLabel(k)} ${w.toFixed(1)}%"></span>`;
+    }).join("")}</div>`;
+  };
+
+  const buildPieSVG = (entries, palette, size = 86) => {
+    let tot = 0;
+    for (const [, v] of entries) tot += v;
+    if (!tot) return "";
+
+    let angle = -Math.PI / 2;
+    const slices = [];
+
+    for (const [k, v] of entries) {
+      const share = v / tot;
+      if (share <= 0) continue;
+      const color = palette[k] || "#4a4a4a";
+      const title = `${formatLabel(k)}: ${(share * 100).toFixed(1)}%`;
+
+      if (share >= 0.9999) {
+        slices.push(
+          `<circle cx="0" cy="0" r="1" fill="${color}" stroke="#0a0a0e" stroke-width="0.025"><title>${title}</title></circle>`
+        );
+        break;
+      }
+
+      const next = angle + share * Math.PI * 2;
+      const x0 = Math.cos(angle);
+      const y0 = Math.sin(angle);
+      const x1 = Math.cos(next);
+      const y1 = Math.sin(next);
+      const large = share > 0.5 ? 1 : 0;
+      slices.push(
+        `<path d="M0 0 L${x0.toFixed(4)} ${y0.toFixed(4)} A1 1 0 ${large} 1 ${x1.toFixed(4)} ${y1.toFixed(4)} Z" fill="${color}" stroke="#0a0a0e" stroke-width="0.025"><title>${title}</title></path>`
+      );
+      angle = next;
+    }
+
+    return `<svg class="razistorija-pie" width="${size}" height="${size}" viewBox="-1.06 -1.06 2.12 2.12" aria-hidden="true">${slices.join("")}<circle cx="0" cy="0" r="1" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="0.03"/></svg>`;
+  };
+
+  const buildLegendListHTML = (entries, palette) =>
+    `<ul class="razistorija-pie-list">${entries.map(([k, v]) =>
+      `<li><i class="razistorija-swatch" style="background:${palette[k] || "#4a4a4a"}"></i><span class="razistorija-pie-label">${formatLabel(k)}:</span><span class="razistorija-pie-pct">${(v * 100).toFixed(1)}%</span></li>`
+    ).join("")}</ul>`;
+
+  /* precomputation */
+  const PROVINCES = new Map();
+  for (const [abbr, d] of Object.entries(PROVINCE_DATA)) {
+    const ethSorted = sortEntries(d.eth);
+    const ideoSorted = sortEntries(d.ideo);
+    const clsSorted = sortEntries(d.cls);
+    const topEth = ethSorted[0] ? ethSorted[0][0] : null;
+    const topEthVal = ethSorted[0] ? ethSorted[0][1] : 0;
+    const topIdeo = ideoSorted[0] ? ideoSorted[0][0] : null;
+    const topCls = clsSorted[0] ? clsSorted[0][0] : null;
+
+    PROVINCES.set(abbr, {
+      abbr,
+      raw: d,
+      prettyName: abbr.replace(/_/g, " "),
+      popText: d.pop.toLocaleString("en-US"),
+      subText: `apathy ${Math.round(d.ap * 100)}% &middot; suppression ${Math.round(d.sup * 100)}%`,
+      ethSorted,
+      ideoSorted,
+      clsSorted,
+      dominantText: topEth ? `${formatLabel(topEth)} (${Math.round(topEthVal * 100)}%)` : "—",
+      colors: {
+        ethnicity: PALETTE_ETHNICITY[topEth] || "#4a4a4a",
+        ideology: PALETTE_IDEOLOGY[topIdeo] || "#4a4a4a",
+        social_class: PALETTE_CLASS[topCls] || "#4a4a4a",
+        apathy: heatColor(d.ap),
+        repression: heatColor(d.sup)
+      },
+      topCats: { ethnicity: topEth, ideology: topIdeo, social_class: topCls },
+      staticCardBody:
+        `<div class="razistorija-card-section">ETHNICITY</div>` +
+        ethSorted.slice(0, 3).map(([k, v]) =>
+          `<div class="razistorija-card-eth-row"><i class="razistorija-swatch" style="background:${PALETTE_ETHNICITY[k] || "#555"}"></i>${formatLabel(k)}<span class="razistorija-card-share">${Math.round(v * 100)}%</span></div>`
+        ).join("") +
+        `<div class="razistorija-card-section">IDEOLOGY</div>${buildStackHTML(ideoSorted, PALETTE_IDEOLOGY)}` +
+        `<div class="razistorija-card-section">SOCIAL CLASS</div>${buildStackHTML(clsSorted, PALETTE_CLASS)}`,
+      modalSummaryHTML:
+        `<div class="razistorija-modal-block"><h4>Ethnicity</h4><div class="razistorija-pie-row">${buildPieSVG(ethSorted, PALETTE_ETHNICITY)}${buildLegendListHTML(ethSorted, PALETTE_ETHNICITY)}</div></div>` +
+        `<div class="razistorija-modal-block"><h4>Ideology</h4><div class="razistorija-pie-row">${buildPieSVG(ideoSorted, PALETTE_IDEOLOGY)}${buildLegendListHTML(ideoSorted, PALETTE_IDEOLOGY)}</div></div>` +
+        `<div class="razistorija-modal-block"><h4>Social Class</h4><div class="razistorija-pie-row">${buildPieSVG(clsSorted, PALETTE_CLASS)}${buildLegendListHTML(clsSorted, PALETTE_CLASS)}</div></div>`
+    });
+  }
+
+  /* state */
+  let inst = null;
+  let mode = null;
+  let namesReady = false;
+
+  const names = new Map();
+  const baseFill = new Map();
+  const lastApplied = new Map();
+  const lastTarget = new Map();
+  const hoverCooldown = new Map();
+  const legendCache = new Map();
+
+  let toolbarEl = null;
+  let legendEl = null;
+  let cardEl = null;
+  let cardFor = null;
+  let cardW = 212;
+  let cardH = 160;
+  let cardRaf = 0;
+  let pointerX = 0;
+  let pointerY = 0;
+  let animTimer = 0;
+  let scanAfter = 0;
+  let syncRaf = 0;
+
+  let modalBackdropEl = null;
+  let modalAbbr = null;
+  let modalSelectedEth = null;
+  let modalSort = "size-desc";
+
+  /* helpers */
+  const byId = (id) => document.getElementById(id);
+
+  const provinceTitle = (prov) => names.get(prov.abbr) || prov.prettyName;
+
+  const readPlugin = (node) => {
+    try {
+      const jq = window.jQuery;
+      if (!jq || !node) return null;
+      const p = jq(node).data("plugin-usmap");
+      return p && p.stateShapes ? p : null;
+    } catch {
+      return null;
+    }
+  };
+
+  const getPlugin = () => {
+    if (inst && inst.stateShapes) {
+      const cv = inst.paper && inst.paper.canvas;
+      if (!cv || document.body.contains(cv)) return inst;
+      inst = null;
+      baseFill.clear();
+      lastApplied.clear();
+      lastTarget.clear();
+      hoverCooldown.clear();
+    }
+    const host = byId("map");
+    if (host) {
+      const p = readPlugin(host);
+      if (p) return (inst = p);
+    }
+    const cont = byId("map_container");
+    if (cont) {
+      const p = readPlugin(cont);
+      if (p) return (inst = p);
+      const now = performance.now();
+      if (now > scanAfter) {
+        scanAfter = now + 2000;
+        const nodes = cont.getElementsByTagName("*");
+        for (let i = 0; i < nodes.length; i++) {
+          const p2 = readPlugin(nodes[i]);
+          if (p2) return (inst = p2);
+        }
+      }
+    }
+    return null;
+  };
+
+  const safeFill = (shape) => {
+    try { return shape.attr("fill"); } catch { return null; }
+  };
+
+  const isAnimating = (shape) => {
+    try { return Boolean(shape.status && shape.status().length > 0); } catch { return false; }
+  };
+
+  /* color engine */
+  const applyProvinceColor = (p, ss, prov, activeMode, force, now) => {
+    const abbr = prov.abbr;
+    const shape = p.stateShapes[abbr];
+    if (!shape) return;
+
+    if (!force) {
+      if (abbr === cardFor) return;
+      if ((hoverCooldown.get(abbr) || 0) > now) return;
+      if (isAnimating(shape)) return;
+    }
+
+    const target = prov.colors[activeMode];
+    const cur = safeFill(shape);
+
+    if (!force && lastTarget.get(abbr) === target && cur === lastApplied.get(abbr)) {
+      return;
+    }
+
+    if (cur && cur !== lastApplied.get(abbr)) {
+      baseFill.set(abbr, cur);
+    }
+
+    try { shape.attr({ fill: target }); } catch { return; }
+    lastApplied.set(abbr, safeFill(shape) || target);
+    lastTarget.set(abbr, target);
+
+    const st = ss[abbr] || (ss[abbr] = {});
+    st.fill = target;
+  };
+
+  const syncColors = (force = false) => {
+    if (!mode) return;
+    const p = getPlugin();
+    if (!p) return;
+    const ss = p.options.stateSpecificStyles || (p.options.stateSpecificStyles = {});
+    const now = performance.now();
+    for (const prov of PROVINCES.values()) {
+      applyProvinceColor(p, ss, prov, mode, force, now);
+    }
+  };
+
+  const restoreColors = () => {
+    const p = getPlugin();
+    if (p) {
+      const ss = p.options.stateSpecificStyles || {};
+      for (const [abbr, fill] of baseFill) {
+        const shape = p.stateShapes[abbr];
+        if (shape && fill) {
+          try { shape.attr({ fill }); } catch {}
+        }
+        if (ss[abbr] && fill) ss[abbr].fill = fill;
+      }
+    }
+    baseFill.clear();
+    lastApplied.clear();
+    lastTarget.clear();
+  };
+
+  const pulseTransition = () => {
+    const cont = byId("map_container");
+    if (!cont) return;
+    cont.classList.add("razistorija-map-transition");
+    clearTimeout(animTimer);
+    animTimer = setTimeout(() => cont.classList.remove("razistorija-map-transition"), 240);
+  };
+
+  /* legend */
+  const getLegendHTML = (activeMode) => {
+    let cached = legendCache.get(activeMode);
+    if (cached) return cached;
+
+    const def = MODE_MAP.get(activeMode);
+    if (!def) return "";
+
+    if (def.kind === "cat") {
+      const counts = new Map();
+      for (const prov of PROVINCES.values()) {
+        const k = prov.topCats[activeMode];
+        if (k) counts.set(k, (counts.get(k) || 0) + 1);
+      }
+      const ordered = [...counts.entries()].sort((a, b) => b[1] - a[1]);
+      cached =
+        `<div class="razistorija-legend-title">${def.tip.toUpperCase()}</div>` +
+        ordered.map(([k, count]) =>
+          `<div class="razistorija-legend-row"><i class="razistorija-swatch" style="background:${def.palette[k] || "#4a4a4a"}"></i>${formatLabel(k)}<span class="razistorija-legend-count">${count}</span></div>`
+        ).join("");
+    } else {
+      cached =
+        `<div class="razistorija-legend-title">${def.tip.toUpperCase()}</div>` +
+        `<div class="razistorija-legend-gradient"></div>` +
+        `<div class="razistorija-legend-ticks"><span>0%</span><span>50%</span><span>100%</span></div>`;
+    }
+
+    legendCache.set(activeMode, cached);
+    return cached;
+  };
+
+  const renderLegend = () => {
+    if (!mode) {
+      if (legendEl) legendEl.style.display = "none";
+      return;
+    }
+    const cont = byId("map_container");
+    if (!cont) return;
+    if (!legendEl || !cont.contains(legendEl)) {
+      legendEl = byId("razistorija-pop-legend") || document.createElement("div");
+      legendEl.id = "razistorija-pop-legend";
+      cont.appendChild(legendEl);
+    }
+    const html = getLegendHTML(mode);
+    if (legendEl.dataset.mode !== mode) {
+      legendEl.innerHTML = html;
+      legendEl.dataset.mode = mode;
+    }
+    legendEl.style.display = "block";
+  };
+
+  /* hover card */
+  const commitCardPosition = () => {
+    cardRaf = 0;
+    if (!cardEl || !cardFor) return;
+    let x = pointerX + 18;
+    let y = pointerY + 18;
+    if (x + cardW > window.innerWidth - 8) x = pointerX - cardW - 18;
+    if (y + cardH > window.innerHeight - 8) y = pointerY - cardH - 18;
+    cardEl.style.transform = `translate3d(${Math.max(8, x)}px,${Math.max(8, y)}px,0)`;
+  };
+
+  const scheduleCardPosition = (x, y) => {
+    pointerX = x;
+    pointerY = y;
+    if (!cardRaf) cardRaf = requestAnimationFrame(commitCardPosition);
+  };
+
+  const showCard = (abbr, x, y) => {
+    const prov = PROVINCES.get(abbr);
+    if (!prov) return;
+
+    if (!cardEl) {
+      cardEl = document.createElement("div");
+      cardEl.id = "razistorija-pop-card";
+      document.body.appendChild(cardEl);
+    }
+
+    const hint = mode ? "Click province for full menu" : "Shift+Click for full menu";
+    if (cardFor !== abbr || cardEl.dataset.hint !== hint) {
+      cardEl.innerHTML =
+        `<div class="razistorija-card-province">${provinceTitle(prov)}</div>` +
+        `<div class="razistorija-card-total">${prov.popText}</div>` +
+        `<div class="razistorija-card-metrics">${prov.subText}</div>` +
+        prov.staticCardBody +
+        `<div class="razistorija-card-hint">${hint}</div>`;
+      cardEl.dataset.hint = hint;
+      cardEl.style.display = "block";
+      cardW = cardEl.offsetWidth || 212;
+      cardH = cardEl.offsetHeight || 175;
+      cardFor = abbr;
+    } else if (cardEl.style.display !== "block") {
+      cardEl.style.display = "block";
+    }
+
+    pointerX = x;
+    pointerY = y;
+    commitCardPosition();
+  };
+
+  const hideCard = () => {
+    if (cardEl) cardEl.style.display = "none";
+    cardFor = null;
+  };
+
+  /* province modal */
+  const ensureModal = () => {
+    if (modalBackdropEl && document.body.contains(modalBackdropEl)) return modalBackdropEl;
+
+    modalBackdropEl = document.createElement("div");
+    modalBackdropEl.id = "razistorija-pop-modal-backdrop";
+    modalBackdropEl.innerHTML = `<div id="razistorija-pop-modal" role="dialog" aria-modal="true" aria-labelledby="razistorija-modal-title"></div>`;
+
+    modalBackdropEl.addEventListener("click", (e) => {
+      if (e.target === modalBackdropEl) {
+        closeModal();
+        return;
+      }
+      if (e.target.closest(".razistorija-modal-close")) {
+        closeModal();
+        return;
+      }
+      const row = e.target.closest("tr[data-eth]");
+      if (row) {
+        modalSelectedEth = row.dataset.eth;
+        renderModalContent();
+      }
+    });
+
+    modalBackdropEl.addEventListener("change", (e) => {
+      if (e.target.id === "razistorija-modal-sort") {
+        modalSort = e.target.value;
+        renderModalContent();
+      }
+    });
+
+    document.body.appendChild(modalBackdropEl);
+    return modalBackdropEl;
+  };
+
+  const getSortedEthnicities = (prov) => {
+    const list = [...prov.ethSorted];
+    if (modalSort === "size-asc") return list.sort((a, b) => a[1] - b[1]);
+    if (modalSort === "name-asc") return list.sort((a, b) => formatLabel(a[0]).localeCompare(formatLabel(b[0])));
+    return list; // size-desc (already sorted)
+  };
+
+  const renderModalContent = () => {
+    if (!modalAbbr || !modalBackdropEl) return;
+    const prov = PROVINCES.get(modalAbbr);
+    if (!prov) return;
+
+    const modalEl = byId("razistorija-pop-modal");
+    if (!modalEl) return;
+
+    const d = prov.raw;
+    const ethRows = getSortedEthnicities(prov);
+    const activeEth = modalSelectedEth && d.eth[modalSelectedEth] !== undefined
+      ? modalSelectedEth
+      : (ethRows[0] ? ethRows[0][0] : null);
+    modalSelectedEth = activeEth;
+
+    const activeShare = activeEth ? d.eth[activeEth] : 1;
+    const activeCount = Math.round(d.pop * activeShare);
+    const activeColor = PALETTE_ETHNICITY[activeEth] || "#5a5a5a";
+
+    const apaPct = Math.round(d.ap * 100);
+    const supPct = Math.round(d.sup * 100);
+
+    const groupOverride = d.pops && activeEth && d.pops[activeEth];
+    const detailIdeo = groupOverride && groupOverride.ideo ? sortEntries(groupOverride.ideo) : prov.ideoSorted;
+    const detailCls = groupOverride && groupOverride.cls ? sortEntries(groupOverride.cls) : prov.clsSorted;
+    const detailApa = groupOverride && groupOverride.ap !== undefined ? Math.round(groupOverride.ap * 100) : apaPct;
+    const detailSup = groupOverride && groupOverride.sup !== undefined ? Math.round(groupOverride.sup * 100) : supPct;
+    const detailScope = groupOverride ? formatLabel(activeEth) : `${provinceTitle(prov)} aggregate`;
+
+    modalEl.innerHTML = `
+      <header class="razistorija-modal-header">
+        <h2 id="razistorija-modal-title">${provinceTitle(prov)}</h2>
+        <div class="razistorija-modal-header-right">
+          <span class="razistorija-modal-pop">Pop: ${prov.popText}</span>
+          <button type="button" class="razistorija-modal-close" aria-label="Close province details">X</button>
+        </div>
+      </header>
+      <div class="razistorija-modal-body">
+        <aside class="razistorija-modal-left">
+          ${prov.modalSummaryHTML}
+        </aside>
+        <section class="razistorija-modal-right">
+          <div class="razistorija-modal-table-bar">
+            <h3>Populations</h3>
+            <label class="razistorija-sort-label">
+              Sort:
+              <select id="razistorija-modal-sort">
+                <option value="size-desc"${modalSort === "size-desc" ? " selected" : ""}>Size (High)</option>
+                <option value="size-asc"${modalSort === "size-asc" ? " selected" : ""}>Size (Low)</option>
+                <option value="name-asc"${modalSort === "name-asc" ? " selected" : ""}>Name (A–Z)</option>
+              </select>
+            </label>
+          </div>
+          <div class="razistorija-table-wrap">
+            <table class="razistorija-pop-table">
+              <thead>
+                <tr>
+                  <th>Ethnicity</th>
+                  <th class="is-num">Pop</th>
+                  <th>Share</th>
+                  <th class="is-num">%</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${ethRows.map(([k, v]) => {
+                  const count = Math.round(d.pop * v);
+                  const color = PALETTE_ETHNICITY[k] || "#5a5a5a";
+                  const selected = k === activeEth ? ' class="is-selected"' : "";
+                  return `<tr data-eth="${k}"${selected}>
+                    <td><span class="razistorija-eth-cell"><i class="razistorija-swatch" style="background:${color}"></i>${formatLabel(k)}</span></td>
+                    <td class="is-num">${formatCompactPop(count)}</td>
+                    <td><div class="razistorija-share-track"><span style="width:${(v * 100).toFixed(1)}%;background:${color}"></span></div></td>
+                    <td class="is-num">${(v * 100).toFixed(1)}%</td>
+                  </tr>`;
+                }).join("")}
+              </tbody>
+            </table>
+          </div>
+          <div class="razistorija-detail-card">
+            <div class="razistorija-detail-head">
+              <div class="razistorija-detail-title">
+                <i class="razistorija-swatch" style="background:${activeColor}"></i>
+                <span>${activeEth ? formatLabel(activeEth) : provinceTitle(prov)} &mdash; ${activeCount.toLocaleString("en-US")}</span>
+                <span class="razistorija-detail-sub">(${(activeShare * 100).toFixed(1)}%)</span>
+              </div>
+              <div class="razistorija-detail-meters">
+                <div class="razistorija-meter">
+                  <span>Apathy:</span>
+                  <div class="razistorija-meter-track"><span style="width:${detailApa}%;background:#c97878"></span></div>
+                  <b>${detailApa}%</b>
+                </div>
+                <div class="razistorija-meter">
+                  <span>Suppression:</span>
+                  <div class="razistorija-meter-track"><span style="width:${detailSup}%;background:#c44545"></span></div>
+                  <b>${detailSup}%</b>
+                </div>
+              </div>
+            </div>
+            <div class="razistorija-detail-grid">
+              <div class="razistorija-detail-col">
+                <div class="razistorija-detail-col-title">Ideology <span>(${detailScope})</span></div>
+                <div class="razistorija-pie-row">${buildPieSVG(detailIdeo, PALETTE_IDEOLOGY, 74)}${buildLegendListHTML(detailIdeo, PALETTE_IDEOLOGY)}</div>
+              </div>
+              <div class="razistorija-detail-col">
+                <div class="razistorija-detail-col-title">Social Class <span>(${detailScope})</span></div>
+                <div class="razistorija-pie-row">${buildPieSVG(detailCls, PALETTE_CLASS, 74)}${buildLegendListHTML(detailCls, PALETTE_CLASS)}</div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+      <footer class="razistorija-modal-footer">
+        <div class="razistorija-footer-stats">
+          <span>Total: <b>${prov.popText}</b></span>
+          <span>Avg Apathy: <b>${apaPct}%</b></span>
+          <span>Avg Suppression: <b>${supPct}%</b></span>
+        </div>
+        <div class="razistorija-footer-dom">Dominant: ${prov.dominantText}</div>
+      </footer>
+    `;
+  };
+
+  const openModal = (abbr) => {
+    const prov = PROVINCES.get(abbr);
+    if (!prov) return;
+    ensureModal();
+    modalAbbr = abbr;
+    modalSelectedEth = prov.ethSorted[0] ? prov.ethSorted[0][0] : null;
+    renderModalContent();
+    modalBackdropEl.classList.add("is-open");
+  };
+
+  const closeModal = () => {
+    if (!modalBackdropEl) return;
+    modalBackdropEl.classList.remove("is-open");
+    modalAbbr = null;
+  };
+
+  /* state interaction */
+  function onShapeEnter(e) {
+    const abbr = this.__razistorijaAbbr;
+    if (!abbr) return;
+    hoverCooldown.delete(abbr);
+    showCard(abbr, e.clientX, e.clientY);
+  }
+
+  function onShapeMove(e) {
+    if (cardFor === this.__razistorijaAbbr) {
+      scheduleCardPosition(e.clientX, e.clientY);
+    }
+  }
+
+  function onShapeLeave() {
+    const abbr = this.__razistorijaAbbr;
+    if (abbr) hoverCooldown.set(abbr, performance.now() + 650);
+    if (cardFor === abbr) hideCard();
+  }
+
+  const bindInteractions = (p) => {
+    const hitAreas = p.stateHitAreas || {};
+    const shapes = p.stateShapes || {};
+    const bindTarget = (abbr, shape) => {
+      const node = shape && shape.node;
+      if (!node) return false;
+      node.__razistorijaAbbr = abbr;
+      if (node.__razistorijaBound) return true;
+      node.__razistorijaBound = true;
+      node.addEventListener("mouseenter", onShapeEnter, { passive: true });
+      node.addEventListener("mousemove", onShapeMove, { passive: true });
+      node.addEventListener("mouseleave", onShapeLeave, { passive: true });
+      return true;
+    };
+
+    for (const abbr of Object.keys(shapes)) {
+      if (!bindTarget(abbr, hitAreas[abbr])) {
+        bindTarget(abbr, shapes[abbr]);
+      }
+    }
+    for (const abbr of Object.keys(hitAreas)) {
+      if (!shapes[abbr]) bindTarget(abbr, hitAreas[abbr]);
+    }
+
+    const canvas = p.paper && p.paper.canvas;
+    if (canvas && !canvas.__razistorijaClickBound) {
+      canvas.__razistorijaClickBound = true;
+      canvas.addEventListener("click", (e) => {
+        const abbr = e.target && e.target.__razistorijaAbbr;
+        if (!abbr || !PROVINCES.has(abbr)) return;
+        if (mode !== null || e.shiftKey) {
+          e.stopPropagation();
+          e.preventDefault();
+          hideCard();
+          openModal(abbr);
+        }
+      }, { capture: true });
+    }
+  };
+
+  /* mode bar */
+  const updateToolbarStates = () => {
+    if (!toolbarEl) return;
+    const active = mode || "";
+    const buttons = toolbarEl.querySelectorAll(".razistorija-pop-mode");
+    for (let i = 0; i < buttons.length; i++) {
+      const btn = buttons[i];
+      const on = btn.dataset.mode === active;
+      btn.classList.toggle("is-active", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+    }
+  };
+
+  const setMode = (next) => {
+    const normalized = next || null;
+    const target = normalized === mode ? null : normalized;
+    if (target === mode) return;
+
+    mode = target;
+    pulseTransition();
+    updateToolbarStates();
+
+    if (!mode) {
+      restoreColors();
+    } else {
+      syncColors(true);
+    }
+    renderLegend();
+  };
+
+  const ensureUI = () => {
+    const cont = byId("map_container");
+    if (!cont) return false;
+    if (toolbarEl && cont.contains(toolbarEl)) return true;
+
+    try {
+      const pos = window.getComputedStyle ? window.getComputedStyle(cont).position : "";
+      if (!pos || pos === "static") cont.style.position = "relative";
+    } catch {}
+
+    const existing = byId("razistorija-pop-toolbar");
+    if (existing) {
+      toolbarEl = existing;
+      updateToolbarStates();
+      return true;
+    }
+
+    toolbarEl = document.createElement("div");
+    toolbarEl.id = "razistorija-pop-toolbar";
+    toolbarEl.setAttribute("role", "toolbar");
+    toolbarEl.setAttribute("aria-label", "Population map layers");
+
+    toolbarEl.innerHTML =
+      `<span class="razistorija-pop-heading">POP</span>` +
+      MODES.map((m) =>
+        `<button type="button" class="razistorija-pop-mode" data-mode="${m.id}" title="${m.tip}" aria-pressed="false">${m.label}</button>`
+      ).join("") +
+      `<button type="button" class="razistorija-pop-mode is-reset is-active" data-mode="" title="Back to the electoral map" aria-pressed="true">OFF</button>`;
+
+    toolbarEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("button.razistorija-pop-mode");
+      if (!btn) return;
+      e.stopPropagation();
+      setMode(btn.dataset.mode || null);
+    });
+
+    cont.appendChild(toolbarEl);
+    updateToolbarStates();
+    return true;
+  };
+
+  /* CSS */
+  const injectCSS = () => {
+    if (byId("razistorija-pop-styles")) return;
+    const s = document.createElement("style");
+    s.id = "razistorija-pop-styles";
+    s.textContent = `
+#razistorija-pop-toolbar,
+#razistorija-pop-legend,
+#razistorija-pop-card,
+#razistorija-pop-modal {
+  --pop-bg: rgba(11, 11, 14, 0.94);
+  --pop-panel: rgba(16, 17, 22, 0.96);
+  --pop-border: rgba(72, 82, 97, 0.58);
+  --pop-muted: #6e7685;
+  --pop-text: #c8ccd6;
+  --pop-bright: #ebedf2;
+  --pop-accent: #80bfe6;
+  --pop-select: #4b9cd3;
+  --pop-serif: Georgia, "Times New Roman", Times, serif;
+  font-variant-numeric: tabular-nums;
+}
+#map_container.razistorija-map-transition svg path {
+  transition: fill 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+.razistorija-swatch {
+  width: 9px; height: 9px; display: inline-block;
+  border: 1px solid rgba(0, 0, 0, 0.65); flex: 0 0 auto;
+}
+
+/* toolbar */
+#razistorija-pop-toolbar {
+  position: absolute; left: 8px; top: 8px; z-index: 22;
+  display: flex; flex-direction: column; align-items: stretch; gap: 3px;
+  background: var(--pop-bg); border: 1px solid var(--pop-border);
+  backdrop-filter: blur(6px); padding: 4px 5px; user-select: none; font-family: inherit;
+}
+#razistorija-pop-toolbar .razistorija-pop-heading {
+  color: var(--pop-muted); letter-spacing: .16em; font-size: 9px; text-align: center;
+}
+#razistorija-pop-toolbar .razistorija-pop-mode {
+  font-family: inherit; font-size: 9px; line-height: 1; letter-spacing: .1em;
+  color: #8d94a3; background: #121218; border: 1px solid #333847;
+  padding: 5px 6px; cursor: pointer; text-align: center;
+  transition: color 120ms ease, border-color 120ms ease, background-color 120ms ease;
+}
+#razistorija-pop-toolbar .razistorija-pop-mode:hover,
+#razistorija-pop-toolbar .razistorija-pop-mode:focus-visible {
+  color: var(--pop-bright); border-color: #598db8; outline: none;
+}
+#razistorija-pop-toolbar .razistorija-pop-mode.is-active {
+  color: #050508; background: var(--pop-accent); border-color: var(--pop-accent);
+}
+#razistorija-pop-toolbar .razistorija-pop-mode.is-reset.is-active {
+  color: var(--pop-bright); background: #262b36; border-color: #598db8;
+}
+
+/* legend */
+#razistorija-pop-legend {
+  position: absolute; right: 8px; top: 8px; z-index: 21; display: none;
+  min-width: 176px; max-width: 228px; font-family: inherit;
+  background: var(--pop-bg); border: 1px solid var(--pop-border);
+  backdrop-filter: blur(6px); padding: 6px 8px;
+  font-size: 9.5px; line-height: 1.45; color: var(--pop-text);
+  pointer-events: none; user-select: none;
+}
+#razistorija-pop-legend .razistorija-legend-title {
+  color: var(--pop-muted); font-size: 8.5px; letter-spacing: .13em;
+  margin-bottom: 4px; white-space: nowrap;
+}
+#razistorija-pop-legend .razistorija-legend-row {
+  display: flex; align-items: center; gap: 6px; white-space: nowrap;
+}
+#razistorija-pop-legend .razistorija-legend-count {
+  margin-left: auto; color: var(--pop-muted); padding-left: 8px;
+}
+#razistorija-pop-legend .razistorija-legend-gradient {
+  display: block; width: 100%; height: 10px; box-sizing: border-box;
+  margin: 2px 0 3px; border: 1px solid #050508;
+  background: linear-gradient(90deg, rgb(24, 32, 44) 0%, rgb(178, 58, 46) 100%);
+  background-origin: padding-box; background-clip: padding-box;
+}
+#razistorija-pop-legend .razistorija-legend-ticks {
+  display: flex; justify-content: space-between; align-items: center; width: 100%;
+  color: var(--pop-muted); letter-spacing: .06em; font-size: 8.5px;
+}
+
+/* hover card */
+#razistorija-pop-card {
+  position: fixed; left: 0; top: 0; z-index: 99998; display: none; width: 214px;
+  pointer-events: none; will-change: transform; font-family: inherit;
+  background: rgba(10, 10, 14, 0.95); border: 1px solid var(--pop-border);
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.68); backdrop-filter: blur(6px);
+  padding: 8px 9px; color: var(--pop-text); font-size: 11px; line-height: 1.35;
+}
+#razistorija-pop-card .razistorija-card-province {
+  color: var(--pop-bright); font-size: 12.5px; font-family: var(--pop-serif); letter-spacing: .04em;
+}
+#razistorija-pop-card .razistorija-card-total {
+  color: var(--pop-accent); font-size: 15px; line-height: 1.2;
+}
+#razistorija-pop-card .razistorija-card-metrics {
+  color: #8d94a3; font-size: 9.5px; letter-spacing: .03em; margin-bottom: 2px;
+}
+#razistorija-pop-card .razistorija-card-section {
+  color: var(--pop-muted); font-size: 9px; letter-spacing: .14em; margin: 6px 0 3px;
+}
+#razistorija-pop-card .razistorija-card-eth-row {
+  display: flex; align-items: center; gap: 5px; font-size: 10px;
+}
+#razistorija-pop-card .razistorija-card-share {
+  margin-left: auto; color: var(--pop-text);
+}
+#razistorija-pop-card .razistorija-card-stack {
+  display: flex; height: 11px; border: 1px solid #050508;
+}
+#razistorija-pop-card .razistorija-card-stack span { display: block; height: 100%; }
+#razistorija-pop-card .razistorija-card-hint {
+  margin-top: 7px; padding-top: 4px; border-top: 1px solid rgba(72, 82, 97, 0.35);
+  color: var(--pop-muted); font-size: 9px; letter-spacing: .05em; text-align: center;
+}
+
+/* full province modal */
+#razistorija-pop-modal-backdrop {
+  position: fixed; inset: 0; z-index: 99999; display: none;
+  align-items: center; justify-content: center; padding: 18px;
+  background: rgba(4, 5, 8, 0.72); backdrop-filter: blur(3px);
+}
+#razistorija-pop-modal-backdrop.is-open { display: flex; }
+
+#razistorija-pop-modal {
+  width: min(1040px, 95vw); max-height: 88vh;
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--pop-panel); border: 1px solid var(--pop-border);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.85);
+  color: var(--pop-text); font-family: var(--pop-serif);
+}
+.razistorija-modal-header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 10px 16px; border-bottom: 1px solid var(--pop-border);
+  background: rgba(8, 9, 12, 0.92);
+}
+.razistorija-modal-header h2 {
+  margin: 0; font-size: 21px; font-weight: 400; color: var(--pop-bright); letter-spacing: .02em;
+}
+.razistorija-modal-header-right {
+  display: flex; align-items: center; gap: 12px;
+}
+.razistorija-modal-pop { font-size: 14px; color: #9ea5b3; }
+.razistorija-modal-close {
+  width: 24px; height: 24px; padding: 0; cursor: pointer;
+  background: #14161d; border: 1px solid #3c4250; color: var(--pop-text);
+  font-family: inherit; font-size: 12px; line-height: 1;
+}
+.razistorija-modal-close:hover { color: var(--pop-bright); border-color: var(--pop-select); }
+
+.razistorija-modal-body {
+  display: grid; grid-template-columns: 310px 1fr; flex: 1 1 auto; min-height: 0;
+}
+
+/* left summary column */
+.razistorija-modal-left {
+  padding: 12px 14px; overflow-y: auto; border-right: 1px solid var(--pop-border);
+  background: rgba(10, 11, 15, 0.72);
+  scrollbar-width: thin; scrollbar-color: #7c3030 #121318;
+}
+.razistorija-modal-block { margin-bottom: 16px; }
+.razistorija-modal-block:last-child { margin-bottom: 4px; }
+.razistorija-modal-block h4 {
+  margin: 0 0 8px; font-size: 14px; font-weight: 400; color: #b7becb;
+}
+.razistorija-pie-row {
+  display: flex; align-items: flex-start; gap: 12px;
+}
+.razistorija-pie { flex: 0 0 auto; }
+.razistorija-pie-list {
+  list-style: none; margin: 0; padding: 0; flex: 1 1 auto; min-width: 0;
+  font-size: 11.5px; line-height: 1.55;
+}
+.razistorija-pie-list li {
+  display: flex; align-items: center; gap: 6px;
+}
+.razistorija-pie-label {
+  color: #aeb5c4; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.razistorija-pie-pct {
+  margin-left: auto; color: var(--pop-bright);
+  border-bottom: 1px dotted rgba(160, 170, 190, 0.45);
+}
+
+/* right populations column */
+.razistorija-modal-right {
+  display: flex; flex-direction: column; min-width: 0; min-height: 0;
+  padding: 12px 14px; gap: 10px;
+}
+.razistorija-modal-table-bar {
+  display: flex; align-items: center; justify-content: space-between;
+}
+.razistorija-modal-table-bar h3 {
+  margin: 0; font-size: 15px; font-weight: 400; color: var(--pop-bright);
+}
+.razistorija-sort-label {
+  font-size: 12px; color: #9ea5b3; display: flex; align-items: center; gap: 6px;
+}
+#razistorija-modal-sort {
+  background: #0d0e13; color: var(--pop-text); border: 1px solid #3a404f;
+  padding: 3px 6px; font-family: inherit; font-size: 11.5px;
+}
+.razistorija-table-wrap {
+  flex: 1 1 auto; min-height: 140px; overflow-y: auto;
+  border: 1px solid rgba(72, 82, 97, 0.35); background: rgba(9, 10, 14, 0.65);
+  scrollbar-width: thin; scrollbar-color: #7c3030 #121318;
+}
+.razistorija-pop-table {
+  width: 100%; border-collapse: collapse; font-size: 12px;
+}
+.razistorija-pop-table th {
+  position: sticky; top: 0; z-index: 1; background: #101218;
+  text-align: left; font-weight: 400; font-size: 11px; color: var(--pop-muted);
+  padding: 6px 10px; border-bottom: 1px solid var(--pop-border);
+}
+.razistorija-pop-table th.is-num,
+.razistorija-pop-table td.is-num { text-align: right; }
+.razistorija-pop-table td {
+  padding: 7px 10px; border-bottom: 1px solid rgba(72, 82, 97, 0.22);
+  color: var(--pop-text); cursor: pointer;
+}
+.razistorija-pop-table tbody tr:hover td { background: rgba(75, 156, 211, 0.08); }
+.razistorija-pop-table tbody tr.is-selected {
+  outline: 1px solid var(--pop-select); outline-offset: -1px;
+  background: rgba(75, 156, 211, 0.14);
+}
+.razistorija-eth-cell { display: inline-flex; align-items: center; gap: 8px; }
+.razistorija-share-track {
+  width: 100%; min-width: 120px; height: 10px;
+  background: #14161e; border: 1px solid #050508;
+}
+.razistorija-share-track span { display: block; height: 100%; }
+
+/* bottom detail inspector */
+.razistorija-detail-card {
+  border: 1px solid var(--pop-border); background: rgba(9, 10, 14, 0.85);
+  padding: 10px 12px;
+}
+.razistorija-detail-head {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 10px; padding-bottom: 8px; border-bottom: 1px solid rgba(72, 82, 97, 0.35);
+}
+.razistorija-detail-title {
+  display: flex; align-items: center; gap: 8px; font-size: 15px; color: var(--pop-bright);
+}
+.razistorija-detail-sub { font-size: 12px; color: var(--pop-muted); }
+.razistorija-detail-meters { display: flex; align-items: center; gap: 14px; font-size: 11.5px; }
+.razistorija-meter { display: flex; align-items: center; gap: 6px; color: #9ea5b3; }
+.razistorija-meter b { font-weight: 400; color: #d89b9b; }
+.razistorija-meter-track {
+  width: 68px; height: 8px; background: #14161e; border: 1px solid #2b303c;
+}
+.razistorija-meter-track span { display: block; height: 100%; }
+
+.razistorija-detail-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 14px; padding-top: 9px;
+}
+.razistorija-detail-col-title {
+  font-size: 12px; color: #b7becb; margin-bottom: 6px;
+}
+.razistorija-detail-col-title span { font-size: 10.5px; color: var(--pop-muted); }
+
+/* footer */
+.razistorija-modal-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 7px 14px; border-top: 1px solid var(--pop-border);
+  background: rgba(8, 9, 12, 0.94); font-size: 12px; color: #9ea5b3;
+}
+.razistorija-footer-stats { display: flex; align-items: center; gap: 18px; }
+.razistorija-footer-stats b {
+  font-weight: 400; color: var(--pop-bright);
+  border-bottom: 1px dotted rgba(196, 85, 85, 0.65);
+}
+.razistorija-footer-dom { color: var(--pop-text); }
+
+@media (max-width: 820px) {
+  .razistorija-modal-body { grid-template-columns: 1fr; overflow-y: auto; }
+  .razistorija-modal-left { border-right: 0; border-bottom: 1px solid var(--pop-border); max-height: 240px; }
+  .razistorija-detail-grid { grid-template-columns: 1fr; }
+}
+`;
+    document.head.appendChild(s);
+  };
+
+  /* lifecycle */
+  const loadNames = () => {
+    if (namesReady) return;
+    try {
+      const st = window.campaignTrail_temp && window.campaignTrail_temp.states_json;
+      if (!st || !st.length) return;
+      for (let i = 0; i < st.length; i++) {
+        const f = st[i] && st[i].fields;
+        if (f && f.abbr) names.set(f.abbr, f.name);
+      }
+      namesReady = true;
+    } catch {}
+  };
+
+  const reconcile = () => {
+    syncRaf = 0;
+    loadNames();
+    const p = getPlugin();
+    if (!p) return;
+    ensureUI();
+    bindInteractions(p);
+    if (mode) {
+      syncColors(false);
+      renderLegend();
+    }
+  };
+
+  const scheduleReconcile = () => {
+    if (!syncRaf) syncRaf = requestAnimationFrame(reconcile);
+  };
+
+  const boot = () => {
+    injectCSS();
+    reconcile();
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && modalAbbr) closeModal();
+    });
+
+    const observer = new MutationObserver(scheduleReconcile);
+    observer.observe(byId("game_window") || document.body, { childList: true, subtree: true });
+
+    setInterval(() => {
+      if (mode || !inst || !byId("razistorija-pop-toolbar")) scheduleReconcile();
+    }, 1000);
+  };
+
+  /* public API */
+  const mutate = (abbr, field, delta) => {
+    const prov = PROVINCES.get(abbr);
+    if (!prov || (field !== "ap" && field !== "sup")) return;
+
+    const d = prov.raw;
+    d[field] = Math.max(0, Math.min(1, d[field] + delta));
+    prov.colors[field === "ap" ? "apathy" : "repression"] = heatColor(d[field]);
+    prov.subText = `apathy ${Math.round(d.ap * 100)}% &middot; suppression ${Math.round(d.sup * 100)}%`;
+
+    if (mode === "apathy" || mode === "repression") {
+      const p = getPlugin();
+      if (p) {
+        const ss = p.options.stateSpecificStyles || (p.options.stateSpecificStyles = {});
+        applyProvinceColor(p, ss, prov, mode, true, performance.now());
+      }
+    }
+
+    if (cardFor === abbr && cardEl && cardEl.style.display === "block") {
+      const metrics = cardEl.querySelector(".razistorija-card-metrics");
+      if (metrics) metrics.innerHTML = prov.subText;
+    }
+
+    if (modalAbbr === abbr) renderModalContent();
+  };
+
+  window.RazistorijaPop = {
+    data: PROVINCE_DATA,
+    setMode,
+    mutate,
+    openModal,
+    closeModal
+  };
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot, { once: true });
+  } else {
+    boot();
+  }
+})();
 
 // ENDINGS
 const RESULTS_STYLE = {
@@ -30585,50 +31738,50 @@ const RESULTS_STYLE = {
 function handleEndingImage(resultsDesc) {
     const candImg = document.querySelector(".person_image");
     if (!candImg) return;
-    
+
     if (e.image === true) {
         candImg.remove();
     } else if (e.image) {
         candImg.src = e.image;
     }
-    
+
     Object.assign(resultsDesc.style, RESULTS_STYLE);
 }
 
 function construct(a = 1) {
     // update page index
     e.page = e.page + a < e.pages.length ? e.page + a : 0;
-    
+
     // build HTML
     let html = e.header + e.pages[e.page] + "<br>";
-    
+
     if (e.page > 0) {
         html += `<button onclick='endingConstructor(-1)'>Back</button>`;
     }
     if (e.page < e.pages.length - 1) {
         html += `<button onclick='endingConstructor(1)'>Next</button>`;
     }
-    
+
     // execute page-specific functions
     for (const [page, fn] of e.executable) {
         if (page === e.page) {
             fn();
         }
     }
-    
+
     return html;
 }
 
 const endingConstructor = (a = 1) => {
     const resultsElement = document.getElementById('final_results_description');
     if (!resultsElement) return;
-    
+
     resultsElement.innerHTML = construct(a);
-    
+
     if (e.image) {
         handleEndingImage(resultsElement);
     }
-    
+
     resultsElement.scrollTop = 0;
 };
 
@@ -30640,38 +31793,38 @@ window.endingConstructor = endingConstructor;
 	e.header = "<h1>error</h1>";
 	e.pages = ["<p>This is an error handler</p>"];
 	e.page = 0;
-	
+
 	endingPicker = (out, totv, aa, quickstats) => {
         orderID = [aa[0].candidate, aa[1].candidate, aa[2].candidate, aa[3].candidate];
     //out = "win", "loss", or "tie" for your candidate
     //totv = total votes in entire election
     //aa = all final overall results data
     //quickstat = relevant data on candidate performance (format: your candidate's electoral vote count, your candidate's popular vote share, your candidate's raw vote total)
-	
+
     e.pages = []
     e.header = '';
     e.executable = []
     nct_stuff.themes[nct_stuff.selectedTheme].text_col = "black"
-	
-	
-	// Ending Picker Logic 
-	
+
+
+	// Ending Picker Logic
+
 		if (svarazistorija > 8) { //TRUE ENDING - RAZISTORIJA
 			e.header = ""
 			e.pages = [
-			`<h3>Riding in the back-seat, car bumping across mountainside-road.</h3> 
+			`<h3>Riding in the back-seat, car bumping across mountainside-road.</h3>
 			<h3> I was always so scared of this kind of road when I was a kid.</h3>
-			
+
 			<p>Carved out of the side of mineral rock, nothing standing between you and oblivion except an iron-rail. I hear a voice ask me a question in the back of my head and when i look the seats are all empty but there was something there and it scares me. I don’t know. I just don’t know why but i think i’m going to die. There was something there and it’s not here anymore.. Sun scorching my cheeks through the passenger side window and i’m already thinking about it, Home, i’ll arrive there, it’s not home yet but it will be. I apologize to the empty driver seat that i insisted on this but this isn’t just a childhood location or an old vacation home but a separate reality. It’s real. It is radically different from the atoms that we breathe in the rest of our lives that are so fucking inadequate so much of the time and you don’t know it until you see it you don’t know it until you can smell it, i’m serious, it’s everything, it’s the gravel roads and the way that walking on the highway to the village the forest loops above you walking downhill and it’s like a ceiling of green kindness and and the precise texture of the dilapidated wooden fences the way you can feel them and the smell of djurdjevak, everyone here is already dead, they all died a long time ago and it’s just the one of us. And yes it’s my childhood fine it’s fucking bourgeoisie nostalgism. I admit it i concede i never outgrew the biologically sentimental sensibilities of my petty-bourgeoisie parents my family of clerks and lawyers and officers i inherited the sickness that makes me love myself that makes me fall in love with my own memories as if they’re so fucking important but i know everyone did too. This world. And this isn’t an ego-trip my sentimentality isn’t inward it’s all about wanting somebody to see it. I want somebody to see it. I’m so desperate for all my memories to be objects because if i can trace everything that ever changed me into a precise memory a set of geographic coordinates a collection of topographic data and geometric proportions then i can figure out exactly what i’m composed of i can see all at once my shape and be hit with the kind of clarity that only hits people when they know all of themselves when they’re about to die and my childhood is the biggest object of them all. The parts of my childhood that mattered and were good. And there’s so few of that I know there’s so few of that but all of them absolutely all of them are here were here and i don’t mean they just took place here i don’t mean this was their arbitrary backdrop i mean this is it this is it. You can reach out and feel it it’s the way that the sunlight reflects off of the the blue bridge leading into town right by the little church where my father is going to be buried because burial it’s free there and we’re destitute now or the exact color on the exact exact exact tin-rusted texture of the dumpster across the street from the computer lab that had the only computers that existed in this town in the late 2000s and early 2010s which i’m pretty sure was just called a ‘Library’ even though it was an apartment-sized space with maybe 5 computers from the 90s and all of the 6 children in Crna Trava would convene there all day and i don’t know where they are now i mean they’re definitely not here but what i want to say is that i want you to be able to feel this object. Who are you? I want you to reach out your hand And i want you to fucking touch it because I want someone to look at me and I want them to understand. And there’s no other way. There’s just no other way. It’s all that i’ve dreamed of ever since i was a kid before i even had a concept of romantic affection before the world had revealed itself to me in a future where i imagined myself with a partner in this life all i could imagine was talking walks with them. Here. Down here. And i would lead them down the path where a tall tree on the forest off the side of the road that stretches into the sky still has the markings from when me and my cousins carved our initials into it clear as day right fucking there in the bark and i would lead them down the downhill trail that an organizer from town would take kids down and let them play in this huge field football league though i was never good at football and the goals were made of huge branches picked off the forest floor and i would take their hand and to the exact geographic locations and describe to you every single detail of every single memory that i could remember and push through the ones i couldn’t .Because i want someone to be submerged in the object. I want to love someone when i love myself. I want us both to be obsessed with one-another in the way you can only be obsessed with your own childhood and i want it to radiate outwards and change this world and mwe I don’t know why i’m crying right now Please be somewhere</p>
 
 			<p>My mind is porous and empty when i hold my own hand when i leave the car and start walking uphill towards my paternal grandfather’s house. There was something there and it’s not here anymore.  I’m so fucking sorry i’m like this This little river flows down and through the gravel path i’m walking on right now passing through this really thin reservoir you can almost see at the bottom of the forestbed if you peak your head over the trail but the height always scared me so much as a kid. I remember walking down here when i was a small kid too small to be walking around the woods unsupervised and i would sit on a little rock and count all the insects. One, two, three. Black bodies with red patterns and spots but they weren’t ladybugs they always crawled through the holes in the treebark and i loved them so much but they’re no where anymore. I identified with the insects and wanted to punish the animals that killed them and saw them as lesser just because they were smaller, just because you couldn’t see them, just because you had to focus on them to see their beauty. I almost murdered my older brother with a rock when he killed a moth. The really wide horizontal vacation house to the right of my grandfather’s house How do i not see it? It’s literally right there peeking beyond the front-gate. I just have to take a few steps on the trail to the right and i’m basically level with their backgarden and when i am there’s this little monument it’s like a small spomenik carved out of wood and decorated with a glossy oval photo like the kind you see attached to graves behind all the white lawn chairs and the big lawn table the kind with the hole in the middle that you put the big green umbrella in and i’m pretty sure it hasn’t been touched in a literal decade but it’s a monument to the patriarch of the family that owns the house. Owned it? and he died. A partisan in some war. Some war i don’t know i don’t remember. In 2013 when i was seven years old they stayed there for the summer at the same time my family did and their dad would let me use their wifi to watch pewdiepie’s playthrough of the deadpool game for xbox 360 on my dad’s tablet</p>
-			
+
 			<p>In spring of some year my entire family got away here to avoid the pandemic. Which one? It was like heaven. And one day all four of us took a walk, and i’m pretty sure that’s the only time in my life that’s happened, and we took this off-beaten path at some point and walked through the forest completely blind for 30 minutes before ending off at a clearing that was right right right above our house and all we had to do was slide down the side and we were right at our gate, and that’s the last memory i have of my family all together, this little slice of existence in which each of us played our conversational role existed as one organism, before it all went really really bad. Sitting here a light flickers in my mind and for a single second i feel solved. And you know everyone who always grows up alone and isolated arguably neglected and silently craving small acts of physical intimacy for the better half of two decades always ends up disappointed when physical affection gives them nothing of what they think they want when i was first hugged at sixteen i felt like i was going to vomit because all i felt was a mild anatomical discomfort and a resulting need to correct that discomfort and it was a nightmarish nausea because the world closed itself off to me all at once because what they think they want is really this mental desire this total conceptual physiomental need to know that they are not the only human being in the universe and even when it is proven to a sufficient capacity it’s  like .ok so awesome people exist & im not alone on the surface of the earth big whoop what am i supposed to do ask them how their day is going, whats the point of march twenty fifth 2025, how do i everything, instantly constantly. And then it goes away in an instant the world feels like it always has and  i feel like if you were here these words wouldn’t exist and the nice thing would be allowed. History would dissolve and all of the cruel things History means too. It’s like how i imagined as a kid it really would work to be accepted into the inner layer of reality where everyone else exists in all the time. There was something there and it’s not here anymore</p>
-			
+
 			<p>I get it now, that i am going to die. Red and white and green data transmissions, cosmic static data overtaking the edges of my mind, protruding outwards from the ground. And i know it means the end of my wworld and i never put it in anyones hands and i know that i am going to die because even when i dream i can’t remember your face anymore. And at the end at the core all else removed it’s just me, and I need to be maximally sincere, I need to be honest and good, but i cant because this is it . I’m not strong.I wish you were here.</p>
-			
+
 			<p>Please don’t look at the sky. It’s all going wrong.</p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/NIGHTCORE.png" width="943" height="33940" style="display: block; margin-left: -7.1em; margin-right: auto;"></p>
 
@@ -30866,7 +32019,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 <br>
 
 <p>I AM YOUR SON, EARTH</p>
-			
+
 			`,
 			]
 			e.image = "";
@@ -30892,52 +32045,52 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DODIKWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/jankovicloss1.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>The streets are empty.</h3> 
+			<h3>The streets are empty.</h3>
 			<h3>There are no celebrations, and there are no disappointments.</h3>
-			
+
 			<p>Where we live, we are beyond victors and losers. With this victory, you have achieved the absolute minimum: the default state of political life. It is a testament to nothing except to the fact that the correct buttons were pushed in the correct order. This story is the story of a machine operating correctly.</p>
 
 			<p>The lights dance around your skull. Blue, vermillion, the richness of swollen-red and bloated-purple. They refract from the back of your eyes off the thin layer of gossamer wrapping around this world, piercing every section of your body, every individual red blood cell - and even the white ones, too, dots of alcoholic sunbleached color swirling around your eyes. Everyone's celebrating, every failing organ - they all heard the news before it even reached your brain: somewhere deep, deep inside your body, beneath the calcified layer of ash and tar serving as bedrock in your lungs, there has always been a television tuned to the trashiest, most honest channel. There is a rotten stench exiting your mouth, and you almost don't want to believe that it's the stench of victory.</p>
 
 			<p>They're saying it, of course, in their own language. All around you, in the radio waves zagging around the air. Telecommunicational dialect. They love to talk. Just being able to speak in it is a high, the language of the winners. In a language reinterpreted as a smooth surface - Socialist candidate Milorad Dodik has defeated Opposition candidate Zoran Janković who attempted to mobilize liberals and the educated vote. Yes. Just like that. Passive voice. It's a collation of facts; you are a natural force; you are a thing that exists, and it isn't worth having opinions about things that exist.</p>
-			
+
 			<p>"Congratulations, Dodik," If Milanovic feels anything, the telephone does not relay it. "You won the 2012 Yugoslavian Presidential Election." And you did! You really did it: Prior to today, there was a sizeable demographic of this country, a certain statistical quantity of white-collar workers plus disaffected europeanists, who really believed in the promises of liberal democracy, in finally completing the eternal transition, who dreamed with complete sincerity of German-style wages and French-style civicism, who wished their home could be something more than a cautionary tale. And now, following today, this sizable demographic will no longer exist. As we talk, it is being dissolved. Like a vitamin tablet in a glass of water. You've really taught them a lesson: henceforth, we live in a world without normalcy.</p>
-			
-			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p> 
-			
-			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p> 
-			
+
+			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p>
+
+			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p>
+
 			<p><glowp>Remember?</glowp> The sheer abandonment you were forcing onto your food got to you.</p>
-			
+
 			<p><glowp>Remember?</glowp> It's like you personified it, and felt bad for it. At that table there existed a subjective reality, at that table, that was altogether kinder than the one you inhabited. No one interacted with you in even a vaguely corresponding capacity, but it's like you had been wandering in a war-torn blast-zone for days.</p>
-			
+
 			<p><glowp>Remember?</glowp> And this table and these people, these uncles and aunts and removed maternal grandparents, had scooped you up in a truck and were taking you to safety. They were inviting you into a better world. The table was a sieve where the bad things were left behind. That's what it felt like. There was a framed icon of Saint George slaying the dragon on their wall, next to the CRT Television. You remember. Even back then, you were in a state of suspended-animation, an object that existed for a little while and then wouldn't exist anymore. And that would be the end of it. There would be nothing.</p>
-			
+
 			<p>Then, on the other end, the fuzz of sounds and familiar voices sharpens. Gradually solidifies. Zooms in on a strain, then consolidates around itself. It's his voice.</p>
 
 			<p>"Hey, Dodik." It all suddenly descends into terrible focus. You're here. The darkness outside your window pounds against your skull. "Got the news, huh?"</p>
 
 			<p>"You mean... that I beat you?" You pause. "Yeah. Yeah, I got the news."</p>
-			
+
 			<p>You hear his eternal smile tighten, skin tearing under the strain. "Haha. Yep. That you beat me!" A slow seething, the kind of false-optimism that is unconsciously and annihilatingly furious. He scares you.</p>
-			
+
 			<p>"Well, I just wanted to offer you my congratulations. Officially concede. You know..."</p>
-			
+
 			<p>"Okay."</p>
-			
+
 			<p>Outside of your windows, a droning echoes underneath the earth. A wailing, a screeching. It shakes potholes. It is concentrated in the invisible threads connecting the fabric of his white polo t-shirt. "I know there's some bad blood between us, but, ultimately, we live in a rules-based democracy where people like us can put aside our petty differences for the greater good."</p>
-			
+
 			<p>"Okay."</p>
-			
+
 			<p>It's getting louder, this burnt-pain, this death, tapping against your windows like a storm. His voice swims in it, smooth and frictionless. "I just hope you'll consider pledging some attention to the issues that we put the spotlight on in our campaign, y'know, unite this country and get some work done. For example, I think you’ll agree that it's utterly, utterly crucial that we secure a budget deficit of less than 3%-"</p>
-			
+
 			<p>"Okay."</p>
-			
+
 			<p>The screams pound against your eardrums, spilling through the cracks in your windowsill and crawling towards you, a tension that is familiarly dull and painfully sharp. "-and, if possible, a healthy GDP growth rate of 4%," Pulling at the lock mechanisms of a vacuum-sealed body. "With no more than 2% inflation per annum. I have faith that you hold the people's best interests at heart," You feel like your organs are going to regurgitate outside of your mouth. "Mr. President. If you ever need any help at all in your cabinet," Is this how they feel all the time? "I'd be glad to offer my-"</p>
-			
+
 			<p>You terminate his call. The wails stop.</p>
 
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/NOPOPERY.png" width="980" height="1861" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -30948,10 +32101,10 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			`,
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/WRITERSDIARY.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">Fyodor Dostoevsky - A Writer’s Diary Volume 1, 1873-1876, page 616-617</h3>
-			<p>[...] A time will come when even the Slavic peoples will comprehend the whole truth of Russian disinterestedness, and at that time their spiritual unity with us will come to pass. Our active unity with the Slavs began a very short time ago, after all; but now- now it will never cease and will continue to grow and grow. The Slavs will at last be convinced, despite all the slander, of Russia's kindred love for them. The irresistible charm of the great and powerful Russian spirit, as something akin, will work its way on them.</p> 
-			<p>They will realize that they cannot develop spiritually in petty unions amid dissension and envy but only on a larger, all-Slavic scale. The enormity and might of the Russian union will no longer trouble and frighten them; on the contrary, they will be irresistibly attracted to it as to a center or a basic principle. Unity of faith will also serve as an extremely strong bond. Russian faith, Russian Orthodoxy, is everything that the Russian People consider most sacred; it contains their ideals and all the truth and justice of life. And what united the Slavic peoples, what did they live by, if not by their faith during their suffering under four hundred years of the Moslem yoke? They bore so many sufferings for the sake of their faith that this alone must have made it dear to them.</p> 
+			<p>[...] A time will come when even the Slavic peoples will comprehend the whole truth of Russian disinterestedness, and at that time their spiritual unity with us will come to pass. Our active unity with the Slavs began a very short time ago, after all; but now- now it will never cease and will continue to grow and grow. The Slavs will at last be convinced, despite all the slander, of Russia's kindred love for them. The irresistible charm of the great and powerful Russian spirit, as something akin, will work its way on them.</p>
+			<p>They will realize that they cannot develop spiritually in petty unions amid dissension and envy but only on a larger, all-Slavic scale. The enormity and might of the Russian union will no longer trouble and frighten them; on the contrary, they will be irresistibly attracted to it as to a center or a basic principle. Unity of faith will also serve as an extremely strong bond. Russian faith, Russian Orthodoxy, is everything that the Russian People consider most sacred; it contains their ideals and all the truth and justice of life. And what united the Slavic peoples, what did they live by, if not by their faith during their suffering under four hundred years of the Moslem yoke? They bore so many sufferings for the sake of their faith that this alone must have made it dear to them.</p>
 			<p>Finally, Russian blood has already been shed for the Slavs, and blood is never forgotten. The crafty people have overlooked all this. The opportunity to slander Russia before the Slavs encourages their success and their faith in the solidity of that success. But such success is never eternal.</p>
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/yugoslavtrail.png" width="967" height="421" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -30975,46 +32128,46 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			return construct(0);
 		}
 
-		if (quickstats[0] == aa[1].electoral_votes && jankovic > 0) { //JANKOVIC BEATS DODIK 
+		if (quickstats[0] == aa[1].electoral_votes && jankovic > 0) { //JANKOVIC BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/JANKOVICWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/jankovicvictory1.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of visionless class-collaborationists, utterly obliterated by an ideology run by the only man even more brazenly corrupt than you, founded by obstinate unwillingness to follow facts to their conclusion: social democracy.</p>
 
-			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.</p> 
-			
+			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.</p>
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"You handed over my republic to the rejuvenated business class, the Mercator merchants and foreign investors. The dictatorship of the proletariat giving way to a dictatorship of the national bourgeoisie. The wheels of accumulation spinning forever, and ever. And you did it all for free…”</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"First as tragedy…"</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
 
 			<p><glowp>"... Then as farce."</glowp></p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/jankov.png" width="980" height="1861" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -31028,7 +32181,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<p>The bright flames of universal progress awaken a great tribe. The Slav now steps into the light of day; and if we rise, then those who have risen while we slept are afraid. Therefore, they oppose us and cling desperately to positions to which, though they were unjust, centuries of possession have given the appearance of right. It surely pains you greatly as well that they mockingly despise us because, in decades, we have not accumulated as much ideal wealth as others have in centuries; that they contemptuously push us aside because we are young and small; that they deny us many things freely given to others; that many have felt partiality where they expected equality; that some consider your Slovenian consciousness a sin that cannot be absolved in this world or the next; that in some places, anger against the veneration of our holy evangelists, who brought us the sacred faith, has also turned against our literature; and that various hidden and open slanderers cunningly attempt to arouse distrust of the state authorities against loyal nations. And perhaps, like many of your compatriots who have bitterly suffered the consequences of their Slovenian consciousness, you too have sighed: "Exoriare aliquis nostris ex ossibus ultor" ("Let someone arise as an avenger from my bones")!</p>
 			<p>A special quality has been granted to us Slavs, who did not acquire our present homelands primarily by the sword, as most other nations did. Even our harshest adversaries do not deny us our gentle spiritual virtues and innate idealism. The benevolent hand that guides human destiny has awakened the Slavic nation late compared to the rest of Europe and has reserved it for a special historical purpose, in which the Slavic character will assert itself for the benefit of human society; and perhaps it is true, as our poet-prophets sing, that the Slavs, who know only "defense" and have no name for aggressive conquest, though God created them to be "as numerous as leaves and grass," are chosen to establish and bring about peace and reconciliation among all civilized nations.</p>
 			<p>"Zora puca, bit će dana" ("The dawn is breaking, there will be day").</p>
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/jankopartial.png" width="967" height="900" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -31050,61 +32203,61 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
+
 		if (quickstats[0] == aa[0].electoral_votes && djindjic > 0) { //DODIK BEATS DJINDJIC
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DODIKWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/jubilation.gif" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>The streets are empty.</h3> 
+			<h3>The streets are empty.</h3>
 			<h3>There are no celebrations, and there are no disappointments.</h3>
-			
+
 			<p>Where we live, we are beyond victors and losers. With this victory, you have achieved the absolute minimum: the default state of political life. It is a testament to nothing except to the fact that the correct buttons were pushed in the correct order. This story is the story of a machine operating correctly.</p>
 
 			<p>The lights dance around your skull. Blue, vermillion, the richness of swollen-red and bloated-purple. They refract from the back of your eyes off the thin layer of gossamer wrapping around this world, piercing every section of your body, every individual red blood cell - and even the white ones, too, dots of alcoholic sunbleached color swirling around your eyes. Everyone's celebrating, every failing organ - they all heard the news before it even reached your brain: somewhere deep, deep inside your body, beneath the calcified layer of ash and tar serving as bedrock in your lungs, there has always been a television tuned to the trashiest, most honest channel. There is a rotten stench exiting your mouth, and you almost don't want to believe that it's the stench of victory.</p>
 
 			<p>They're saying it, of course, in their own language. All around you, in the radio waves zagging around the air. Telecommunicational dialect. They love to talk. Just being able to speak in it is a high, the language of the winners. In a language reinterpreted as a smooth surface - Socialist candidate Milorad Dodik has defeated Opposition candidate Zoran Đinđić who attempted to mobilize liberal youth and the middle-class. Yes. Just like that. Passive voice. It's a collation of facts; you are a natural force; you are a thing that exists, and it isn't worth having opinions about things that exist.</p>
-			
+
 			<p>"Congratulations, Dodik," If Milanovic feels anything, the telephone does not relay it. "You won the 2012 Yugoslavian Presidential Election." And you did! You really did it: Prior to today, there was a sizeable demographic of this country, a certain statistical quantity of scorned democrats plus business-owners, who had been waiting since childhood to dissolve a socio-ideological system that doctrinally refused to make room for them, who wanted to save their country from the decomposed grip of Milošević, who looked out at the global ascendance of capital and fearfully wished to join - for once, for once - the winning side. And now, following today, this sizable demographic will no longer exist. As we talk, it is being dissolved. Like a vitamin tablet in a glass of water. You've really taught them a lesson: henceforth, we live in a world without vision.</p>
-			
-			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p> 
-			
-			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p> 
-			
+
+			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p>
+
+			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p>
+
 			<p><glowp>Remember?</glowp> The sheer abandonment you were forcing onto your food got to you.</p>
-			
+
 			<p><glowp>Remember?</glowp> It's like you personified it, and felt bad for it. At that table there existed a subjective reality, at that table, that was altogether kinder than the one you inhabited. No one interacted with you in even a vaguely corresponding capacity, but it's like you had been wandering in a war-torn blast-zone for days.</p>
-			
+
 			<p><glowp>Remember?</glowp> And this table and these people, these uncles and aunts and removed maternal grandparents, had scooped you up in a truck and were taking you to safety. They were inviting you into a better world. The table was a sieve where the bad things were left behind. That's what it felt like. There was a framed icon of Saint George slaying the dragon on their wall, next to the CRT Television. You remember. Even back then, you were in a state of suspended-animation, an object that existed for a little while and then wouldn't exist anymore. And that would be the end of it. There would be nothing.</p>
-			
+
 			<p>Then, on the other end, the fuzz of sounds and familiar voices sharpens. Gradually solidifies. Zooms in on a strain, then consolidates around itself. It's his voice.</p>
 
 			<p>"Milorad." It all suddenly descends into terrible focus. You're here. The darkness outside your window pounds against your skull. "Early returns seem to be in your favour."</p>
 
 			<p>“Early returns?” You snort like a hog. “Sure. I guess that’s… one way to put it.”</p>
-			
+
 			<p>“They’re not done counting. Don’t ever declare victory before you have it.” His voice is stern and firm, irritated but never insecure. Your father told you: you were always a sore winner.</p>
-			
+
 			<p>“I’m calling because the system that we operate in holds it as manifest that, on this precise day, no matter what happens, there will be one winner and one loser. That was the price of entry.” His eyes flicker and waver like pilot lights. “As it stands, it seems that the loser will be me.”</p>
-			
+
 			<p>You’ve done so many drugs that your mind no longer properly categorizes pleasure. Only this vague puddle of sensation, something arguably adjacent to relief. But the words fill your veins like endorphins. Like a needle shooting straight into the back of your fucking head. You clench your fist and throw your head back. “What’s that make it? Fifth, sixth time in a row?”</p>
-			
+
 			<p>“Good luck is all I can say, really. If I’ve seen one thing on the trail, it’s that you’re probably going to-”</p>
-			
+
 			<p>The room fills with the scent on your tongue. The stink of ethanol and rot. “Why the hell would I need good luck from a perennial loser?”</p>
-			
+
 			<p>Silence. “It’s funny, because…” You start chuckling but you really really want to cry. “Your opposition fantasies maybe could’ve really worked out, if you had just finally given way to someone else  - someone with… with any ideas that the public hadn’t already heard thousands of times before, any ideas at all. But it just had to be your goddamn turn again…”</p>
-			
+
 			<p>Who are you talking to? “Who’re you kidding? That’s it… that’s the only thing you believe in. Power, power, power, the continuation of power. Kill, maim, say whatever the fuck you need to for it…”</p>
-			
+
 			<p>Your throat closes in on itself. “Well, I agree! Winning and losing - that’s it for this world! But I would at least respect you if you accepted your place…” Mumbling through wheezing. “It’’s a zero-sum game…”</p>
-			
+
 			<p>His voice is smooth. “I’ve been trying for a very long time to… induce a kind of… change, you know. Since I was a kid, I’ve felt like I’m the only one who sees it. Who can see it. The world is leaving us behind. It’s so much larger than us, soaked with bombs and denim. And so deeply uninterested. I know that if I don’t drag us into pace with it, it’s going to kill everyone. Everyone I love, everyone I hate…”</p>
-			
+
 			<p>Do you remember what your mother told you about lashing out? “So what?”</p>
-			
+
 			<p>“So… what?” He pauses. Struck with fear. “I don’t want to die.”</p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/titone.png" width="980" height="971" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 
@@ -31185,47 +32338,47 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-		if (quickstats[0] == aa[1].electoral_votes && djindjic > 0) { //DJINDJIC BEATS DODIK 
+
+		if (quickstats[0] == aa[1].electoral_votes && djindjic > 0) { //DJINDJIC BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DJINDJICWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/petokraka.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of visionless petit-bourgeoisie, utterly obliterated by roving bands of furious would-be-business-owners and exasperated infantile centrists carrying inside of them the essential gestating germ of a new kind of Hitlerism: neoliberalism.</p>
 
-			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.</p> 
-			
+			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.</p>
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"You mimicked me in form, but not in substance. A cruel mockery of brotherhood and unity, of non-aligned socialism that drove the people into the arms of a new capitalist order, a diminutive remnant - if that - of a human goodness that managed to save and protect an entire subcontinent, twenty-four million people...”</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"That could have saved the world…"</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
 
 			<p><glowp>"... If only it weren't for you."</glowp></p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/VREMENOVCA.png" width="980" height="1764" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -31268,57 +32421,57 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-		if (quickstats[0] == aa[0].electoral_votes && tadic > 0) { //DODIK BEATS TADIC 
+
+		if (quickstats[0] == aa[0].electoral_votes && tadic > 0) { //DODIK BEATS TADIC
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DODIKWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/waaaahhhh.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>The streets are empty.</h3> 
+			<h3>The streets are empty.</h3>
 			<h3>There are no celebrations, and there are no disappointments.</h3>
-			
+
 			<p>Where we live, we are beyond victors and losers. With this victory, you have achieved the absolute minimum: the default state of political life. It is a testament to nothing except to the fact that the correct buttons were pushed in the correct order. This story is the story of a machine operating correctly.</p>
 
 			<p>The lights dance around your skull. Blue, vermillion, the richness of swollen-red and bloated-purple. They refract from the back of your eyes off the thin layer of gossamer wrapping around this world, piercing every section of your body, every individual red blood cell - and even the white ones, too, dots of alcoholic sunbleached color swirling around your eyes. Everyone's celebrating, every failing organ - they all heard the news before it even reached your brain: somewhere deep, deep inside your body, beneath the calcified layer of ash and tar serving as bedrock in your lungs, there has always been a television tuned to the trashiest, most honest channel. There is a rotten stench exiting your mouth, and you almost don't want to believe that it's the stench of victory.</p>
 
 			<p>They're saying it, of course, in their own language. All around you, in the radio waves zagging around the air. Telecommunicational dialect. They love to talk. Just being able to speak in it is a high, the language of the winners. In a language reinterpreted as a smooth surface - Socialist candidate Milorad Dodik has defeated Opposition candidate Boris Tadić who attempted to mobilize a pan-ideological coalition. Yes. Just like that. Passive voice. It's a collation of facts; you are a natural force; you are a thing that exists, and it isn't worth having opinions about things that exist.</p>
-			
+
 			<p>"Congratulations, Dodik," If Milanovic feels anything, the telephone does not relay it. "You won the 2012 Yugoslavian Presidential Election." And you did! You really did it: Prior to today, there was a sizeable demographic of this country, a certain statistical quantity of people that stretched anywhere from disillusioned ex-Europeanists to Russianist pensioners and rural Kosovars, who believed in their ability to chart a path that hadn’t been dared before, who rebelled against their consciousness, for the first and last time united in the nascent belief that something beautiful could happen. And now, following today, this sizable demographic will no longer exist. As we talk, it is being dissolved. Like a vitamin tablet in a glass of water. You've really taught them a lesson: henceforth, we live in a world without hope.</p>
-			
-			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p> 
-			
-			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p> 
-			
+
+			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p>
+
+			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p>
+
 			<p><glowp>Remember?</glowp> The sheer abandonment you were forcing onto your food got to you.</p>
-			
+
 			<p><glowp>Remember?</glowp> It's like you personified it, and felt bad for it. At that table there existed a subjective reality, at that table, that was altogether kinder than the one you inhabited. No one interacted with you in even a vaguely corresponding capacity, but it's like you had been wandering in a war-torn blast-zone for days.</p>
-			
+
 			<p><glowp>Remember?</glowp> And this table and these people, these uncles and aunts and removed maternal grandparents, had scooped you up in a truck and were taking you to safety. They were inviting you into a better world. The table was a sieve where the bad things were left behind. That's what it felt like. There was a framed icon of Saint George slaying the dragon on their wall, next to the CRT Television. You remember. Even back then, you were in a state of suspended-animation, an object that existed for a little while and then wouldn't exist anymore. And that would be the end of it. There would be nothing.</p>
-			
+
 			<p>Then, on the other end, the fuzz of sounds and familiar voices sharpens. Gradually solidifies. Zooms in on a strain, then consolidates around itself. It's his voice.</p>
 
 			<p>"Good evening, Dodik." It all suddenly descends into terrible focus. You're here. The darkness outside your window pounds against your skull. "You know why I’m calling."</p>
 
 			<p>“Yeah…” You pause. Chuckling under your breath with the sharp exhales of a snake. “I’m just surprised it took you this long, buddy.”</p>
-			
+
 			<p>“Get over yourself.” It is a command without feeling and it feels bad and very very good.</p>
-			
+
 			<p>His breath rattles, glass clinking in the background. “Well, you beat me. I guess that’s that.”</p>
-			
+
 			<p>“Mm...” You stroke your cheek with the back of your hand. Innocuous gestures are transformed into perverse rituals in vicinity to the sheer repugnance of your body. “That’s that. If it’s any consolation? I think… you got closer than most of your braindead allies would have. Like, eh…”</p>
-			
+
 			<p>“I don’t need you to patronize me.”</p>
-			
+
 			<p>He can hear your smile in your voice, ichor dripping through teeth. “Then why are you calling me?”</p>
-			
+
 			<p>What you feel is not exactly anger. It is a dense superiority that spreads in every direction through your veins. Your heart pumps it. “Your whole campaign was a contradiction. What're you, again… some kind of… a social democrat, right? A liberal that prefers illiberals, a civil-rights free-speech crusader that loves Russia and China. Borrowing from the Nordic Model, aligning yourself against the Nordics. Confusing goddamned mess. It was over from the moment it began.”</p>
-			
+
 			<p>The light in your eyes is like a watchtower searchlight. “And so fucking cocky, too. Like the campaign was just a… some show-trial, prelude to your presidency. I could hear it in your voice, every media appearance, every quip. You weren’t focused on winning. You were focused on proving that you winning would be the natural order of things, that you deserved it. Pathetic…”</p>
-			
+
 			<p>A glass clinks again, and then in his voice you feel the kind of resignation that sounds tired, fingers rubbing the dust from his eyes. “I think I live in a kind of Hell. I don’t mean a literal one, I mean… this place… has no organized conceptual framework for reality. It’s a chaos of atoms, random sequences of neurotransmitters firing, existence as a bare series of biological events. It’s like it’s impossible not to be neurotic. We love the things we hate, we hate the things we love. We ally ourselves with the people that kill us, prison wardens as saviours… I guess…”</p>
-			
+
 			<p>His voice melts into the static, losing itself, retreating into a fuzzy amalgam of sounds and shapes. "Guess what?"</p>
-			
+
 			<p>“I was fine with being a hypocrite if it meant we could escape.”</p>
 
 			`,
@@ -31332,21 +32485,21 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			`,
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/winesburg.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">Sherwood Anderson - Winesburg, Ohio, pages 50-51</h3>
-			
+
 			<p>One day in August Doctor Parcival had an adventure in Winesburg. For a month George Willard had been going each morning to spend an hour in the doctor's office. The visits came about through a desire on the part of the doctor to read to the boy from the pages of a book he was in the process of writing. To write the book Doctor Parcival declared was the object of his coming to Winesburg to live.</p>
-			
+
 			<p>On the morning in August before the coming of the boy, an incident had happened in the doctor's office. There had been an accident on Main Street. A team of horses had been frightened by a train and had run away. A little girl, the daughter of a farmer, had been thrown from a buggy and killed.</p>
-			
+
 			<p>On Main Street everyone had become excited and a cry for doctors had gone up. All three of the active practitioners of the town had come quickly but had found the child dead. From the crowd someone had run to the office of Doctor Parcival who had bluntly refused to go down out of his office to the dead child. The useless cruelty of his refusal had passed unnoticed. Indeed, the man who had come up the stairway to summon him had hurried away without hearing the refusal.</p>
-			
+
 			<p>All of this, Doctor Parcival did not know and when George Willard came to his office he found the man shaking with terror. "What I have done will arouse the people of this town," he declared excitedly. "Do I not know human nature? Do I not know what will happen? Word of my refusal will be whispered about. Presently men will get together in groups and talk of it. They will come here. We will quarrel and there will be talk of hanging. Then they will come again bearing a rope in their hands."</p>
-			
+
 			<p>Doctor Parcival shook with fright. "I have a presentiment," he declared emphatically. "It may be that what I am talking about will not occur this morning. It may be put off until tonight but I will be hanged. Everyone will get excited. I will be hanged to a lamp-post on Main Street."</p>
-			
+
 			<p>Going to the door of his dirty office, Doctor Parcival looked timidly down the stairway leading to the street. When he returned the fright that had been in his eyes was beginning to be replaced by doubt. Coming on tiptoe across the room he tapped George Willard on the shoulder. "If not now, sometime," he whispered, shaking his head. "In the end I will be crucified, uselessly crucified."</p>
-			
+
 			<p>Doctor Parcival began to plead with George Willard. "You must pay attention to me," he urged. "If something happens perhaps you will be able to write the book that I may never get written. The idea is very simple, so simple that if you are not careful you will forget it. It is this--that everyone in the world is Christ and they are all crucified. That's what I want to say. Don't you forget that. Whatever happens, don't you dare let yourself forget."</p>
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/bratsummer.png" width="967" height="421" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -31369,41 +32522,41 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-		if (quickstats[0] == aa[1].electoral_votes && tadic > 0) { //TADIC BEATS DODIK 
+
+		if (quickstats[0] == aa[1].electoral_votes && tadic > 0) { //TADIC BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/TADICWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/analog.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.</p>
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of cognitively dissonant ideological amalgams, utterly obliterated by a broad circus of self-hating progressives taking up arms with their racist grandparents and nationalist neighbors in slavish dedication to an ideology that only functions to the same extent that it works against itself: liberal populism.</p>
 
 			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.</p>
-			
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"You sold yourself to the highest bidder to fund your centralist fantasies of domination, a smokescreen behind which lies a sheer emptiness that would make even the most ideologically destitute among you blush. Money as power, power for the sake of power. This, you disguised so poorly, it drove all into the hands of a bourgeoisie opportunist, a mountebank that believes in nothing so that he can believe in everything."</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"Do you know the worst part, Milorad?"</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
@@ -31428,7 +32581,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<p>The first of these options has become particularly famous since the advent of existentialist literature, which has reproduced, under the cover of a borrowed philosophy, the most mediocre aspects of the cultural evolution of the preceding three decades and augmented its mass-media-based notoriety by doses of fake Marxism and psychoanalysis and by successive announcements of more or less arbitrary political engagements and resignations. These tactics have generated a very large number of followers, avowed or unacknowledged. The continuing proliferation of abstract painting and its associated theories is another example of the same nature and scope.</p>
 			<p>The complacent affirmation of total mental nullity is exemplified by the recent neoliterary phenomenon of “cynical young right-wing novelists,” but is by no means limited to right-wingers, novelists, or semi-youth.</p>
 			<p>The crisis of modern culture has led to total ideological decomposition. Nothing new can be built on these ruins. Critical thought itself becomes impossible as each judgment clashes with others and each person invokes fragments of outmoded systems or follows merely personal inclinations.</p>
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/tadicpartial.png" width="967" height="900" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -31450,56 +32603,56 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-	if (quickstats[0] == aa[0].electoral_votes && seselj > 0) { //DODIK BEATS SESELJ + CEDOMIR 
+
+	if (quickstats[0] == aa[0].electoral_votes && seselj > 0) { //DODIK BEATS SESELJ + CEDOMIR
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DODIKWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/thedelectablehomie2.png" style="max-width: 35em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>The streets are empty.</h3> 
+			<h3>The streets are empty.</h3>
 			<h3>There are no celebrations, and there are no disappointments.</h3>
-			
+
 			<p>Where we live, we are beyond victors and losers. With this victory, you have achieved the absolute minimum: the default state of political life. It is a testament to nothing except to the fact that the correct buttons were pushed in the correct order. This story is the story of a machine operating correctly.</p>
 
 			<p>The lights dance around your skull. Blue, vermillion, the richness of swollen-red and bloated-purple. They refract from the back of your eyes off the thin layer of gossamer wrapping around this world, piercing every section of your body, every individual red blood cell - and even the white ones, too, dots of alcoholic sunbleached color swirling around your eyes. Everyone's celebrating, every failing organ - they all heard the news before it even reached your brain: somewhere deep, deep inside your body, beneath the calcified layer of ash and tar serving as bedrock in your lungs, there has always been a television tuned to the trashiest, most honest channel. There is a rotten stench exiting your mouth, and you almost don't want to believe that it's the stench of victory.</p>
 
 			<p>They're saying it, of course, in their own language. All around you, in the radio waves zagging around the air. Telecommunicational dialect. They love to talk. Just being able to speak in it is a high, the language of the winners. In a language reinterpreted as a smooth surface - socialist candidate Milorad Dodik has defeated both Opposition and Radical candidates Čedomir Jovanović & Vojislav Šešelj who had flanked him from both ends of the political spectrum. Yes. Just like that. Passive voice. It's a collation of facts; you are a natural force; you are a thing that exists, and it isn't worth having opinions about things that exist.</p>
-			
+
 			<p>"Congratulations, Dodik," If Milanovic feels anything, the telephone does not relay it. "You won the 2012 Yugoslavian Presidential Election." And you did! You really did it: Prior to today, there was a sizeable demographic of this country, a certain statistical quantity of immiserated regionalists plus alienated liberals, who - no matter their differences - wanted to strike at the very foundations of a political order that was actively working towards the conditions for their extinction, who wanted to say what could not be said, who wanted to make it forbidden to forbid. And now, following today, this sizable demographic will no longer exist. As we talk, it is being dissolved. Like a vitamin tablet in a glass of water. You've really taught them a lesson: henceforth, we live in a world without change.</p>
-			
-			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p> 
-			
-			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p> 
-			
+
+			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p>
+
+			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p>
+
 			<p><glowp>Remember?</glowp> The sheer abandonment you were forcing onto your food got to you.</p>
-			
+
 			<p><glowp>Remember?</glowp> It's like you personified it, and felt bad for it. At that table there existed a subjective reality, at that table, that was altogether kinder than the one you inhabited. No one interacted with you in even a vaguely corresponding capacity, but it's like you had been wandering in a war-torn blast-zone for days.</p>
-			
+
 			<p><glowp>Remember?</glowp> And this table and these people, these uncles and aunts and removed maternal grandparents, had scooped you up in a truck and were taking you to safety. They were inviting you into a better world. The table was a sieve where the bad things were left behind. That's what it felt like. There was a framed icon of Saint George slaying the dragon on their wall, next to the CRT Television. You remember. Even back then, you were in a state of suspended-animation, an object that existed for a little while and then wouldn't exist anymore. And that would be the end of it. There would be nothing.</p>
-			
+
 			<p>Then, on the other end, the fuzz of sounds and familiar voices sharpens. Gradually solidifies. Zooms in on a strain, then consolidates around itself. It's their voice. A slurry of the Radical's nouns and the Oppositionaire's vowels, a noisy liquid fighting amongst its own wisps for dominance. Shifting and moving... a melting, porous monster, buzzing inside your head.</p>
 
 			<p>"Dodik." It all suddenly descends into terrible focus. You're here. The darkness outside your window pounds against your skull. "You won."</p>
 
 			<p>"I..." you pause. "I did. I know that. I... who is this?"</p>
-			
+
 			<p><span class="seseljvoice">"You know who the fuck it is,"</span> The Radical's voice, now - melting into the Oppositionaire's with a chitter or chuckle or whine, a terrible burning velcro sharpness. <span class="cedomirvoice">"But it doesn't really matter anymore. We both lost, didn't we?"</span></p>
-			
+
 			<p>The nausea reaches your chest. "Yeah. You did... an antiquated nationalist and a delusional ultraliberal. And now you're here to grovel?"</p>
-			
+
 			<p>Arteries and lungs, sinking into acid vomit. <span class="seseljvoice">"I have no well-wishes to offer you. I wouldn’t, even if I could."</span> It reaches your laryngeal muscles. <span class="seseljvoice">"I’m here to warn you."</span></p>
-			
+
 			<p>A feeling that burns through your hypodermis. "Warn me? *Warn* me? What... what the fuck about?"</p>
-			
+
 			<p><span class="cedomirvoice">"The stars in your mind, white-dotted against blue skies. The comforting drone of hypersonics and the shade of nuclear umbrellas, a pastel childhood day drooping from filmreel.</span><span class="seseljvoice"> Fucking listen to me. I'm warning you about the beauty of a mind unfettered in deliberation."</span></p>
-			
+
 			<p>It is intolerable and it is victory. "Beauty?"</p>
-			
+
 			<p><span class="cedomirvoice">"Beauty... Is that what I said…?"</span> As it melts back into the fuzz, there's bitter sadness.</p>
-			
+
 			<p><span class="seseljvoice">"Beauty is a bad dream..."</span></p>
 
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/novilist.png" width="980" height="1366" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 
@@ -31515,8 +32668,8 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<p>For one thing, the u.s. empire is the largest of the historic European settler-colonial societies, but it is rapidly (in historical terms) being desettlerized by imperialism. That’s why in the right-wing reign of President “W” (for “White”) a Japanese-American general is head of the u.s. army, another Japanese-American is secretary of transportation, while African-Americans are secretary of state and “W”’s national security advisor (did you ever think you’d see a Black woman as the presidential national security advisor?). NASA’s chief of the technology applications division is a Black woman scientist and the head of ATF’s anti-terrorism division is a white woman cop. In Silicon Valley there are four hundred computer corporations owned by Indian immigrant scientists. Oh, there’s tons of white male privilege and white male preference here still and will be for generations, the continuing momentum of “the daily lives of millions”. But the big guys are sending a message down to ordinary white men. It’s like a bomb. In the new globalized multicultural capitalism, in the new computer society, the provincial, sheltered white settler life of America is going to be as over as the white settler life of the South African “Afrikaners” is. Forget about it.</p>
 			<p>Only, they can’t forget it, many of them. It just sticks in their cerebellum. Settler America has never been really lower working class, remember. The mass of privileged white workers have always been in the labor aristocracy, a layer in the lower middle classes (the millions of immigrant blue-collar workers from Eastern and Southern Europe in the early 20th century were not classed as “white” by Americans back then, but were said to be from inferior “swarthy” races). And failed farmers like McVeigh’s fellow conspirator Terry Nichols haven’t been peasants (like in old Europe or Mexico) but a type of small businessmen. Timothy McVeigh can’t be the real white man his father was, because the lifelong, high paying, industrial labor aristocracy of the steel mills and auto plants is shrinking not expanding. And he’s not suited to be a softwear designer or patent attorney or tourist resort manager or any of the other good slots in the new yuppie economy.</p>
 			<p>Formerly, Tim would have been guaranteed security and respect as a white settler policeman or army officer, but he couldn’t adjust to being lesser in the “multicultural” age of Colin Powells. McVeigh lost his army career despite being almost exactly the type of gung-ho noncom the military was looking for, because he couldn’t stop fighting with his “nigger” fellow officers. Imperialism doesn’t care if you are a bigot. Or if you make decisions on that basis just as the big guys do. Only you are expected to not be crudely upfront about it and cause them problems. Be a team player, as they always say. Only the Tims can’t swallow the humiliation of not being automatically on top as white settlers always have been before. To them fascism neatly takes over from settler-colonialism.</p>
-			
-			
+
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/LEKIC.png" width="967" height="421" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -31539,47 +32692,47 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
+
 	if (orderID[0] == 50000 && seselj > 0) { //SESELJ BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/SESELJWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/ofaithful.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of demented conspiracists, utterly obliterated by the most irrational, facile, and primitively malicious instinct in man’s arsenal: nationalism.</p>
 
-			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you. 
-			
+			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"You failed everyone, living and dead - every individual. The millions who shed an ocean of blood to prevent the rise of nationalism, the dumb hate and crude face of chauvinism. The best people I have ever known, laid under the treads of rumbling tanks and piled high in stacks of disintegrating sinew, in hope that humanity would outgrow evil. An evil whose suppression we devoted our lives to, a constant vigilance. An evil that you have now allowed to kill us - without a single gun fired. My entire life and my entire death are in vain."</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"Have you forgotten, Milorad?"</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
 
 			<p><glowp>"We are nothing without each-other."</glowp></p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/seseljoid.png" width="980" height="1673" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 
@@ -31619,47 +32772,47 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
+
 	if (orderID[0] == 50001 && seselj > 0) { //CEDOMIR BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/CEDOMIRWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/swole.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of confused westophiles, utterly obliterated by stockholm-syndrome patients raising the banner of a belief system composed entirely of an oxymoron: progressive liberalism.</p>
 
-			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you. 
-			
+			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"Handing over the republic to a group of comprador unitarists, without a popular mandate, to pillage and sell for a thousand more years. To ‘rationalize’ the people’s sense of self, a project of achieving unity through bureaucracy. A watchtower state for global capital…"</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"Do you know what hurts most, Milorad?"</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
 
 			<p><glowp>"You would have only done the same."</glowp></p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/gendermodification.png" width="980" height="1749" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -31670,7 +32823,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			`,
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/ALEPH.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">Jorge Luis Borges - El Aleph</h3>
-			
+
 			<p>I went through with his absurd requirements, and at last he went away. The trapdoor was carefully shut. The blackness, in spite of a chink that I later made out, seemed to me absolute. For the first time, I realised the danger I was in: I’d let myself be locked in a cellar by a lunatic, after gulping down a glassful of poison! I knew that back of Carlos’ transparent boasting lay a deep fear that I might not see the promised wonder. To keep his madness undetected, to keep from admitting he was mad, <i>Carlos had to kill me</i>. I felt a shock of panic, which I tried to pin to my uncomfortable position and not to the effect of a drug. I shut my eyes — I opened them. Then I saw the Aleph.</p>
 
 			<p>I arrive now at the ineffable core of my story. And here begins my despair as a writer. All language is a set of symbols whose use among its speakers assumes a shared past. How, then, can I translate into words the limitless Aleph, which my floundering mind can scarcely encompass? Mystics, faced with the same problem, fall back on symbols: to signify the godhead, one Persian speaks of a bird that somehow is all birds; Alanus de Insulis, of a sphere whose center is everywhere and circumference is nowhere; Ezekiel, of a four-faced angel who at one and the same time moves east and west, north and south. (Not in vain do I recall these inconceivable analogies; they bear some relation to the Aleph.) Perhaps the gods might grant me a similar metaphor, but then this account would become contaminated by literature, by fiction. Really, what I want to do is impossible, for any listing of an endless series is doomed to be infinitesimal. In that single gigantic instant I saw millions of acts both delightful and awful; not one of them occupied the same point in space, without overlapping or transparency. What my eyes beheld was simultaneous, but what I shall now write down will be successive, because language is successive. Nonetheless, I’ll try to recollect what I can.</p>
@@ -31691,7 +32844,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 
 			<p>Out on the street, going down the stairways inside Constitution Station, riding the subway, every one of the faces seemed familiar to me. I was afraid that not a single thing on earth would ever again surprise me; I was afraid I would never again be free of all I had seen. Happily, after a few sleepless nights, I was visited once more by oblivion.</p>
 
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/cedomirpartial.png" width="967" height="900" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -31714,50 +32867,50 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-	
-	if (quickstats[0] < 125 && quickstats[0] == aa[1].electoral_votes && horvat > 0) { //HORVAT - SECRET LAZAREVIC ENDING 
+
+
+	if (quickstats[0] < 125 && quickstats[0] == aa[1].electoral_votes && horvat > 0) { //HORVAT - SECRET LAZAREVIC ENDING
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/LAZAREVICWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/MARSHAL.gif" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
 			<h3>We're not going to stay together for long, you and I.</h3>
-				
+
 			<p>You don't have to feel it. You can see it. In the West, plumes of black and grey writhe in slow-motion above the skyline of cubicular chimneys and angled Haussmannian roofs, a plane of dead matter. You think it would rise from the Earth, and, at a glance, it seems to. But as your eyes focus you come to think that it's descending onto the world, from the sky. Through the church's porthole window, beneath the cupola, you see the barrel of a tank piercing through park foliage. It scrapes in motion, taking aim at nothing. Something makes you look away. Why are you scared? These were your orders. All that they do, they do for you. My friend...</p>
-			
+
 			<p>The church is empty, locked, barricaded from the inside with sandbags and pews. Outside, it isn't fear. Nor is it the kind of hysteria that involves the most primitive instruments for the erasure of human life. It is a pink October morning, forgiving and dreary. It is a nationwide sick day, blinds drawn in dim bedrooms, the sterile street emptiness of 3-AM Monday. But somewhere out there is a corpse wrapped in a yellow tarp rumbling in the back of a van. There is a hole in the organ which enabled its personality to inhabit the earth. There is also a rapid-response soldier trying with frustration to dislodge specks of sinew from tank treads. After centuries of observation, this stillness has been given the clinical name 'normality.' The world is sick with it. The breadth of its massacre is awe-inspiring. You remain in the only spot which hasn't been pierced, contaminated, impregnated by it. The sack-and-pew barricade strains under the force. You cannot let it through or else you will die. I can't help you against death, Dodik. I say all these things but I can't go there. It won't let me. I'm useless against it.</p>
-			
+
 			<p>Death is communication. It is something like radio chatter. It is transmission and it is transmissible. The sunlight feels like it's going to melt your corneas. You need to close it. You need to turn away and do something else. Please. A golden heat suddenly overtakes you, a flash, skin as hot tire rubber in summer. When you close the window with a thud, you realize it isn't coming from in front of you. It's coming from behind you. It is opposite of reality.</p>
-			
+
 			<p>Behind you, normality. The front door. The decomposing atoms and the microscopic thrashes of pain that weave matter. In front of you, on the other side of this room, there is suddenly something you've never seen before. Gold-lined warmth radiates over your body, church candlelight blurring your vision. Your feet glide over the wooden paneling, your spirit drawn towards it. When people use the descriptor 'Novgorod-style', what they mean is this: the world inside these 6 walls was constructed by the only people who have ever unconditionally loved you. It is a love that resembles malice. Below the gold-and-white chandelier, passing through the arches and columns that meld through the off-white walls, your body in the centre of concentric red lines smeared like blood, you look up. Through your eyelids, heat melting skin. Wall-to-wall, eye to eye. It's blinding. An Iconostasis of everyone who you have ever known, looking down at you. It's beautiful. It's scary. This world is full of people who think beauty is incompatible with fear. These are the people who need you to die.</p>
-			
-			<p>It is infinitely tall, wrapping around the sky and beyond your field of vision. It stretches into Heaven.</p> 
-			
+
+			<p>It is infinitely tall, wrapping around the sky and beyond your field of vision. It stretches into Heaven.</p>
+
 			<p>Your mother and your father, your upstairs neighbor from when you were ten years old who always smiled at you and greeted your parents when you passed one-another in the stairwell, your childhood pets - the fishes, the dogs - and all the stray cats too, the two blonde boys from your first grade both called Luka who the teacher distinguished between by calling them Luka 1 and Luka 2, the old woman who worked the counter at the local barbeque restaurant across the train tracks when you were 15 years old, Uncle Pantelija before a heart attack murdered him and Aunt Snežana smoking alone by the window of the balcony connected to her kitchen, body disintegrating from the inside-out onto the red-white checkered tiling, and of course Cousin Đorđe and the cool new water bed he let you jump on when you were 10 years old, your mother's brother who was dead before you even reached the hospital, the Commemorative Documents for the Eternal Memory of Victims of Fascist Terror that the Presidium gave your parents after both of your grandfathers were mulched by killing machines, and of course you can spot your mother's coworker who complimented your haircut to fill a lull in conversation when both of your families went picnicking together, the boys who relied on you to lie to the teacher for them while they ditched to go smoke, the girl who in third grade told you about astrology for the first time and had an innocent crush on you even though you had committed the mortal sin of being overweight, the worker who picked out the first button-up you ever bought for yourself - red-and-white, collar raised above the neck of a wool sweater and tweed jacket always, the boy in pre-school with whom you shared a little running joke of confiding knowledge of his birthday in you and always testing it, the entire world shrinking down into a single point, everything visible from every angle constantly no overlap no confusion, you see your father after alcohol abuse had caused him to abandon his body to decomposition while alive, when he was already pulsing with sepsis and accused you of hiding food from him. It all surrounds a Golden Row. A Great Deesis, left to right, that stares at you in sync. Depictions of Him, wise and more lifelike than life. You bow your head.</p>
-			
+
 			<p>"O, Divine Protopsaltes," Tanks fire like bells ringing. "Will I retain my earthly power?"</p>
-			
+
 			<p>He takes his cap off, running a hand through his white hair. "You, my Lampadarios, have fulfilled the duties laid to rest upon your heart. With eternal love, you paved the way for the final defeat of the forces of Evil. You have welcomed my Angels and the servants of Good," he says, eyes glowing behind his dim rivet spectacles. "And with this action, my Lampadarios, you have ascended beyond the need for earthly power."</p>
 
 			<p>"Yet, Divine Protopsaltes," The only rule is that everyone in Hell deserves the pain. "I have done all this for my subjects, and will not my subjects now yearn for me?"</p>
-			
+
 			<p>"You, my Lampadarios, have shepherded my will into this world." In his voice is eternal care. Now reigns a cosmic silence. "A world adrift, astray between strife and demented with the forces of perversion. Death and plague, hunger and torment. No longer must you wrestle with the forces of hatred, choke on smog that pollutes and be victim to the demands of the debauched. No longer must you bear the burden of reality. All which you must now do is stand by my side."</p>
-			
+
 			<p>He reaches out and places a finger against your heart, his other hand sculpted in the pose of blessing, aimed outwards from his chest. "And at my side, this World will once more have meaning, for we shall have moved past the error of 1789..."</p>
-			
+
 			<p>The gunfire rings throughout your ears and you see the flames. The lack of responsibility, the abdication from humanity convulses your chest, exiting through your throat. You have never felt more at peace.</p>
-			
+
 			<p>You smile a celestial smile.</p>
 			`,
-			
+
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/nohappiness.png" width="980" height="1297" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 			`,
-			
+
 			//WIKI SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/UNLIMITEDGOYICIDE.png" width="943" height="1997" style="display: block; margin-left: -7.2em; margin-right: auto;"></p>
 			`,
-			
+
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/telluria.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">Vladimir Sorokin - Telluria, pages 24-25</h3>
 			<p>The president and chancellor are animated, cheerful, and full of strength, they throw candy to the crowd from enormous horns of plenty, they look like the actual knights, which they, in fact, are. All of us remember General von Lutzov’s famous winter campaign, how he advanced on Cologne from the Dutch border, and we haven’t forgotten the wartime reports: the liberation of Oberhausen, the gory battles near Duisburg, the brilliant Düsseldorf operation, and—the event that is already considered to be a deeply important moment in contemporary history—the Bochum coup de main formed by General von Lutzov’s army that broke the Taliban’s back and the enemy’s subsequent retreat—their flight, to be more precise—became inevitable, when the Taliban cutthroats ran for the eastern border in total panic and their ideological mastermind, the so-called Burning Imam, found his—</p>
@@ -31772,7 +32925,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<p>“Of course! The carnival is back! It’s awesome!”</p>
 			<p>“The carnival is back! And with it, a peaceful life belongs to Pulheim once again!”</p>
 			`,
-			
+
 			//ADELPHATE SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/adelphatepartial.png" width="967" height="900" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -31795,47 +32948,47 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-	
-	if (quickstats[0] >= 125 && quickstats[0] == aa[1].electoral_votes && horvat > 0) { //HORVAT BEATS DODIK 
+
+	if (quickstats[0] >= 125 && quickstats[0] == aa[1].electoral_votes && horvat > 0) { //HORVAT BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/HORVATWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/kapitalizam.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of delusional communists, utterly obliterated by the most odious, cowardly, self-defeating and doctrinally impotent movement mankind has ever seen: democratic socialism.</p>
 
-			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you. 
-			
+			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"What have you done? You betrayed the revolution, cooperating hand-in-hand with ethnic chauvinists and the eternal scourge of reaction. You betrayed yourself, debased yourself - and you have done this for nothing. Those, and only those, who took my lessons to heart will begin anew."</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"Have you forgotten, Milorad?"</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
 
 			<p><glowp>"The students are right."</glowp></p>
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/PIEDPIPER.png" width="980" height="2145" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -31846,13 +32999,13 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			`,
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/zurau.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">M. Cisco - Kafka's Zurau Aphorisms, page 20</h3>
-			
+
 			<p><i>If it had been possible to build the Tower of Babel without climbing it, it would have been permitted.</i></p>
-			
+
 			<p>This aphorism is a model exercise in baffling pious argument. There’s no ban on building, even on a grand scale. The problem with the Tower wasn’t its construction or even its height, but that it entails a misconception, like the cage going in search of the bird.</p>
-			
+
 			<p>In the usual interpretation of the parable, the Tower is a blasphemous attempt to rival or to reach God, and man is punished for this presumption. Kafka doesn’t present an opposing interpretation, he qualifies the existing one in a way that utterly shifts its footing when he suggests blasphemy arises wherever God’s presence is mistaken for a barrier or a distance.</p>
-			
+
 			<p>The task, like sweeping the leaves in the fifteenth aphorism, is not to take the path but to find it and keep on finding it. This is analogous to building a tower without climbing it.</p>
 			`,
 			//NEXT ELECTION SCREEN
@@ -31875,33 +33028,33 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-	
-	if (quickstats[0] == aa[0].electoral_votes && horvat > 0) { //DODIK BEATS HORVAT 
+
+	if (quickstats[0] == aa[0].electoral_votes && horvat > 0) { //DODIK BEATS HORVAT
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DODIKWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/stuckoff.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>The streets are empty.</h3> 
+			<h3>The streets are empty.</h3>
 			<h3>There are no celebrations, and there are no disappointments.</h3>
-			
+
 			<p>Where we live, we are beyond victors and losers. With this victory, you have achieved the absolute minimum: the default state of political life. It is a testament to nothing except to the fact that the correct buttons were pushed in the correct order. This story is the story of a machine operating correctly.</p>
 
 			<p>The lights dance around your skull. Blue, vermillion, the richness of swollen-red and bloated-purple. They refract from the back of your eyes off the thin layer of gossamer wrapping around this world, piercing every section of your body, every individual red blood cell - and even the white ones, too, dots of alcoholic sunbleached color swirling around your eyes. Everyone's celebrating, every failing organ - they all heard the news before it even reached your brain: somewhere deep, deep inside your body, beneath the calcified layer of ash and tar serving as bedrock in your lungs, there has always been a television tuned to the trashiest, most honest channel. There is a rotten stench exiting your mouth, and you almost don't want to believe that it's the stench of victory.</p>
 
 			<p>They're saying it, of course, in their own language. All around you, in the radio waves zagging around the air. Telecommunicational dialect. They love to talk. Just being able to speak in it is a high, the language of the winners. In a language reinterpreted as a smooth surface - socialist candidate Milorad Dodik has defeated Opposition candidate Srećko Horvat who attempted to mobilize a coalition of the youth and the workers. Yes. Just like that. Passive voice. It's a collation of facts; you are a natural force; you are a thing that exists, and it isn't worth having opinions about things that exist.</p>
-			
+
 			<p>''Congratulations, Dodik,'' If Milanovic feels anything, the telephone does not relay it. ''You won the 2012 Yugoslavian Presidential Election.'' And you did! You really did it: Prior to today, there was a sizeable demographic of this country, a certain statistical quantity of young maladjusted freaks and the aging plus pensionless, who really believed in the animating power of history, who for the first time in a century allowed themselves the thought that they could impose themselves on the eternal present, who wanted to have faith in a certain sincere humaneness - revolutionary in its simplicity - that existed beyond the universal estrangement of this life, who wanted to have the basic assurance that they were not standing on the edge. And now, following today, this sizable demographic will no longer exist. As we talk, it is being dissolved. Like a vitamin tablet in a glass of water. You've really taught them a lesson: henceforth, we live in a world without memory.</p>
-			
-			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid. 
-			
-			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p> 
-			
+
+			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.
+
+			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p>
+
 			<p><glowp>Remember?</glowp> The sheer abandonment you were forcing onto your food got to you.</p>
-			
+
 			<p><glowp>Remember?</glowp> It's like you personified it, and felt bad for it. At that table there existed a subjective reality, at that table, that was altogether kinder than the one you inhabited. No one interacted with you in even a vaguely corresponding capacity, but it's like you had been wandering in a war-torn blast-zone for days.</p>
-			
+
 			<p><glowp>Remember?</glowp> And this table and these people, these uncles and aunts and removed maternal grandparents, had scooped you up in a truck and were taking you to safety. They were inviting you into a better world. The table was a sieve where the bad things were left behind. That's what it felt like. There was a framed icon of Saint George slaying the dragon on their wall, next to the CRT Television. You remember. Even back then, you were in a state of suspended-animation, an object that existed for a little while and then wouldn't exist anymore. And that would be the end of it. There would be nothing.</p>
-			
+
 			<p>Then, on the other end, the fuzz of sounds and familiar voices sharpens. Gradually solidifies. Zooms in on a strain, then consolidates around itself. It's Horvat's voice.</p>
 
 			<p>''Hello, Milorad.'' It all suddenly descends into terrible focus. You're here. The darkness outside your window pounds against your skull. ''I guess you won, huh?''</p>
@@ -31926,7 +33079,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 
 			<p>''I just <text90>wanted to</text90> <text80>think about</text80> <text60>something</text60> <text40>beautiful</text40> <text20>for a</text20> <text10>while.''</text10></p>
 
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/radiofreeeinheitspakt.png" width="980" height="2257" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 
@@ -31979,7 +33132,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<p>Yagorsky turned round.</p>
 			<p>‘Get out of my school!’ the director told him in a low voice. Yagorsky ran off, cowering, down the corridor.</p>
 			<p>The next day Mama didn’t want me to go to school, but then changed her mind, and I went. Our teachers released us after the second period. They told us that those boys who wanted could attend our schoolmate’s funeral. We all went – small and frightened in our long overcoats with our stiff satchels hanging from our shoulders. The day was cold and foggy. The whole school followed the coffin. There were lots of flowers in it. The director led a grey, poorly dressed woman by the arm – the boy’s mother. At the time I still had little understanding of such significant moments, yet somehow I understood that life had given us our first lesson in comradeship. One by one we approached the grave and tossed in a handful of earth, as if we were swearing to always be kind and fair to each other.</p>
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/thedesertofposthorvat.png" width="967" height="421" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
@@ -32002,41 +33155,41 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-	
-	if (quickstats[0] == aa[1].electoral_votes && abdic > 0) { //ABDIC BEATS DODIK 
+
+	if (quickstats[0] == aa[1].electoral_votes && abdic > 0) { //ABDIC BEATS DODIK
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/ABDICWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/saar.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>It isn't a city anymore.</h3> 
+			<h3>It isn't a city anymore.</h3>
 			<h3>What it is is a plane for the convergence of human bodies.</h3>
-			
+
 			<p>They slip down the streets like a liquid, swooshing against the buildings and alleyways - when viewed from the top-down, like water overflowing the tunneling of an ant colony. They wave their banners, gold-blue and white-yellow. Battle flags in a complex operation against your existence. From the left flank, piercing into the centre. The most humiliating part: by the time the first banners were raised, they had already won the battle. Long, long ago. At night, in the horizon beyond the fields and hills, the blinking red-white-yellow city lights look like a watchtower - constant, instant, wrapping around your eyelids in full rotation.</p>
 
 			<p>But you're not in the city anymore. Sweaty and shambling, miles away from the highway where your abandoned car blinkers into the night. The moonlight rubs itself into your retinas, illuminating strips slipping themselves around your gloves, your shoes, shiny leather new and beautiful, tamping down on the soft gravel that feels like it's going to give way below you and send you falling straight into the centre of the earth's crust.</p>
-			
+
 			<p>All of it will.</p>
-			
+
 			<p>The grass will split open and the sky will close down against your forehead, pounding your skull into your spinal cord like hammering a nail into drywall. How the fuck did you manage to lose? You had everything you could have ever wanted. A perfected post-apocalypse that only had to be gently renewed - you had the momentum of the planet’s orbit behind your back. You had everything that I never had. And you still let all of them down. Beaten to death by a group of spiritually vacant worshippers, utterly obliterated by the very same dissidents and liberals you attempted to suppress coalescing around a strongman promising them nothing theoretically different, an uprising in service of something annihilatingly humiliating: a Better You.</p>
 
 			<p>You're looking for something, and it's looking for you. I won't tell you where it is, no matter how much you ask me. You can only find it through the shrubbage and the feeling of the shapes of the sticks under your feet. Further into the darkness. When you walk in darkness too long, your eyes adjust to it, and turn themselves inwards to the back of your skull - and from the darkness, things begin emerging. The things you love and the things you hate, the purple-green outline of reality, an entire world as dim and varicolored as closing your eyes in the shower as a child. The air compresses into itself like pressurized static, pulsating in your nostrils. The sirens and searchlights in the distance swirl into a block of light and sound that overtakes you.</p>
-			
+
 			<p>You're tumbling down. Down. Down. Infinitely fast; there is no limit to the speed with which the human mind can descend into misery.</p>
-			
+
 			<p>And when the light drains from your eyes - it's the largest thing you've ever seen. White marble, golden embossed font. A Monolith. So much larger than your reality, and so much smaller than you. A nameless funeral, a block integrated into this earth. From it, you hear the voices. From the city, all around. They emerge, ambushing you from the treeline, from the steep downhill you fell down and your attempts to retreat into it, legs buckling and falling down, from the synapses inside your fucking head.</p>
 
 			<p>"I did everything that I could for you," Milanovic, murderous. "And you repay me by ruining my fucking career." And then it's your wife, as soft and gentle and absent as your mother and it's not fair that this is happening while you're sober, your son and your daughter, the Vodja - who in his sheer hatred for you miraculously achieves a kind of terminal lucidity, a procession of contempt reserved entirely for you. Even when you were a kid, the contempt was branded into your fucking skull. Like a scalding iron. Thrown into pits and ridiculed, wheezed and coughed from all the cigarettes and aftersmoke your parents were forcing you to inhale. You were so fucking fat, slower, perpetually behind the other kids in ways you could feel but never explain. Every morning you involuntarily have the thought that you wish you could go back in time and kill yourself. You and your body have something fundamental in common: from the very beginning, all they've known is betraying the people they belong to. You inherited your father's miserable sobbing.</p>
-			
+
 			<p>And then the procession slows down. Overflows, scrambles out of order, scrambling against the air before reconstituting into a singular shape. It's him. His pipe dangles from his mouth and his coat droops down to the ground, peaked cap held against his chest.</p>
-			
-			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p> 
-			
+
+			<p><glowp>"Milorad,"</glowp> he begins. It's not something you hear. It's a beating inside your heart, eternal. <glowp>"You failed me."</glowp></p>
+
 			<p>You walk across the ground on fours towards it, fingernails bleeding, scratching against the dirt. "I didn't mean it... I didn't mean to..."</p>
-			
+
 			<p>It hurts too much. <glowp>"You allowed yourself to degenerate into the worst kind of debauchery, the pseudo-Socialism of conmen and developing regimes, a complete societal descent into the asiatic mode of production. And with this descent you dragged the entire country down with you, molded it to your rules, at once surfaceless and cruel. Now you have been deposed by the same bourgeois crudity you engendered, a criminality perfected beyond your limitations."</glowp></p>
-			
+
 			<p>Your voice is giving out. "But... but..."</p>
-			
+
 			<p><glowp>"I regard one thing, however, as an absolute good."</glowp></p>
 
 			<p>How are you not tired of being yourself?</p>
@@ -32119,22 +33272,22 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/anatomije.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">D. Kiš - Čas anatomije, pages 35-36</h3>
 			<p>I was fortunate (or unfortunate) that in the years when one acquires concepts about the world, when myths and prejudices imprint on the soul, when a person's mythical and social being is formed, I came to understand, through the force of empirical experience, the relativity of all myths (starting from the earliest ones, for example, that the boys from Bemova Street were the strongest and best fighters, that their causes were always just, and that their attackers were always merely avengers for past wrongs, their territory sacred and inviolable land, terra nostra), where access for any outsider was forbidden and punishable as sacrilege—a theme that would later deeply affect me in its literary form in The Paul Street Boys by Ferenc Molnár—because by chance and fate, I was thrust early on into a situation where, like a fictional character in the hands of a powerful writer, my point of view was shifted.</p>
-			
-			<p>This fateful point of view, because not only did I suddenly realize, with horror, that we were moving out of Bemova Street into Grčkoškolska, or, horror of horrors! to Luj Bartu in Telp, where the most hardened criminals and murderers lived, but I also soon understood that even in that brutal game of immature homo ludens (a game that would later find its "ideological" and psychological transposition, its mythological parable, in Golding's Lord of the Flies), in that childlike totalitarianism, concepts were easily relativized, and beliefs and prejudices, elevated to the level of absolute moral categories and principles, would collapse and disintegrate as soon as you saw things from the other side of the border and the wall, from the other side of the barricades of that eternal, harsh children's imperialism and chauvinism, which emerges in the outskirts of cities, in the poor suburbs of provincial towns, near brickworks and shanties, where territorial integrity is defended “to the last drop of blood,” where unity, enclosed by the ideological boundary of the street or neighborhood, is strengthened by legends passed down from generation to generation, just as that unity is tempered and hardened through feats of bravery, the mixing of blood from a pricked finger, a solemn oath à la David, encoded language, a whistle that substitutes for a military trumpet call and makes the heart flutter with pompous joy, the passing of ritual trials of strength and courage, the receiving of secret names and nicknames (influence of adventure literature), the first knowledge of bodily secrets, of gender, the nurturing of legends that later become nostalgic childhood memories.</p> 
-			
+
+			<p>This fateful point of view, because not only did I suddenly realize, with horror, that we were moving out of Bemova Street into Grčkoškolska, or, horror of horrors! to Luj Bartu in Telp, where the most hardened criminals and murderers lived, but I also soon understood that even in that brutal game of immature homo ludens (a game that would later find its "ideological" and psychological transposition, its mythological parable, in Golding's Lord of the Flies), in that childlike totalitarianism, concepts were easily relativized, and beliefs and prejudices, elevated to the level of absolute moral categories and principles, would collapse and disintegrate as soon as you saw things from the other side of the border and the wall, from the other side of the barricades of that eternal, harsh children's imperialism and chauvinism, which emerges in the outskirts of cities, in the poor suburbs of provincial towns, near brickworks and shanties, where territorial integrity is defended “to the last drop of blood,” where unity, enclosed by the ideological boundary of the street or neighborhood, is strengthened by legends passed down from generation to generation, just as that unity is tempered and hardened through feats of bravery, the mixing of blood from a pricked finger, a solemn oath à la David, encoded language, a whistle that substitutes for a military trumpet call and makes the heart flutter with pompous joy, the passing of ritual trials of strength and courage, the receiving of secret names and nicknames (influence of adventure literature), the first knowledge of bodily secrets, of gender, the nurturing of legends that later become nostalgic childhood memories.</p>
+
 			<p>The horror of my childhood day was precisely that murky awareness of the relativity of everything, the collapse of illusions about a single, immutable constant, a horror that replaced my first fear: that, for some incomprehensible and unappealable reason, we had to leave Bemova Street and the established order of that children's empire, where some Volksdeutscher kid with a knife and a club reigned sovereign, cruel and just, where everyone had, playing in trenches freshly dug for a bloodier and crueler ritual, their clearly defined place, their duties and obligations, their predestined fate, and where everyone had to be what they were meant to be, convinced they live in the best of all worlds.</p>
-			
+
 			`,
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/abdicpartial.png" width="967" height="900" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 
 			`,
-			
+
 			//BABO FANCAM
 			`<uibox> <video width="383" height="576" controls>
 			<source src="https://file.garden/YfskK7H8Sw3Gtah5/BABOFANCAM.mp4" type="video/mp4">
 			Your browser does not support the video tag.
-			</video> 
+			</video>
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/sidebar.png" width="324" height="576" style="display: block; margin-left: -8.5em; margin-right: auto;">
 			</uibox>
 
@@ -32155,62 +33308,62 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-	
-	if (quickstats[0] == aa[0].electoral_votes && abdic > 0) { //DODIK BEATS ABDIC 
+
+	if (quickstats[0] == aa[0].electoral_votes && abdic > 0) { //DODIK BEATS ABDIC
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/DODIKWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/svetidodik.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>The streets are empty.</h3> 
+			<h3>The streets are empty.</h3>
 			<h3>There are no celebrations, and there are no disappointments.</h3>
-			
+
 			<p>Where we live, we are beyond victors and losers. With this victory, you have achieved the absolute minimum: the default state of political life. It is a testament to nothing except to the fact that the correct buttons were pushed in the correct order. This story is the story of a machine operating correctly.</p>
 
 			<p>The lights dance around your skull. Blue, vermillion, the richness of swollen-red and bloated-purple. They refract from the back of your eyes off the thin layer of gossamer wrapping around this world, piercing every section of your body, every individual red blood cell - and even the white ones, too, dots of alcoholic sunbleached color swirling around your eyes. Everyone's celebrating, every failing organ - they all heard the news before it even reached your brain: somewhere deep, deep inside your body, beneath the calcified layer of ash and tar serving as bedrock in your lungs, there has always been a television tuned to the trashiest, most honest channel. There is a rotten stench exiting your mouth, and you almost don't want to believe that it's the stench of victory.</p>
 
 			<p>They're saying it, of course, in their own language. All around you, in the radio waves zagging around the air. Telecommunicational dialect. They love to talk. Just being able to speak in it is a high, the language of the winners. In a language reinterpreted as a smooth surface - Socialist candidate Milorad Dodik has defeated Labour candidate Fikret Abdić who attempted to both co-opt and expand the Socialist base from under them. Yes. Just like that. Passive voice. It's a collation of facts; you are a natural force; you are a thing that exists, and it isn't worth having opinions about things that exist.</p>
-			
+
 			<p>"Congratulations, Dodik," If Milanovic feels anything, the telephone does not relay it. "You won the 2012 Yugoslavian Presidential Election." And you did! You really did it: Prior to today, there was a sizeable demographic of this country, a certain statistical quantity of enraged and determined oppositionaries plus frightened ex-Socialists, who knew that this was their sole opportunity, who knew that what they were undergoing was not a political quibble but a fight to the death, a struggle for existence, the first, only, and last chance to subdue the ancient evil inside of them for good. And now, following today, this sizable demographic will no longer exist. As we talk, it is being dissolved. Like a vitamin tablet in a glass of water. You've really taught them a lesson: henceforth, we live in a world without history.</p>
-			
-			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p> 
-			
-			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p> 
-			
+
+			<p>His voice flickers through, vowels and nouns in a communicative slurry, amorphous fluid pitch. And then it reconstitutes. Your wife's voice thanks you for being a great husband. Your son, a great father. Your daughter, Vucic, the whole establishment, and the compromised wheezing of the Vodja, too. A procession of warm compassion. It's just like when you were a kid.</p>
+
+			<p><glowp>Remember?</glowp> Shake yourself up by your teeth, and remember. Your fourteenth Slava, at your cousin's apartment. The thin white embroideries over the table in the dining room, dimmed lights and orange-amber candles. Light conversation and laughter surrounded you from every corner of the table. You were worried about something you had done. I don’t know what it was, because you won’t tell me. Even now, I can feel the traces of it lingering here. Beside me. The smell of smoke. You might have thought in cynical, damaging ways, but, until that moment, you never felt that you were ethically compromised. You were unable or unwilling to really think about yourself, so you starved yourself for days. Except there, at the Slava.</p>
+
 			<p><glowp>Remember?</glowp> The sheer abandonment you were forcing onto your food got to you.</p>
-			
+
 			<p><glowp>Remember?</glowp> It's like you personified it, and felt bad for it. At that table there existed a subjective reality, at that table, that was altogether kinder than the one you inhabited. No one interacted with you in even a vaguely corresponding capacity, but it's like you had been wandering in a war-torn blast-zone for days.</p>
-			
+
 			<p><glowp>Remember?</glowp> And this table and these people, these uncles and aunts and removed maternal grandparents, had scooped you up in a truck and were taking you to safety. They were inviting you into a better world. The table was a sieve where the bad things were left behind. That's what it felt like. There was a framed icon of Saint George slaying the dragon on their wall, next to the CRT Television. You remember. Even back then, you were in a state of suspended-animation, an object that existed for a little while and then wouldn't exist anymore. And that would be the end of it. There would be nothing.</p>
-			
+
 			<p>Then, on the other end, the fuzz of sounds and familiar voices sharpens. Gradually solidifies. Zooms in on a strain, then consolidates around itself. It's his voice.</p>
 
 			<p>"Milorad Dodik." It all suddenly descends into terrible focus. You're here. The darkness outside your window pounds against your skull. "We haven’t talked in a while."</p>
 
 			<p>“Yeah.” Your blood freezes. “We haven’t…”</p>
-			
+
 			<p>He chuckles, warm and fatherly and unfamiliar. “Not since the 90s, you remember?” You were much younger, then, a blind organism in a suit. But he was old then and he’s still old now. “Fighting against petty-nationalism in the parliament. You kept telling me about your ambitions… big plans…”</p>
-			
+
 			<p>Sweat in your throat, a confused meekness, the paralysis of flashing lights in your eyes and a world much smaller than you thought. “Well, they came true…”</p>
-			
+
 			<p>His voice descends into a soft sombreness, almost a disappointment. “No…” he sighs. “They didn’t, Milorad. Not really…”</p>
-			
+
 			<p>It digs into your blood, talon-sharp. “But the election’s over, and you got the most votes. Which makes you the winner. Going by the rulebook, anyway.”</p>
-			
+
 			<p>“The rulebook is… it’s all there is.”</p>
-			
+
 			<p>“No.” It’s curt and flat, like a professor shooting down a wrong answer. “There are other worlds, other realities, other people. They burst from the world’s pores. You have your own, a default one, barely furnished. It must be very lonely in there.”</p>
-			
+
 			<p>You’re a child, and he’s Santa Claus. “I thought you would have learned the playing field, by now. But it was still so shockingly easy to get ahead of you. It was, honestly, disturbing. For an entire decade, it’s like you’ve been getting by on half-remembered pieces of insight I gave you…”</p>
-			
+
 			<p>A dog and a human. “Well… I still won.”</p>
-			
+
 			<p>The silent question - doesn’t that count? He leans back and softly laughs, his voice both frail and frighteningly strong. “Yeah, you did. You fulfilled the conditions, achieved the state that must, by necessity, be victory. By process of elimination. That’s probably something.” You want to go home but you don’t know where that could be.</p>
-			
+
 			<p>His voice melts into the static fuzz, a whirlwind of noise and pain. “Congratulations, kid.”</p>
-			
+
 			<p>“I hope it’s everything you ever wanted.”</p>
 
-			`, 
+			`,
 			//NEWS SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/bolton.png" width="980" height="1398" style="display: block; margin-left: -9em; margin-right: auto;"></p>
 
@@ -32297,101 +33450,101 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-	if (secretcivilwarnato > 0) { //NATO ENDING 
+
+	if (secretcivilwarnato > 0) { //NATO ENDING
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/YPAWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/beograd.gif" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
 			<h3>Second Yugoslav Republic, Belgrade Block #7 (The Pavillions) - 18 March 2030</h3>
-				
+
 				<p>Miloš pressed his forehead against the car window, watching the patrol drones skitter and glide across the surface of the Danube. His father’s old Zastava Morava hummed heavily beneath them, rocking across the cratered road and making his head swirl with nausea. They passed a billboard of Marshal Ponoš, shouting through the screen pockmarked with dead pixels: <b>"DAY BY DAY WE BUILD THE REPUBLIC AND GROW STRONGER!"</b></p>
-				
+
 				<p>The car stalled at a Militia checkpoint. A conscript, blue tape wrapped around his forearm and rifle, knocked against Miloš’ window. "Papers. Not you, old man — <i>him</i>." Father didn’t look up, too busy swiping through five-second videos of cars and divorce arbitration ads. Miloš handed over his conscription card, barcode still warm from the printer. The soldier scanned it, then paused at the boy's face. "Already done reserve training? Lucky bastard. They’ll send you Polish-side. Real war, not this… Bullshit." He chuckled, then jerked his head to the side, nearly bowing. "In you go."</p>
-				
+
 				<p>At the conscription center — a converted elementary school — Miloš shouldered his duffel between ordinary kids like himself, aging men, addicts and gasoline smugglers pressed into service, and many other faces known and unknown. The curt nod his father gave him, not even a word, hung heavier on his mind each passing minute. Not that the old man was at all important now. Anything that'll get him away from home, really...</p>
-				
+
 				<p>His thoughts meandered, until they were interrupted by an officer barking from a makeshift pulpit: <b>"Blood types and physicals, gym! Any waivers on the prosthetics, Hall A! Evening shift commences in eight minutes!"</b> His amplified voice crackled through speakers jury-rigged to a PA system older than most of the conscripts.</p>
-				
+
 				<p>Miloš’s group was herded out into the gym, where surgeons and nurses in oil-stained smocks operated under the glow of construction lamps. Antiseptic, burnt wiring, sweat, so much sweat. Miloš reached the front. A medic shoved him against a chalkboard. They took some measurements, checked his pulse and pushed him further ahead.</p>
-				
+
 				<p>Ahead of that dreadful mass, a hall repurposed as a cafeteria. Long, flimsy tables lined with plastic chairs. As he sauntered into it, another conscript, a girl with hair too greasy to be believed, crouched beside Miloš, lacing boots too large for her feet.</p>
-				
+
 				<p>"Your card, show me your card."</p>
-				
+
 				<p>The boy complied without much of a thought, his eyes bleary. She squinted at it. "They’ll give you a stimulant implant in your sleep,” she said, her voice Slovene-accented and detached. “Microchip in the neck. Makes you kill longer. Also makes you retarded. Word of advice."</p>
-				
+
 				<p>"What?"</p>
-				
+
 				<p>"You heard me." She nodded toward the windows, where a massive cargo plane, a VTOL emblazoned with the sigil of NATO lay, its camouflage net waving over the concrete courtyard. "They’ll stuff us in that. No seats. Pray it doesn’t get hit by Krasukha's — turns your guts to soup. By the way, my name's Azraela."</p>
-				
+
 				<hr>
-				
+
 				<p>Miloš claimed a cot in Barracks 3, a former classroom. The walls were still pinned with disintegrating posters made by the schoolchildren. On the floor below, sparks from a mechanics works were much too loud. He lay awake, listening to the strange girl Azraela rolling over in her corner, murmuring.</p>
-				
+
 				<p>Not a blink, hour after hour. And then, Azraela's voice called out from further away.</p>
-				
+
 				<p>"It's dawn, it's dawn! Come with us."</p>
-				
+
 				<p>Distant, hard to hear. Miloš slowly crawled out of bed and staggered over to the classroom door. In the hallway stood Azraela, and all the other recruits from the unit, and his older brother, and mother and father. They congregated like a holy mass, his closest kin smiling back with unadulterated joy.</p>
-				
+
 				<p>"Miki, Miki! We missed you dearly. I spoke to your father and told him he should pay a little more attention to you," she cleared her throat, "especially now that you're leaving..." mom said.</p>
-				
+
 				<p>"Son, I didn't want you to think I have some problem with you. I'm very proud of you." Dad spoke in a quiet tone seldom heard. "I'm proud of you!"</p>
-				
+
 				<p>"You've turned out less of a faggot than I thought, Lošmi." brother chuckled, Azraela circling around the mass like a hound. "Now, we're all on the same page..."</p>
-				
+
 				<p>The company of peers stepped outside, boarding the plane, and mom and dad and brother watched from the gates.</p>
-				
+
 				<p>Withing was a womb of wires, dry, dark and cold. Forty conscripts sat on oily floors, knees jammed against the Slovene teen, the Bosnian grandfather, the Belgrade dropout. The engines growled, and the womb lurched to heaven.</p>
-				
+
 				<p>Miloš gripped his rifle.</p>
-				
+
 				<p>As the plane climbed, a private near the ramp vomited. No one reacted.</p>
-				
+
 				<p>For hours, Azraela stared into the wall, her pupils dilating in the dark. Silent, silent for the flight, across the outskirts of Hungary, over Austria, reaching over Czechia. And then, she finally spoke:</p>
-				
+
 				<p>"First rule," she said, voice frayed. "Never outlive your squad. Survivors get reassigned. And reassigned."</p>
-				
+
 				<p>Miloš clutched his rifle tighter, his fingers grazing the serial number divots, almost caressing them gently.</p>
-				
+
 				<p>The Krasukha hit without warning.</p>
-				
+
 				<p>A low-frequency howl tore through the wire-womb, vibrating teeth, bones, the heavy bolts in the fuselage. Conscripts screamed as their implants sparked. An elderly man clawed at his neck, fingertips blistering as his flesh cooked in its own juices. Azraela laughed over prayers to Allah, intercom buzzing and screams of "God, why?", laughing, laughing, without purpose. "Told you. Soup time."</p>
-				
+
 				<p>The lights died. In the blackness, someone screamed for the last time.</p>
 			`,
-			
+
 			//THE WAR
 			`
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/mapa.gif" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
 			<h2>How I Learned to Stop Worrying and Love the Drone</h2>
 			<i style="color: #4d4d4d;">Editorial by D. McLaughlin</i>
 			<p>I remember the first time I saw a NATO drone up close. It was 2018, during the lull after the Balkan and Baltic mess, and I was visiting a military installation in Hesse. The beast was beautiful. Sleek, angular, and utterly silent, like an alien bird of prey. I couldn’t help but reach out and touch it, my fingers brushing against its cold, metallic skin. The engineer, a stout Dutchman who's name I cannot recall, next to me laughed and said, “Careful, she bites.” I didn’t laugh back. I was too busy imagining what it would feel like to be on the receiving end of her wrath.</p>
-			
+
 			<p>Fifteen years. Fifteen years since the CSTO rolled into Moldova, and then the Baltics, and then… well, everything else. I was in grad school back then, writing papers on post-Soviet geopolitics and pretending I understood the world. I remember sitting in a café in D.C., scrolling through news feeds, watching the invasion unfold in real time.</p>
 
 			<p>My professor, a grizzled old relic, a man that still lived and breathed the spirit of 1968, was on the verge of egodeath. As we would say today, he was a doomer, even suspiciously so. I didn’t believe him. I was certain that NATO would step in, the Russians would back down, and we’d all go back to arguing about trade deals and climate accords. I was an idiot.</p>
-			
+
 			<p>The early years were a blur of panic and incompetence. NATO, for all its talk of unity and strength, was a mess. The Baltics fell faster than anyone expected, and suddenly we were staring down the barrel of a full-scale war with Russia and its CSTO cronies. To write about the horrors of the occupation would be a fool's errand now, and I would recommend the much better works of my Estonian, Latvian, Lithuanian colleagues. But I digress, it's the fate of the entire Old Continent that concerns us today.</p>
-			
+
 			<p>When the war started again in the grim and long 2020, we were none the readier. The CSTO had spent the ceasefire building up orders of magnitude faster than Europeans were able to, the Americans were willing to. Their drones were cheap, disposable, and swarmed like locusts. But we, western civilization, adapted. We always do. Our drones got faster, our tanks got smarter, and our soldiers got stronger. I was at a forward base in Poland in 2025, but a small outing, watching a squad of NATO troops test their new exoskeletons. They moved like handsome, bronze age Gods, lifting heavy weapons like they were toys and sprinting across the training field like Olympic athletes.</p>
-			
+
 			<p>Our soldiers are so beautiful. But not as beautiful as the drones, and the tanks, the planes too. Infernal machines, they are the ones who will inherit the Earth. The meek built infernal machines to make them strong and equal and now the meek are the infernal machines and they are the meek. Oh God, I can’t stop thinking about them. I dream about them. I wake up in the middle of the night, my sheets drenched in sweat, and all I can see are the machines, slicing through life like like like razors.</p>
-			
+
 			<p>I remember the crusade over Warsaw. We had only a dozen brave men and women, holding out in a block, and then the air cavalry arrived. Hundreds of demons pulverized instantly.</p>
-			
+
 			<p>The light glints off of their polished bodies and I want to press my tongue against the underside of the fucking plane and run it across again and again. I want them in my house. One thousand of beautiful sexual drones, in my house, partying, smoking out chilling and having consensual non-pedophilic sex with me.</p>
-			
+
 			<p>they are my gods, my demons, my lovers. their long cannons roar like the mirror in sex, the bombs burst in the air until my heart swells.</p>
-			
+
 			<p><b>I invented device in my brain in my brain that makes me can drink like a madman and smoke like a rockstar and I will blow my fucking head smooth off when the tanks break down the gates of Berlin</b></p>
-			
-			<p>infernal machines</p> 
-			<p>hummm in KRAKÓW                             (cinema) BUDAPESTSKY Gog-Magog-wings</p>  
-			
-			<p>——————</p>  
-			
+
+			<p>infernal machines</p>
+			<p>hummm in KRAKÓW                             (cinema) BUDAPESTSKY Gog-Magog-wings</p>
+
+			<p>——————</p>
+
 			<p>the infernal machines</p>
 			<p>the infernal machines</p>
 			<p>they are made by Lockheed Martin</p>
@@ -32412,10 +33565,10 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<p>infernal machine fuel</p>
 			<p>I heard one in Debrecen</p>
 			<p>infernal machine sounded   like death</p>
-			
+
 			<p>death to all gods</p>
 			`,
-			
+
 			//OPERATION CHARLEMAGNE
 			`<div class="wikibox">
 		<table>
@@ -32527,13 +33680,13 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 		<p>However, the <a href="#">CSTO</a> had anticipated such a move. General <a href="#">Denis Lyamin</a>, the <a href="#">CSTO</a> commander, had prepared a series of countermeasures, including the first-ever deployment of <a href="#">"Sotnik"</a> second generation infantry capable of outmaneuvering and outfighting their <a href="#">NATO</a> counterparts. As <a href="#">NATO</a> forces pushed deeper into Germany, they began to encounter increasingly stiff resistance.</p>
 
 		<p>By March 25, the tide had turned decisively against <a href="#">NATO</a>. The <a href="#">CSTO</a> forces launched a massive counteroffensive, encircling the <a href="#">NATO</a> forces and cutting off their supply lines. The <a href="#">1st Panzer Division</a>, one of NATO's most elite armored units, was trapped near the town of <a href="#">Cottbus</a>, where it faced relentless assaults from CSTO drone swarms and artillery. Despite fierce resistance, several of its battalions were effectively annihilated by April 10, marking a significant turning point in the operation.</p>
-		
+
 		<h2 style="margin-left: 5em;">Siege of Berlin</h2>
 
 		<p>By mid-April, <a href="#">CSTO</a> forces had reached the outskirts of <a href="#">Berlin</a>, where <a href="#">NATO</a> had established a heavily fortified defensive perimeter. The siege lasted for over two months, with intense urban combat destroying over 80% of buildings in the city. <a href="#">The Battle of Tempelhofer Feld</a>, fought between May 12 and May 20, is widely considered a turning point.</p>
 
 		<p>On June 25, 2032, <a href="#">Berlin</a> fell to <a href="#">CSTO</a> forces. The loss of the German capital was a devastating blow to <a href="#">NATO</a> morale and marked the beginning of the end for Operation Charlemagne.</p>
-		
+
 		<h2 style="margin-left: 5em;">Nuclear Exchange</h2>
 
 		<p>In the immediate aftermath of Berlin's capture, <a href="#">NATO</a> leadership, fearing the total collapse of the European front, authorized a nuclear strike against <a href="#">CSTO</a> positions in <a href="#">Poland</a> and <a href="#">Belarus</a> as well as <a href="#">Union State</a> cities. <a href="#">CSTO</a> forces, anticipating such a move, responded in kind, launching their own nuclear missiles at <a href="#">NATO</a> targets in western Europe and the United States.</p>
@@ -32560,42 +33713,42 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-		if (secretcivilwarstalemate > 0) { //STALEMATE ENDING 
+
+		if (secretcivilwarstalemate > 0) { //STALEMATE ENDING
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/NOONEWINS.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/beograd.gif" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
 			<h3>We live, we die, we live, we die...</h3>
-				
+
 			<p>Where is home? Has it gone off to heaven, or sinned so gravely as to be cast down to hell, never to return? I do not have a home. I do not have a country.</p>
-			
+
 			<p>In the strets, stand still the tall concrete homes, the lowly old cottages, now pockmarked with gunshots. A punchy folk song reverberates from a bar. In the ceasefire, a hundred people celebrate a wedding. I cannot see the bride and groom in the crowd. They are but droplets, and I am envious...</p>
-			
+
 			<p>I write this watching from one of the tall balconies. Here, I am left unmolested. My apartment is a bastion. Afer all, no one will bother hunting us down door to door here. The militias are far, far away in the hills. Then again, I cannot visit my family in the country now. The roads are too dangerous, the checkpoints too numerous. The distance between us becomes time, and the time grows greater and constricts me more and more.</p>
-			
+
 			<p>My uncles, my aunt, my sister have moved away years ago, when it first started. The money they send me is the only thing that tides me through this war. My mother and father died in a shelling. I no longer have the heart to think about it. What can I say? Tragedy? I'm no victim, the self-absorbed bastard. When we get electricity, I watch videos, I scroll through the news, I hear of crimes out in the hills, of massacres and missile strikes, and distant, foreign freaks debating the matter.</p>
-			
+
 			<p>There is nothing for me to confess and no harrowing poem to write. I am impoverished and my life is wasted. I roll through the days, I wake, I eat, I sleep, and in each pause, I dream for a while.</p>
-			
+
 			<p>I have many dreams... Every night, or day, depending on my sleep schedule, I wander another place. They're not places you could ever see in waking. They're not places you can make myths of, or put on a map, or really... Well, I dream of impossible and beautiful places. If I had the talents and materials to, I'd love to paint them, or draw them, or write stories about them.</p>
-			
+
 			<p>A village with many colorful characters, a void with intricate patterns. A gallery of haunted images, a young literati I befriend. A world with a million faces, and the company of all the creatures I wronged.</p>
 
 			<p>I wish I, and mom and dad, were born somewhere else, so I could live and put these dreams out into waking life. Can this all be over, so our people can simply be?</p>
-			
+
 			<p>Where do we go from here?</p>
 			`,
-			
+
 			//QUOTE - SECONDHAND TIME
 			`
 			<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/secondhand.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">Svetlana Alexievich - Secondhand Time</h3>
 			<p>I know full well what it means to dream. My whole childhood, I begged for a bicycle, and I never did get one. We were too poor. In school, I sold blue jeans on the side; in college, it was Soviet war uniforms and memorabilia. Foreigners loved that stuff. Your run-of-the-mill black market goods. In Soviet times, you could get three to five years for that if they caught you. My father would chase me around the house with his belt, screaming, “You profiteer! I spilled blood defending Moscow only to raise a little shithead!” Yesterday, it was crime—today, it’s business. You buy nails in one place, heel caps someplace else, put them together in a plastic bag and sell them as a set, like new. That’s how you bring home the bacon. I was making sure that we always had a full fridge while my parents kept waiting for them to come for me. [He laughs.] I sold household appliances. Pressure cookers, steamers. I would go to Germany and haul back truckloads of that stuff. And it would all sell out… I kept a computer box full of cash in my office—that was the only way I could feel like I really had money. You keep taking bills out of it, but there’s always more inside. At a certain point, I felt like I’d already bought everything I’d ever wanted: wheels, an apartment…a Rolex…I remember the intoxication…You can make all of your dreams come true, all of your secret fantasies. I learned a lot about myself:</p>
-			
+
 			<p>First of all, I have bad taste; second of all, I’m completely neurotic. I’m just no good with money. I didn’t know that you’re supposed to put big money to work, that it can’t just lie there. Money is a test, like power or love…I had this dream…so I went to Monaco. Lost big at a casino in Monte Carlo, it was really a lot of money. Things were slipping away from me…I’d become the slave of my box. Is there money in there or not? How much? There had to keep being more and more. I lost interest in everything that I used to be interested in. Politics, protests… Sakharov died. I went to pay my respects. A hundred thousand people gathered at his funeral…Everybody was weeping, and I wept, too. The other day, I read about him in the paper, “a great Russian holy fool died,” and I thought to myself that he probably died just in time. Solzhenitsyn came back from America, and everyone fell at his feet. But he didn’t understand us, and we didn’t understand him. He was a foreigner. He’d returned to Russia but found Chicago in its place…</p>
 
 			`,
-			
+
 			//Letter to Aki
 			`
 			<h3>HELLO AKI</h3>
@@ -32625,47 +33778,47 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
-		if (milanovicTicker >= 18) { //MILANOVIC ENDING 
+
+		if (milanovicTicker >= 18) { //MILANOVIC ENDING
 			e.header = ""
 			e.pages = [
 			`<img src="https://file.garden/YfskK7H8Sw3Gtah5/MILANOVICLOSES.png" width="975" height="77" style="opacity: 0;animation: electionImageFade 2s forwards;">
 			<img src="https://file.garden/YfskK7H8Sw3Gtah5/saar.png" style="max-width: 25em; float: left; padding: 2em;margin-left: 6em;opacity: 0;animation: electionImageFade 2s forwards;">
-			<h3>One million colors penetrating through your cone cells, and you don't recognize any of them.</h3> 
-			
+			<h3>One million colors penetrating through your cone cells, and you don't recognize any of them.</h3>
+
 			<p>The radio waves cackle and the noise splinters inside of ears, each fragment reverberating over itself. It was obvious to everyone that there was no future, a campaign on a road to nowhere, a zen exercise in embracing Death. Everyone except for you. But, God, Zoran. Finishing almost tied with Gruevski? The soil shifts under your feet, damp. Sliding like sand. Where?</p>
-			
+
 			<p>One day, you were abducted from the good world. And now, attempting to return to it, you find that you can no longer relate to its kindness. You're stuck with me.</p>
 
 			<p>All the ideas bouncing around in your head, a faxed copy of green roads and blue skies. You were youth, and you were beautiful. Before you killed him, he thought of you as something like an angel sent to redeem him from this life. Where are those ideas now? The visions? This life feels broadly empty and hostile until you find something that gives you purpose for a little while but it feels like the second you devote yourself to the good thing it disappears. You were all of the goodness in the world, and you were not enough. You allow yourself the thought for a brief second that things might be okay after all. Take a look around you. This is where he and I live all the time.</p>
-			
+
 			<p>In the dark seclusion of the villa's living room, the chair leather scratches against your skin, flaked and muted. In front of you, a table stretching out into forever. Above you, a chandelier with no candles. Through a gap in the curtains, an angular shard of moonlight slices through you, Heaven trailing down the right side of your face and melting into a puddle on the floor. It's like velcro against your skin, thousands of mites crawling - on you? Through you. In your red blood cells. You compulsively scratch the gap where your socks meet your trouser cuffs, an ankle bruised by nothing. He takes a deep breath.</p>
-			
+
 			<p>You wish you could get up, but you can't. You can only look down, ashamed. A certain kind of helplessness, a helplessness that accepts itself and becomes pathetic in a way that could only serve as a model for humanity. He doesn't even seem as angry as distraught and in a second you wish you could recede into yourself in the corner of the room because the corner makes you safe, makes you safe. And when you're already in the corner, eyes closed, you can't be punished any more.</p>
 
 			<p>You embedded yourself in reality for too long. You cared too much and you forgot, in your love you became careless. You tried to fix it by reaching out with your hands, feeling it, touching it. It means you're not an angel anymore. You're skin and flesh, an asymptotic motor engine of pain. Am I everything you hoped for?</p>
-			
+
 			<p>He rubs his eyes. "It's nice that you've finally decided to come pay a visit."</p>
-			
+
 			<p>You stay silent. "Even in the end, I never lost my faith in you. You know I never did..."</p>
 
 			<p>Outside the window, an engulfing fire casts the room in orange and red. Total fire. "The paranoia - I was suspicious of reality. It felt like every creature on this planet existed without my consent." He smiles. "But I never lost faith in you. Never.. You'll never get rid of me..." Even when the knife was already in his back, he thought he was alive. "Your death had to be explained to you," you mutter out. You don't know why you said that or what it means. Why did you say that?</p>
-			
+
 			<p>He doesn't seem to hear, or he doesn't care. "Why did you have to go and mix yourself with reality, you stupid fuck?" fingers drumming against the table, eyes on the flames, fixated on the warmth.</p>
-			
+
 			<p>"Now look at what you've done."</p>
 			`,
-			
+
 			//NEWS SCREEN
 			`
 			<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/ABDICWASRIGHT.png" width="980" height="1217" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 			`,
-			
+
 			//CULTURE SCREEN
 			`
 			<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/secretsofpower.png" width="980" height="2504" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 			`,
-			
+
 			//QUOTE SCREEN
 			`<h3><img src="https://file.garden/YfskK7H8Sw3Gtah5/Glembajevi.jpg" width="140" height="216" style="float: left; margin-right: 30px; border: 2px black solid;border: solid;border-width: 1px;margin-bottom: 10px;">Miroslav Krleža - Gospoda Glembajevi, page 31</h3>
 			<p><b>SILBERBRANDT:</b> All people live with great life momentum within themselves, each according to their psychological strength, and when they reach the final diabolical black abyss, they have ripened for endless death! Every individual carries within themselves the fundamental, one might say Augustinian, divine goodness, that is, the basic vital principle of all beings. God is in all things, as Thomas says. But the impulse, that admiration and gratitude we feel, that too is divine energy, or rather, it can be interpreted as such even today. Even in the theological and religious sense, and especially in the humanistic gratitude of people who believe in higher forces, transcending all subjectivity of life and in Fichte's <em>stitliche Weltordnung</em><sup>16</sup>, more or less present in all souls. People carry a moral faith in that <em>Ens Realissimum, Ens per se ipsum</em><sup>17</sup>, God, in divine authority and social hierarchy. With such images in themselves people can stay afloat through the crises of life. But when a subject believes to have learned that there is nothing above him: no moral authority, nor idea of God, nor goodness, not even social hierarchy, then such a man is swallowed up by a hellish vacuum. And you, my dear mister doctor, you have thrown that woman in such a moral vacuum! In her, you killed the idea of goodness, the idea of God and every hope!</p>
@@ -32684,9 +33837,9 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			<li><b>16</b> <em>stitliche Weltordnung</em> (German.) – Moral world order</li>
 			<li><b>17</b> <em>Ens Realissimum, Ens per se ipsum</em> (Latin.) – The most real being, the being in itself</li>
 			</ul>
-			
+
 			`,
-			
+
 			//NEXT ELECTION SCREEN
 			`<p><img src="https://file.garden/YfskK7H8Sw3Gtah5/weliveinhell.png" width="967" height="421" style="display: block; margin-left: -8.5em; margin-right: auto;"></p>
 
@@ -32709,7 +33862,7 @@ Ạ̵̡̨̮̜̫̘̼̙͇͓̼̳͓͍̫̻͍͛̆̽̑͂͂̈́̄̒̔́̓̔̈́̓̎̅̏͜͜�
 			}
 			return construct(0);
 		}
-		
+
 	};
-	
+
 	e.multiple_endings=true
