@@ -12840,6 +12840,1158 @@ if (e.election_id == 24) { // --- 1800 ---
     }
 }
 
+if (e.election_id == 0) { // --- 1788 ---
+    if (e.candidate_id == 0) {
+        e.questions_json = [{"model":"campaign_trail.question","pk":23423424,"fields":{"description":"The Constitutional Convention, which you presided over, has produced a new document to govern these United States. While most arguments about the excessive powers of the Government, the lack of guarantees for individual liberties, and obvious vagueness have been ignored by the Nation’s mercantile and slaveowning elite out of practicality, a handful delay of states in ratifying this new document. Do you wish to intervene on its behalf, Mr. Washington?"}},{"model":"campaign_trail.question","pk":23423431,"fields":{"description":"Alexander Hamilton, who resigned as your aide-de-camp in 1781 over his feeling that you disrespected him, has restarted correspondence in hopes of guiding your forthcoming administration. He writes extensively on the government's responsibility to foster a healthy, urbanized economy and the need for vast powers to ensure that."}},{"model":"campaign_trail.question","pk":23423438,"fields":{"description":"Your fellow Virginian planter turned French ambassador, Thomas Jefferson, fancies himself as one with the poor yeoman. Disregarding his aristocratic upbringing and the hundreds forced to maintain Monticello, Jefferson writes from Paris about his worries, that this new government is too monarchical for the common rabble. He wonders how Federalists ought to respond to the concerns of lukewarm citizens unconvinced of the document’s necessity."}},{"model":"campaign_trail.question","pk":23423445,"fields":{"description":"In addition to the Presidency, this new constitution has created a Vice Presidency. While the value of this remains vague, its duties would apparently include overseeing the Senate and performing the duties of the president in the event of an untimely vacancy. It is thought good politics to balance a Virginian with a representative from a Northern state. Your fellow Federalists believe John Adams to be a good candidate for this post and plan to coordinate their votes accordingly. Do you wish to weigh in? "}},{"model":"campaign_trail.question","pk":23423452,"fields":{"description":"Even as you claim total ignorance of how the Electoral College will vote, your false modesty has limits. In your study, you busy yourself with the task of drafting an Inaugural Address. The thoughts you conjure in these copies will not be delivered for months but will inform how you will present yourself to the Nation over coming weeks. What is the dominant theme that surfaces?"}},{"model":"campaign_trail.question","pk":23423459,"fields":{"description":"Annis Stockton, one of your few female correspondents, has penned a new composition in your honor and for the government which you are sure to lead. You are aware that Annis is only allowed a career as a poet because she is a widow, no longer required to maintain a household or care for a husband. What role do you see for women in this Republic, Mr Washington?"}},{"model":"campaign_trail.question","pk":23423466,"fields":{"description":"You seek a suit to wear for your Inauguration. Though English suits are known to be of good price and the highest quality, you have seen an ad from a Hartford manufacturer claiming he can, at great expense, produce the finest woolen suit in all the Americas. The idea delights you, though your aides express concern about the quality of the final garb. Do you wish to proceed with commissioning this New England weaver?"}},{"model":"campaign_trail.question","pk":23423473,"fields":{"description":"== bunnyhop"}},{"model":"campaign_trail.question","pk":23423480,"fields":{"description":"You have long-believed that land is a sure source of wealth. This has, on paper, made it appear that you are the possessor of a great fortune. Practically, however, you are teetering on ruin. You cannot care for your estate and your overspending on luxurious imports has put you in enormous debt. This greatly complicates the business of government, as you will soon be expected to travel to the national capital of New York. How do you respond?"}},{"model":"campaign_trail.question","pk":23423487,"fields":{"description":"Your nephew, Bushrod Washington, has returned to Mount Vernon before your departure for New York. He seeks to celebrate your boon, your new status as Father of a Nation. During this time, you and he are well-attended by your slave, Venus, a young teenage girl, and her boy, West Ford. The child bears an uncanny resemblance to you and Bushrod."}},{"model":"campaign_trail.question","pk":23423494,"fields":{"description":"Though you are in contact with many men, your views on the presidency remain obscure. You have little allowed others to understand the workings of your mind. But now, with Hamilton, Jefferson, Madison, and others questioning you, you have an opportunity to expose your attitudes to those most likely to staff your Administration. How shall you govern, Mr. Washington?"}}];
+
+        e.answers_json = [{"model":"campaign_trail.answer","pk":23423425,"fields":{"question":23423424,"description":"It is not my place to intervene. "}},{"model":"campaign_trail.answer","pk":23423427,"fields":{"question":23423424,"description":"It may be said that the document is self-cleansing via amendments..."}},{"model":"campaign_trail.answer","pk":23423429,"fields":{"question":23423424,"description":"Consider now our present, material circumstances as a Nation."}},{"model":"campaign_trail.answer","pk":23423432,"fields":{"question":23423431,"description":"Fascinating."}},{"model":"campaign_trail.answer","pk":23423434,"fields":{"question":23423431,"description":"Concerning."}},{"model":"campaign_trail.answer","pk":23423439,"fields":{"question":23423438,"description":"Wise and conciliatory appointments shall be needed to debate these matters."}},{"model":"campaign_trail.answer","pk":23423441,"fields":{"question":23423438,"description":"One might imagine extreme satisfaction emerging from an added Bill of Rights."}},{"model":"campaign_trail.answer","pk":23423443,"fields":{"question":23423438,"description":"Consider the many embarrassments that emerge from want of credit in our current crisis."}},{"model":"campaign_trail.answer","pk":23423446,"fields":{"question":23423445,"description":"The election of Adams would be agreeable to me, if it is as others wish.\n"}},{"model":"campaign_trail.answer","pk":23423448,"fields":{"question":23423445,"description":"Massachusetts's Benjamin Lincoln, whom I served with, has a personality most agreeable."}},{"model":"campaign_trail.answer","pk":23423450,"fields":{"question":23423445,"description":"Others have said that John Hancock of Massachusetts possesses much knowledge on various financial instruments that could prove valuable."}},{"model":"campaign_trail.answer","pk":23423453,"fields":{"question":23423452,"description":"It is vital that one defend his honor against charges of ambition. Many know that I promised retirement from public life."}},{"model":"campaign_trail.answer","pk":23423455,"fields":{"question":23423452,"description":"This system is untested, but we must not enter into government in a mood of tinkering. Let us see how this complicated machine operates before rearranging it."}},{"model":"campaign_trail.answer","pk":23423457,"fields":{"question":23423452,"description":"We shall always be an agricultural people—see how European artisans turn to farming upon their arrival. Let us highlight this tendency and celebrate it."}},{"model":"campaign_trail.answer","pk":23423460,"fields":{"question":23423459,"description":"Where else might we turn for able servants? To care for husbands and their children?"}},{"model":"campaign_trail.answer","pk":23423462,"fields":{"question":23423459,"description":"Is this sex not capable of introducing new federal fashions and national manners?"}},{"model":"campaign_trail.answer","pk":23423464,"fields":{"question":23423459,"description":"Men, of course, must be kept on the farms to ensure the strength of our Nation, but I am much impressed by innovations in manufacturing. The small, delicate fingers of women and children, I think, are a natural match for the weave and spinning wheel and other devices. One could imagine many mechanized tools placed in homes so that their little hands may be directed toward the useful arts between their wifely duties, allowing us to build our own industry and ingenuity that might counter foreign superfluities."}},{"model":"campaign_trail.answer","pk":23423467,"fields":{"question":23423466,"description":"Let us be prudent and import something from the British."}},{"model":"campaign_trail.answer","pk":23423469,"fields":{"question":23423466,"description":"What is one more expense? Let us seek out this weaver."}},{"model":"campaign_trail.answer","pk":23423474,"fields":{"question":23423473,"description":"New answer option"}},{"model":"campaign_trail.answer","pk":23423476,"fields":{"question":23423473,"description":"New answer option"}},{"model":"campaign_trail.answer","pk":23423478,"fields":{"question":23423473,"description":"New answer option"}},{"model":"campaign_trail.answer","pk":23423481,"fields":{"question":23423480,"description":"We must simply shoulder this expense to render service to the country."}},{"model":"campaign_trail.answer","pk":23423483,"fields":{"question":23423480,"description":"I believe Governor George Clinton, an old friend, has offered to both host us and shoulder some of these burdens?"}},{"model":"campaign_trail.answer","pk":23423488,"fields":{"question":23423487,"description":"…"}},{"model":"campaign_trail.answer","pk":23423495,"fields":{"question":23423494,"description":"What can one say? The matter of the presidency still rests with the Electoral College…"}},{"model":"campaign_trail.answer","pk":23423497,"fields":{"question":23423494,"description":"While the President ought not to be an initiator of policy, it is vital that the Executive serve as a guiding hand, eliminating threats on the frontier and guaranteeing our finances."}},{"model":"campaign_trail.answer","pk":23423499,"fields":{"question":23423494,"description":"This Office is no prime mover, that role is for Congress. Yet, one could imagine this Office directed toward ensuring supreme regard for equal justice and inherent rights. Let the president support honest dealings between men."}},{"model":"campaign_trail.answer","pk":23423508,"fields":{"question":23423438,"description":"This system may prove useful in preserving our attention on agriculture."}},{"model":"campaign_trail.answer","pk":23423510,"fields":{"question":23423452,"description":"Let us speak on the depression and Hamilton’s ideas to alleviate it. It is the government’s responsibility to secure property from depredation and act as an energetic hand in guiding our economy. None should want of credit."}}];
+
+        e.states_json = [{"model":"campaign_trail.state","pk":1000,"fields":{"name":"Connecticut","abbr":"CT","electoral_votes":7,"popular_votes":0,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1001,"fields":{"name":"Delaware","abbr":"DE","electoral_votes":3,"popular_votes":685,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1002,"fields":{"name":"Georgia","abbr":"GA","electoral_votes":5,"popular_votes":0,"poll_closing_time":60,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1004,"fields":{"name":"Maryland","abbr":"MD","electoral_votes":8,"popular_votes":8472,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1005,"fields":{"name":"Massachusetts","abbr":"MA","electoral_votes":10,"popular_votes":8403,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1006,"fields":{"name":"New Hampshire","abbr":"NH","electoral_votes":5,"popular_votes":1893,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1007,"fields":{"name":"New Jersey","abbr":"NJ","electoral_votes":6,"popular_votes":0,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1008,"fields":{"name":"New York","abbr":"NY","electoral_votes":0,"popular_votes":0,"poll_closing_time":180,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1009,"fields":{"name":"North Carolina","abbr":"NC","electoral_votes":0,"popular_votes":0,"poll_closing_time":90,"winner_take_all_flg":1,"election":24}},{"model":"campaign_trail.state","pk":1010,"fields":{"name":"Pennsylvania","abbr":"PA","electoral_votes":10,"popular_votes":7630,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1011,"fields":{"name":"Rhode Island","abbr":"RI","electoral_votes":0,"popular_votes":0,"poll_closing_time":120,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1012,"fields":{"name":"South Carolina","abbr":"SC","electoral_votes":7,"popular_votes":0,"poll_closing_time":60,"winner_take_all_flg":1,"election":0}},{"model":"campaign_trail.state","pk":1015,"fields":{"name":"Virginia","abbr":"VA","electoral_votes":12,"popular_votes":6377,"poll_closing_time":60,"winner_take_all_flg":1,"election":0}}];
+
+        e.issues_json = [{"model":"campaign_trail.issue","pk":100,"fields":{"name":"Support for Washington","description":"","stance_1":"Adoring","stance_desc_1":"'","stance_2":"Adoring","stance_desc_2":"'","stance_3":"Adoring","stance_desc_3":"'","stance_4":"Adoring","stance_desc_4":"'","stance_5":"Adoring","stance_desc_5":"'","stance_6":"Adoring","stance_desc_6":"'","stance_7":"Adoring","stance_desc_7":"'","election":0}},{"model":"campaign_trail.issue","pk":101,"fields":{"name":"Patriotism","description":"","stance_1":"High","stance_desc_1":"'","stance_2":"High","stance_desc_2":"'","stance_3":"High","stance_desc_3":"'","stance_4":"High","stance_desc_4":"'","stance_5":"High","stance_desc_5":"'","stance_6":"High","stance_desc_6":"'","stance_7":"High","stance_desc_7":"'","election":0}},{"model":"campaign_trail.issue","pk":102,"fields":{"name":"View on Government","description":"","stance_1":"High Federalist","stance_desc_1":"'","stance_2":"High Federalist","stance_desc_2":"'","stance_3":"Federalist","stance_desc_3":"'","stance_4":"Federalist","stance_desc_4":"'","stance_5":"Federalist","stance_desc_5":"'","stance_6":"Divided","stance_desc_6":"'","stance_7":"Divided","stance_desc_7":"'","election":0}},{"model":"campaign_trail.issue","pk":103,"fields":{"name":"War Debts","description":"","stance_1":"Eye-Watering","stance_desc_1":"'","stance_2":"Eye-Watering","stance_desc_2":"'","stance_3":"Suffocating","stance_desc_3":"'","stance_4":"Suffocating","stance_desc_4":"'","stance_5":"Suffocating","stance_desc_5":"'","stance_6":"High","stance_desc_6":"'","stance_7":"High","stance_desc_7":"'","election":0}},{"model":"campaign_trail.issue","pk":104,"fields":{"name":"Constitution","description":"","stance_1":"Not Ratified","stance_desc_1":"'","stance_2":"Not Ratified","stance_desc_2":"'","stance_3":"Not Ratified","stance_desc_3":"'","stance_4":"Ratified","stance_desc_4":"'","stance_5":"Ratified","stance_desc_5":"'","stance_6":"Ratified","stance_desc_6":"'","stance_7":"Ratified","stance_desc_7":"'","election":0}}];
+
+        e.state_issue_score_json = [{"model":"campaign_trail.state_issue_score","pk":3030,"fields":{"state":1000,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3031,"fields":{"state":1000,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3032,"fields":{"state":1000,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3033,"fields":{"state":1000,"issue":103,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3034,"fields":{"state":1000,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3035,"fields":{"state":1001,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3036,"fields":{"state":1001,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3037,"fields":{"state":1001,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3038,"fields":{"state":1001,"issue":103,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3039,"fields":{"state":1001,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3045,"fields":{"state":1002,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3046,"fields":{"state":1002,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3047,"fields":{"state":1002,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3048,"fields":{"state":1002,"issue":103,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3049,"fields":{"state":1002,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3095,"fields":{"state":1004,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3096,"fields":{"state":1004,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3097,"fields":{"state":1004,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3098,"fields":{"state":1004,"issue":103,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3099,"fields":{"state":1004,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3100,"fields":{"state":1005,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3101,"fields":{"state":1005,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3102,"fields":{"state":1005,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3103,"fields":{"state":1005,"issue":103,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3104,"fields":{"state":1005,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3140,"fields":{"state":1006,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3141,"fields":{"state":1006,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3142,"fields":{"state":1006,"issue":102,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3143,"fields":{"state":1006,"issue":103,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3144,"fields":{"state":1006,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3145,"fields":{"state":1007,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3146,"fields":{"state":1007,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3147,"fields":{"state":1007,"issue":102,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3148,"fields":{"state":1007,"issue":103,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3149,"fields":{"state":1007,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3155,"fields":{"state":1008,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3156,"fields":{"state":1008,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3157,"fields":{"state":1008,"issue":102,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3158,"fields":{"state":1008,"issue":103,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3159,"fields":{"state":1008,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3160,"fields":{"state":1009,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3161,"fields":{"state":1009,"issue":101,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3162,"fields":{"state":1009,"issue":102,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3163,"fields":{"state":1009,"issue":103,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3164,"fields":{"state":1009,"issue":104,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3185,"fields":{"state":1010,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3186,"fields":{"state":1010,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3187,"fields":{"state":1010,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3188,"fields":{"state":1010,"issue":103,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3189,"fields":{"state":1010,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3190,"fields":{"state":1011,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3191,"fields":{"state":1011,"issue":101,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3192,"fields":{"state":1011,"issue":102,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3193,"fields":{"state":1011,"issue":103,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3194,"fields":{"state":1011,"issue":104,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3195,"fields":{"state":1012,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3196,"fields":{"state":1012,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3197,"fields":{"state":1012,"issue":102,"state_issue_score":0,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3198,"fields":{"state":1012,"issue":103,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3199,"fields":{"state":1012,"issue":104,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3225,"fields":{"state":1015,"issue":100,"state_issue_score":0.8,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3226,"fields":{"state":1015,"issue":101,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3227,"fields":{"state":1015,"issue":102,"state_issue_score":0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3228,"fields":{"state":1015,"issue":103,"state_issue_score":-0.7,"weight":1}},{"model":"campaign_trail.state_issue_score","pk":3229,"fields":{"state":1015,"issue":104,"state_issue_score":0.7,"weight":1}}];
+
+        e.candidate_issue_score_json = [{"model":"campaign_trail.candidate_issue_score","pk":1000,"fields":{"candidate":0,"issue":100,"issue_score":-0.9}},{"model":"campaign_trail.candidate_issue_score","pk":1001,"fields":{"candidate":0,"issue":101,"issue_score":0.5}},{"model":"campaign_trail.candidate_issue_score","pk":1002,"fields":{"candidate":0,"issue":102,"issue_score":-0.8}},{"model":"campaign_trail.candidate_issue_score","pk":1003,"fields":{"candidate":0,"issue":103,"issue_score":-0.7}},{"model":"campaign_trail.candidate_issue_score","pk":1004,"fields":{"candidate":0,"issue":104,"issue_score":-0.7}},{"model":"campaign_trail.candidate_issue_score","pk":1005,"fields":{"candidate":178801,"issue":100,"issue_score":0.75}},{"model":"campaign_trail.candidate_issue_score","pk":1006,"fields":{"candidate":178801,"issue":101,"issue_score":-0.3}},{"model":"campaign_trail.candidate_issue_score","pk":1007,"fields":{"candidate":178801,"issue":102,"issue_score":0.8}},{"model":"campaign_trail.candidate_issue_score","pk":1008,"fields":{"candidate":178801,"issue":103,"issue_score":0.7}},{"model":"campaign_trail.candidate_issue_score","pk":1009,"fields":{"candidate":178801,"issue":104,"issue_score":0.7}}];
+
+        e.running_mate_issue_score_json = [{"model":"campaign_trail.candidate_issue_score","pk":1045,"fields":{"candidate":209,"issue":100,"issue_score":0.3}},{"model":"campaign_trail.candidate_issue_score","pk":1046,"fields":{"candidate":209,"issue":101,"issue_score":-0.4}},{"model":"campaign_trail.candidate_issue_score","pk":1047,"fields":{"candidate":209,"issue":102,"issue_score":-0.25}},{"model":"campaign_trail.candidate_issue_score","pk":1048,"fields":{"candidate":209,"issue":103,"issue_score":0.5}},{"model":"campaign_trail.candidate_issue_score","pk":1049,"fields":{"candidate":209,"issue":104,"issue_score":0.45}}];
+
+        e.candidate_state_multiplier_json = [{"model":"campaign_trail.candidate_state_multiplier","pk":2506,"fields":{"candidate":0,"state":1000,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2507,"fields":{"candidate":0,"state":1001,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2509,"fields":{"candidate":0,"state":1002,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2519,"fields":{"candidate":0,"state":1004,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2520,"fields":{"candidate":0,"state":1005,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2528,"fields":{"candidate":0,"state":1006,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2529,"fields":{"candidate":0,"state":1007,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2531,"fields":{"candidate":0,"state":1008,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2537,"fields":{"candidate":0,"state":1010,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2539,"fields":{"candidate":0,"state":1012,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2545,"fields":{"candidate":0,"state":1015,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2557,"fields":{"candidate":178801,"state":1000,"state_multiplier":0}},{"model":"campaign_trail.candidate_state_multiplier","pk":2558,"fields":{"candidate":178801,"state":1001,"state_multiplier":-1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2560,"fields":{"candidate":178801,"state":1002,"state_multiplier":-1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2570,"fields":{"candidate":178801,"state":1004,"state_multiplier":0.3}},{"model":"campaign_trail.candidate_state_multiplier","pk":2571,"fields":{"candidate":178801,"state":1005,"state_multiplier":0.25}},{"model":"campaign_trail.candidate_state_multiplier","pk":2579,"fields":{"candidate":178801,"state":1006,"state_multiplier":0.05}},{"model":"campaign_trail.candidate_state_multiplier","pk":2580,"fields":{"candidate":178801,"state":1007,"state_multiplier":0}},{"model":"campaign_trail.candidate_state_multiplier","pk":2582,"fields":{"candidate":178801,"state":1008,"state_multiplier":0}},{"model":"campaign_trail.candidate_state_multiplier","pk":2588,"fields":{"candidate":178801,"state":1010,"state_multiplier":0.1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2590,"fields":{"candidate":178801,"state":1012,"state_multiplier":-1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2596,"fields":{"candidate":178801,"state":1015,"state_multiplier":0.2}},{"model":"campaign_trail.candidate_state_multiplier","pk":22123,"fields":{"candidate":178801,"state":1009,"state_multiplier":0}},{"model":"campaign_trail.candidate_state_multiplier","pk":1412332,"fields":{"candidate":0,"state":1011,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":2313213,"fields":{"candidate":0,"state":1009,"state_multiplier":1}},{"model":"campaign_trail.candidate_state_multiplier","pk":23423423,"fields":{"candidate":178801,"state":1011,"state_multiplier":0}}];
+
+        e.answer_score_global_json = [{"model":"campaign_trail.answer_score_global","pk":23423515,"fields":{"answer":23423432,"candidate":0,"affected_candidate":0,"global_multiplier":0.001}}];
+
+        e.answer_score_state_json = [{"model":"campaign_trail.answer_score_state","pk":23423524,"fields":{"answer":23423457,"state":1015,"candidate":0,"affected_candidate":0,"state_multiplier":0.001}}];
+
+        e.answer_score_issue_json = [{"model":"campaign_trail.answer_score_issue","pk":23423512,"fields":{"answer":23423425,"issue":104,"issue_score":0,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423513,"fields":{"answer":23423427,"issue":104,"issue_score":-0.3,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423514,"fields":{"answer":23423429,"issue":104,"issue_score":0.5,"issue_importance":5,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423516,"fields":{"answer":23423443,"issue":103,"issue_score":-0.5,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423517,"fields":{"answer":23423441,"issue":102,"issue_score":-0.4,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423518,"fields":{"answer":23423508,"issue":102,"issue_score":-0.2,"issue_importance":3,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423519,"fields":{"answer":23423439,"issue":"100","issue_score":0.5,"issue_importance":5,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423520,"fields":{"answer":23423446,"issue":102,"issue_score":-0.4,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423521,"fields":{"answer":23423450,"issue":102,"issue_score":0.6,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423522,"fields":{"answer":23423448,"issue":102,"issue_score":0,"issue_importance":4,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423523,"fields":{"answer":23423510,"issue":103,"issue_score":-0.6,"issue_importance":5,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}},{"model":"campaign_trail.answer_score_issue","pk":23423525,"fields":{"answer":23423455,"issue":104,"issue_score":0.6,"issue_importance":5,"affected_candidate":null,"affected_candidate_shift":0,"affected_state":null,"affected_state_shift":0}}];
+
+        e.answer_feedback_json = [{"model":"campaign_trail.answer_feedback","pk":23423426,"fields":{"answer":23423425,"candidate":0,"answer_feedback":"You are more forceful when made insubstantial, your shape greater than the flesh. That you presided over the Convention serves you better than any one argument. The present opponents will see your stoic resolve and question their trepidation."}},{"model":"campaign_trail.answer_feedback","pk":23423428,"fields":{"answer":23423427,"candidate":0,"answer_feedback":"You are forced to say you would not much oppose any amendment, but your great fear is that of a second convention where the unconvinced opposition may put forth diametrically opposed amendments or pick at unresolvable hypocrisies. You believe this can only spur conflict."}},{"model":"campaign_trail.answer_feedback","pk":23423430,"fields":{"answer":23423429,"candidate":0,"answer_feedback":"Debts loom—not merely for the states who spent much during the war—but for you. Bills loom for your Ohio and Kanawha tracts. Each day that North Carolina and the paper-money junto delay, the closer you move to financial ruin."}},{"model":"campaign_trail.answer_feedback","pk":23423433,"fields":{"answer":23423432,"candidate":0,"answer_feedback":"You envision the United States as a young and growing giant. Though your interests are more agricultural than Hamilton’s, you see in him a like-minded desire for an ever-expanding commonwealth. The two of you are avid readers of Adam Smith’s newly published “Wealth of Nations.”"}},{"model":"campaign_trail.answer_feedback","pk":23423435,"fields":{"answer":23423434,"candidate":0,"answer_feedback":"You have always admired Hamilton’s abilities but it is ambition that gives you pause. You well recall how he raged because of his failure to be granted a commission. You recall his muttering that what this country needed was a military leader to sweep aside civilian authority."}},{"model":"campaign_trail.answer_feedback","pk":23423440,"fields":{"answer":23423439,"candidate":0,"answer_feedback":"Your lack of specificity is well-received. What constitutes “wise and conciliatory” shall vary in the minds of each man who reads these words. All envision themselves whispering in your ear, guiding you on matters of state. All imagine themselves your confidante.\n"}},{"model":"campaign_trail.answer_feedback","pk":23423442,"fields":{"answer":23423441,"candidate":0,"answer_feedback":"It is with great relief that Jefferson receives this letter, as Anti-Federalists widely agitate for such an addition. Yet Federalists are less pleased, believing that the government needs every power to preserve order. You find yourself in agreeance with their arguments and still your quill."}},{"model":"campaign_trail.answer_feedback","pk":23423444,"fields":{"answer":23423443,"candidate":0,"answer_feedback":"All acutely feel the depression—fueled by a devalued currency, limited trade opportunities, a lack of strong banks, and high debts. Yet it is the states with the smallest burdens—Rhode Island, Delaware—who question why they should be forced to pay. How easily they forget the union! How easily they forget you!"}},{"model":"campaign_trail.answer_feedback","pk":23423447,"fields":{"answer":23423446,"candidate":0,"answer_feedback":"Others speak highly of Adams. All you can recall is his extravagant self-importance and the trouble he made for the army during the Revolution—for fear you had Cromwellian ambitions. You bitterly accept this unpleasant man as necessary to ensure true Federalist governance."}},{"model":"campaign_trail.answer_feedback","pk":23423449,"fields":{"answer":23423448,"candidate":0,"answer_feedback":"Lincoln is wholly unprepared for this honor and pleads for you to reconsider. Electioneering will diminish you and exacerbate divisions within the Federalist camp. Anti-Federalists could prevail in elevating one of their number to the Vice Presidency."}},{"model":"campaign_trail.answer_feedback","pk":23423451,"fields":{"answer":23423450,"candidate":0,"answer_feedback":"Your confidantes plead with you to reconsider, for electioneering will diminish you. Divisions within the Federalist camp may allow the anti-Federalists to prevail in elevating one of their number to the Vice Presidency."}},{"model":"campaign_trail.answer_feedback","pk":23423454,"fields":{"answer":23423453,"candidate":0,"answer_feedback":"You think of the dire state of your financial ledgers and those fools who accused you of seeking the powers of George III as you pen seventy-three pages on this topic. When you show the draft to your aides, they appear to blanche. You are convinced to use a far shorter, less magisterial address penned by James Madison."}},{"model":"campaign_trail.answer_feedback","pk":23423456,"fields":{"answer":23423455,"candidate":0,"answer_feedback":"You bitterly think of how the anti-Federalists may endanger your land investments as you pen seventy-three pages excoriating them. When you show the draft to your aides, they appear to blanche. You are convinced to use a far shorter, less magisterial address penned by James Madison."}},{"model":"campaign_trail.answer_feedback","pk":23423458,"fields":{"answer":23423457,"candidate":0,"answer_feedback":"You think of Mount Vernon and the many slaves who maintain your lands as you pen seventy-three pages on this topic. When you show the draft to your aides, they appear to blanche. You are convinced to use a far shorter, less magisterial address penned by James Madison."}},{"model":"campaign_trail.answer_feedback","pk":23423461,"fields":{"answer":23423460,"candidate":0,"answer_feedback":"Like many of your station, your views here are deeply traditional. You view men as leaders of public life and women as creatures of the household. You are blissfully unaware of any dissatisfaction with this construction, for it has always served you well."}},{"model":"campaign_trail.answer_feedback","pk":23423463,"fields":{"answer":23423462,"candidate":0,"answer_feedback":"You envision America as a New Rome, built on old virtues of restraint and modesty instead of, as you see it, European excess. You should like this Nation to avoid excessive displays, false pomp and patriotisms, and devote itself instead to simple felicity."}},{"model":"campaign_trail.answer_feedback","pk":23423465,"fields":{"answer":23423464,"candidate":0,"answer_feedback":"This idle speculation is common among men of your station but is exceptionally unfit for the Father of a Nation. Silence your tongue."}},{"model":"campaign_trail.answer_feedback","pk":23423468,"fields":{"answer":23423467,"candidate":0,"answer_feedback":"Even in independence, America is made dependent upon British monopolies. The fact seems to you a bad omen—though you give no hint to your feelings as you prepare for the arduous trek to New York. Will the dream of freedom and independence for all soon be realized?"}},{"model":"campaign_trail.answer_feedback","pk":23423470,"fields":{"answer":23423469,"candidate":0,"answer_feedback":"You are delighted to find the suit exceeds all expectations, the dye well fixed and the cloth very fine. As you prepare for the long trek to New York, you wonder if this is a good omen. Will all soon enjoy the promise of freedom and independence?"}},{"model":"campaign_trail.answer_feedback","pk":23423475,"fields":{"answer":23423474,"candidate":0,"answer_feedback":"Enter feedback text here"}},{"model":"campaign_trail.answer_feedback","pk":23423477,"fields":{"answer":23423476,"candidate":0,"answer_feedback":"Enter feedback text here"}},{"model":"campaign_trail.answer_feedback","pk":23423479,"fields":{"answer":23423478,"candidate":0,"answer_feedback":"Enter feedback text here"}},{"model":"campaign_trail.answer_feedback","pk":23423482,"fields":{"answer":23423481,"candidate":0,"answer_feedback":"The precarity of your situation is little appreciated, as you are committed to presenting yourself as a supreme Stoic, unknowable. If there is one salve in this situation, it is the knowledge that all your living expenses will soon be paid by the government, freeing you from debt for your term’s duration."}},{"model":"campaign_trail.answer_feedback","pk":23423484,"fields":{"answer":23423483,"candidate":0,"answer_feedback":"While Governor Clinton did indeed make this offer, it is simply not proper to impose such a burden on a private family. Some mutter about your imposition here and ask why you have accepted the charity of such a conspicuous anti-Federalist. "}},{"model":"campaign_trail.answer_feedback","pk":23423489,"fields":{"answer":23423488,"candidate":0,"answer_feedback":"You have always felt that some matters are best not acknowledged. Generations after you will feel the same."}},{"model":"campaign_trail.answer_feedback","pk":23423496,"fields":{"answer":23423495,"candidate":0,"answer_feedback":"Prudent evasiveness. The longer you can conceal your views and preserve your modesty, the easier it shall be to retain the support of all."}},{"model":"campaign_trail.answer_feedback","pk":23423498,"fields":{"answer":23423497,"candidate":0,"answer_feedback":"A Hamiltonian view and one that diminishes your grandeur. For while this aligns with your own impulses and priorities, it seeks to confirm the fears of those who see the presidency as monarchical. They see not a guiding hand but one that will suffocate in the name of “economic progress”."}},{"model":"campaign_trail.answer_feedback","pk":23423500,"fields":{"answer":23423499,"candidate":0,"answer_feedback":"A view that shall be much appreciated by the anti-Federalists but give pause to Hamiltonians. For, in this present economic crisis, what good is individual liberty? Ought not they to have a leader of supreme strength, willing to act to ensure the Nation’s survival?"}},{"model":"campaign_trail.answer_feedback","pk":23423509,"fields":{"answer":23423508,"candidate":0,"answer_feedback":"The pair of you imagine a Nation where every citizen is guaranteed land, where Tribes have been exterminated so as to guarantee prosperity for yourself and your progeny. You dream of endless settlement and depredation of this bountiful continent. It is a dream steeped in blood."}},{"model":"campaign_trail.answer_feedback","pk":23423511,"fields":{"answer":23423510,"candidate":0,"answer_feedback":"You think of your own looming debts, your difficulties in conducting land speculation, and the risk of losing your slave plantation as you pen seventy-three pages on this topic. When you show the draft to your aides, they appear to blanche. You are convinced to use a far shorter, less magisterial address penned by James Madison."}}];
+
+        if (e.running_mate_id == 0) {
+            document.head.innerHTML += "<style>#results_container {overflow-y: scroll;}";
+            (function(e, t, n, r, i) {
+                function s(e, t, n, r) {
+                    r = r instanceof Array ? r : [];
+                    var i = {};
+                    for (var s = 0; s < r.length; s++) {
+                        i[r[s]] = true
+                    }
+                    var o = function(e) {
+                        this.element = e
+                    };
+                    o.prototype = n;
+                    e.fn[t] = function() {
+                        var n = arguments;
+                        var r = this;
+                        this.each(function() {
+                            var s = e(this);
+                            var u = s.data("plugin-" + t);
+                            if (!u) {
+                                u = new o(s);
+                                s.data("plugin-" + t, u);
+                                if (u._init) {
+                                    u._init.apply(u, n)
+                                }
+                            } else if (typeof n[0] == "string" && n[0].charAt(0) != "_" && typeof u[n[0]] == "function") {
+                                var a = Array.prototype.slice.call(n, 1);
+                                var f = u[n[0]].apply(u, a);
+                                if (n[0] in i) {
+                                    r = f
+                                }
+                            }
+                        });
+                        return r
+                    }
+                }
+                var o = 930,
+                    u = 630,
+                    a = 70;
+                var f = {
+                    stateStyles: {
+                        fill: "#333",
+                        stroke: "#666",
+                        "stroke-width": 1,
+                        "stroke-linejoin": "round",
+                        scale: [1, 1]
+                    },
+                    stateHoverStyles: {
+                        fill: "#33c",
+                        stroke: "#000",
+                        scale: [1.1, 1.1]
+                    },
+                    stateHoverAnimation: 500,
+                    stateSpecificStyles: {},
+                    stateSpecificHoverStyles: {},
+                    click: null,
+                    mouseover: null,
+                    mouseout: null,
+                    clickState: {},
+                    mouseoverState: {},
+                    mouseoutState: {},
+                    showLabels: true,
+                    labelWidth: 20,
+                    labelHeight: 15,
+                    labelGap: 6,
+                    labelRadius: 3,
+                    labelBackingStyles: {
+                        fill: "#333",
+                        stroke: "#666",
+                        "stroke-width": 1,
+                        "stroke-linejoin": "round",
+                        scale: [1, 1]
+                    },
+                    labelBackingHoverStyles: {
+                        fill: "#33c",
+                        stroke: "#000"
+                    },
+                    stateSpecificLabelBackingStyles: {},
+                    stateSpecificLabelBackingHoverStyles: {},
+                    labelTextStyles: {
+                        fill: "#fff",
+                        stroke: "none",
+                        "font-weight": 300,
+                        "stroke-width": 0,
+                        "font-size": "10px"
+                    },
+                    labelTextHoverStyles: {},
+                    stateSpecificLabelTextStyles: {},
+                    stateSpecificLabelTextHoverStyles: {}
+                };
+                var l = {
+                    _init: function(t) {
+                        this.options = {};
+                        e.extend(this.options, f, t);
+                        var n = this.element.width();
+                        var i = this.element.height();
+                        var s = this.element.width() / o;
+                        var l = this.element.height() / u;
+                        this.scale = Math.min(s, l);
+                        this.labelAreaWidth = Math.ceil(a / this.scale);
+                        var c = o + Math.max(0, this.labelAreaWidth - a);
+                        this.paper = r(this.element.get(0), c, u);
+                        this.paper.setSize(n, i);
+                        this.paper.setViewBox(0, 0, c, u, false);
+                        this.stateHitAreas = {};
+                        this.stateShapes = {};
+                        this.topShape = null;
+                        this._initCreateStates();
+                        this.labelShapes = {};
+                        this.labelTexts = {};
+                        this.labelHitAreas = {};
+                        if (this.options.showLabels) {
+                            this._initCreateLabels()
+                        }
+                    },
+                    _initCreateStates: function() {
+                        var t = this.options.stateStyles;
+                        var n = this.paper;
+                        var r = {
+            				SC: "M 761.23097,412.93785 L 759.45391,413.90735 L 756.86734,412.61406 L 756.2207,410.51247 L 754.92742,406.95594 L 752.66416,404.85434 L 750.07759,404.2077 L 748.46099,399.35789 L 745.71275,393.37644 L 741.50958,391.4365 L 739.40798,389.49658 L 738.1147,386.91001 L 736.01311,384.97007 L 733.74986,383.67679 L 731.48661,380.7669 L 728.41506,378.50366 L 723.88855,376.72538 L 723.40357,375.27044 L 720.97867,372.36055 L 720.49368,370.90559 L 717.0988,365.73246 L 713.70393,365.89412 L 709.66241,363.4692 L 708.36913,362.17592 L 708.04581,360.39765 L 708.85411,358.45773 L 711.11736,357.48775 L 710.79404,355.38617 L 716.93714,352.7996 L 725.99014,348.2731 L 733.26487,347.46479 L 749.75427,346.97981 L 752.01752,348.91974 L 753.63412,352.15296 L 757.99897,351.66798 L 770.6085,350.21302 L 773.51839,351.02133 L 786.12793,358.61939 L 796.23601,366.74107 L 790.81484,372.19941 L 788.22827,378.34251 L 787.74329,384.64727 L 786.12669,385.45557 L 784.99506,388.2038 L 782.57016,388.85044 L 780.46857,392.40697 L 777.72034,395.1552 L 775.4571,398.55007 L 773.84049,399.35837 L 770.28396,402.75324 L 767.37407,402.9149 L 768.34404,406.14811 L 763.33256,411.64457 z",
+                            GA: "m 708.90412,355.02195 -6.15984,1.02732 -7.35664,0.8558 -7.18716,0.5126 -5.13252,0.85576 -8.8966,1.19888 -9.06816,0.94052 -1.17824,0.45888 0.016,-0.2232 -9.44232,0.70076 -29.42664,2.73676 -8.21032,0.3928 v 0.032 l -1.14308,0.016 -4.84724,0.242 -25.49304,2.0526 -9.18188,0.0828 -0.1116,3.61112 -2.90424,1.20926 -2.9042,5.5666 0.7276,1.45108 v 2.66234 l -2.9042,0.96736 -3.8716,5.56452 0.7276,2.17868 -3.14608,2.90216 -0.96736,6.53396 -0.48372,1.93476 1.45108,2.17868 -1.45108,1.45316 1.45108,3.144 0.42376,4.59712 -1.45316,2.81328 0.304,5.65544 2.1766,4.839 -0.242,1.93684 2.41844,1.93476 -0.72552,3.38792 h -1.21128 l 0.96736,2.17868 -5.56452,9.67796 -3.62976,6.53396 -0.72552,8.46876 0.48368,1.69292 25.64804,-0.72556 10.90992,-0.7028 27.69032,-2.79468 14.0498,-1.141 11.01948,-1.48828 27.03296,-3.07992 7.18512,-0.6842 h 6.67244 l -0.008,-0.016 0.91572,0.68624 2.7368,4.10724 1.53996,1.53996 8.38396,0.1696 11.44944,-0.6842 22.76864,-1.3684 5.76088,-0.71312 4.8452,0.028 0.1716,3.07784 2.73676,0.85784 0.3432,-4.61988 -1.71148,-4.79144 1.1968,-1.70944 6.15984,0.85576 5.26892,0.3348 -0.8206,-6.66628 2.39568,-10.60608 1.53996,-4.44832 -0.5126,-2.73676 3.52844,-6.6084 -0.54156,-1.43038 -2.02364,0.7441 -2.73884,-1.36834 -0.68216,-2.22416 -1.36836,-3.76412 -2.3978,-2.2262 -2.7368,-0.68216 -1.70944,-5.13456 -3.09644,-6.70348 -4.44832,-2.05256 -2.22416,-2.0547 -1.37044,-2.73676 -2.22416,-2.05258 -2.39572,-1.3684 -2.39572,-3.07784 -3.2494,-2.3978 -4.7894,-1.881 -0.51468,-1.53996 -2.56524,-3.07992 -0.51468,-1.53788 -3.59256,-5.19452 -3.59252,0.1696 -4.37184,-3.22048 -1.3684,-1.3684 -0.3432,-1.88308 0.85784,-2.05258 2.48872,-1.3064 -1.19888,-1.29808 z",
+            				NC: "M 832.10653,298.47179 L 833.81653,303.17039 L 837.37306,309.63681 L 839.79796,312.06172 L 840.4446,314.32497 L 838.0197,314.48663 L 838.828,315.13327 L 838.50468,319.33644 L 835.91811,320.62972 L 835.27147,322.73131 L 833.97819,325.6412 L 830.25999,327.2578 L 827.83509,326.93448 L 826.38014,326.77282 L 824.76354,325.47954 L 825.08686,326.77282 L 825.08686,327.74279 L 827.02679,327.74279 L 827.83509,329.03607 L 825.89516,335.34083 L 830.09833,335.34083 L 830.74498,336.95743 L 833.00822,334.69419 L 834.30151,334.2092 L 832.36158,337.76573 L 829.29003,342.61555 L 827.99675,342.61555 L 826.86512,342.13057 L 824.1169,342.77721 L 818.94376,345.20212 L 812.47734,350.53691 L 809.08247,355.22506 L 807.14255,361.69148 L 806.65757,364.11639 L 801.96941,364.60137 L 796.51628,365.93803 L 786.56987,357.7355 L 773.96033,350.13745 L 771.05044,349.32914 L 758.44091,350.78409 L 754.16445,351.53424 L 752.54785,348.30102 L 749.57749,346.18432 L 733.0881,346.6693 L 725.81336,347.4776 L 716.76037,352.00411 L 710.61726,354.59067 L 709.00066,354.91399 L 703.18087,355.88396 L 696.22946,356.69226 L 689.43971,357.17725 L 689.9398,353.12292 L 691.71807,351.66798 L 694.46631,351.02133 L 695.11295,347.30313 L 699.31613,344.55491 L 703.19598,343.09995 L 707.39917,339.54342 L 711.764,337.44183 L 712.41064,334.37027 L 716.2905,330.49042 L 716.93714,330.32876 C 716.93714,330.32876 716.93714,331.46039 717.74545,331.46039 C 718.55375,331.46039 719.68538,331.78371 719.68538,331.78371 L 721.94863,328.22717 L 724.05022,327.58052 L 726.31346,327.90385 L 727.93008,324.34732 L 730.83997,321.76074 L 731.32495,319.65915 L 731.32495,315.69846 L 735.85145,316.42594 L 742.98754,315.13265 L 758.80727,313.19272 L 775.94331,310.60615 L 795.86504,306.60555 L 815.59836,302.44073 L 826.9628,299.6443 z M 836.00199,331.45961 L 838.58857,328.95386 L 841.74095,326.36728 L 843.27673,325.72064 L 843.43839,323.69988 L 842.79175,317.55676 L 841.3368,315.21268 L 840.69015,313.35358 L 841.41763,313.11108 L 844.16587,318.60756 L 844.57002,323.05323 L 844.40836,326.44812 L 841.01348,327.98389 L 838.18441,330.40881 L 837.05279,331.62127 z",
+            				RI: "M 874.07001,179.82344 L 873.58706,175.61904 L 872.77876,171.2542 L 871.08133,165.35359 L 876.82028,163.81781 L 878.43688,164.94943 L 881.83176,169.31427 L 884.74063,173.76056 L 881.82968,175.29696 L 880.5364,175.1353 L 879.40478,176.91357 L 876.97987,178.85349 z",
+            				CT: "M 873.19331,180.05038 L 872.56579,175.84599 L 871.75749,171.48115 L 870.14088,165.4997 L 865.989,166.40438 L 844.16479,171.17336 L 844.81143,174.48742 L 846.26638,181.76216 L 846.26638,189.84519 L 845.13475,192.10845 L 846.96715,194.21757 L 851.9225,190.81637 L 855.47903,187.58316 L 857.41895,185.48157 L 858.22726,186.12821 L 860.97548,184.67327 L 866.14862,183.54165 z",
+            				MA: "M 899.97704,173.85121 L 902.14896,173.16533 L 902.60622,171.45066 L 903.63502,171.56497 L 904.66382,173.85121 L 903.4064,174.30845 L 899.5198,174.42277 z M 890.6035,174.65139 L 892.88972,172.02222 L 894.49009,172.02222 L 896.31908,173.50827 L 893.91854,174.53707 L 891.74662,175.56587 z M 855.80437,152.6632 L 873.26374,148.46002 L 875.527,147.81338 L 877.62858,144.58017 L 881.36535,142.91686 L 884.25459,147.3297 L 881.82968,152.50284 L 881.50636,153.95778 L 883.44629,156.54435 L 884.57791,155.73605 L 886.35618,155.73605 L 888.61942,158.32261 L 892.49928,164.30405 L 896.05581,164.78903 L 898.31905,163.81907 L 900.09732,162.0408 L 899.28901,159.29258 L 897.18743,157.67597 L 895.73248,158.48427 L 894.76252,157.19099 L 895.2475,156.70601 L 897.34909,156.54435 L 899.12735,157.35265 L 901.06728,159.77756 L 902.03724,162.68745 L 902.36056,165.11235 L 898.15739,166.5673 L 894.27754,168.50722 L 890.39769,173.03372 L 888.45776,174.48866 L 888.45776,173.5187 L 890.88267,172.06375 L 891.36765,170.28549 L 890.55935,167.21394 L 887.64946,168.66888 L 886.84116,170.12383 L 887.32614,172.38707 L 885.25981,173.3875 L 882.51261,168.86037 L 879.11773,164.49553 L 877.04723,162.68306 L 870.51396,164.55926 L 865.42163,165.61005 L 843.59742,170.37904 L 843.19483,165.43441 L 843.84147,154.84564 L 849.01462,153.9565 M 923.21476,77.330719 L 925.15469,79.432305 L 927.41794,83.150496 L 927.41794,85.090422 L 925.31635,89.778575 L 923.37642,90.425217 L 919.98155,93.496766 L 915.13174,98.993222 C 915.13174,98.993222 914.4851,98.993222 913.83846,98.993222 C 913.19182,98.993222 912.86849,96.891636 912.86849,96.891636 L 911.09023,97.053296 L 910.12027,98.508241 L 907.69536,99.963185 L 906.7254,101.41813 L 908.342,102.87307 L 907.85702,103.51972 L 907.37204,106.26794 L 905.43211,106.10628 L 905.43211,104.48968 L 905.10879,103.19639 L 903.65385,103.51972 L 901.87558,100.28651 L 899.774,101.57979 L 901.06728,103.03473 L 901.3906,104.16636 L 900.5823,105.45964 L 900.90562,108.53119 L 901.06728,110.14779 L 899.45068,112.73436 L 896.54079,113.21934 L 896.21747,116.12923 L 890.88267,119.20078 L 889.58939,119.68576 L 887.97278,118.23082 L 884.90123,121.78735 L 885.8712,125.02056 L 884.41625,126.31384 L 884.25459,130.67867 L 883.13131,136.93803 L 880.66906,135.78208 L 880.18407,132.71052 L 876.30422,131.57889 L 875.9809,128.83065 L 868.70615,105.38983 L 864.50757,91.750088 L 865.92811,91.631923 L 867.4419,92.041822 L 867.4419,89.455254 L 868.2502,83.958798 L 870.83677,79.270645 L 872.29172,75.229133 L 870.35179,72.804226 L 870.35179,66.822789 L 871.16009,65.852826 L 871.9684,63.104598 L 871.80674,61.649654 L 871.64507,56.79984 L 873.42334,51.950026 L 876.33323,43.0587 L 878.43481,38.855528 L 879.7281,38.855528 L 881.02138,39.017188 L 881.02138,40.148811 L 882.31467,42.412058 L 885.06289,43.0587 L 885.8712,42.250397 L 885.8712,41.280435 L 889.91271,38.370546 L 891.69097,36.592281 L 893.14592,36.753942 L 899.12735,39.178849 L 901.06728,40.148811 L 910.12027,70.055998 L 916.1017,70.055998 L 916.91001,71.995924 L 917.07167,76.845738 L 919.98155,79.108984 L 920.78986,79.108984 L 920.95152,78.624003 L 920.46654,77.49238 z M 902.28301,107.47825 L 903.81879,105.94247 L 905.19291,106.99327 L 905.75872,109.41819 L 904.06128,110.30732 z M 908.99194,101.57763 L 910.77021,103.43673 C 910.77021,103.43673 912.0635,103.51755 912.0635,103.19423 C 912.0635,102.87091 912.30599,101.17347 912.30599,101.17347 L 913.19513,100.36517 L 912.38682,98.586893 L 910.36606,99.31437 z ",
+            				NH: "M 880.79902,142.42476 L 881.66802,141.34826 L 882.75824,138.05724 L 880.21516,137.14377 L 879.73017,134.07221 L 875.85032,132.94059 L 875.527,130.19235 L 868.25225,106.75153 L 863.65083,92.208542 L 862.75375,92.203482 L 862.10711,93.820087 L 861.46047,93.335106 L 860.4905,92.365143 L 859.03556,94.305068 L 858.98709,99.337122 L 859.29874,105.00434 L 861.23866,107.75258 L 861.23866,111.7941 L 857.52046,116.85688 L 854.93389,117.98852 L 854.93389,119.12014 L 856.06552,120.89841 L 856.06552,129.46643 L 855.25721,138.6811 L 855.09555,143.53092 L 856.06552,144.82422 L 855.90386,149.35071 L 855.41887,151.12899 L 856.87382,152.01499 L 873.26374,147.32527 L 875.527,146.67863 L 877.06121,144.12627 z",
+            				VT: "M 844.34355,153.72643 L 843.53525,148.0683 L 841.14454,138.09663 L 840.4979,137.77331 L 837.588,136.48002 L 838.3963,133.57013 L 837.588,131.46854 L 834.88795,126.82856 L 835.85792,122.9487 L 835.04961,117.77555 L 832.6247,111.30911 L 831.81913,106.3866 L 858.06661,99.63916 L 858.39094,105.45824 L 860.33087,108.20648 L 860.33087,112.248 L 856.61267,116.28952 L 854.0261,117.42115 L 854.0261,118.55277 L 855.15772,120.33104 L 855.15772,128.89906 L 854.34942,138.11373 L 854.18776,142.96356 L 855.15772,144.25685 L 854.99606,148.78334 L 854.51108,150.56162 L 855.1717,152.12847 L 848.22029,153.5026 z",
+            				NY: "M 828.61427,189.42238 L 827.48264,188.45242 L 824.89606,188.29076 L 822.63282,186.35084 L 821.00221,180.22171 L 817.54375,180.31225 L 815.10004,177.60405 L 795.71472,181.98599 L 752.71294,190.71568 L 745.18329,191.94367 L 744.44513,185.47533 L 745.87323,184.34995 L 747.16651,183.21833 L 748.13648,181.60172 L 749.91474,180.4701 L 751.85467,178.69183 L 752.33965,177.07523 L 754.44123,174.327 L 755.57286,173.35704 L 755.4112,172.38707 L 754.11791,169.31553 L 752.33965,169.15387 L 750.39972,163.01077 L 753.30961,161.2325 L 757.67444,159.77756 L 761.71596,158.48427 L 764.94917,157.99929 L 771.25392,157.83763 L 773.19385,159.13092 L 774.81045,159.29258 L 776.91204,157.99929 L 779.49861,156.86767 L 784.67174,156.38269 L 786.77333,154.60442 L 788.55159,151.37121 L 790.1682,149.43129 L 792.26978,149.43129 L 794.20971,148.29966 L 794.37137,146.03642 L 792.91643,143.93483 L 792.59311,142.47989 L 793.72473,140.3783 L 793.72473,138.92336 L 791.94646,138.92336 L 790.1682,138.11506 L 789.3599,136.98343 L 789.19824,134.39686 L 795.01801,128.90041 L 795.66465,128.09211 L 797.1196,125.18222 L 800.02949,120.65572 L 802.77772,116.93753 L 804.8793,114.51263 L 807.2944,112.68702 L 810.37576,111.44108 L 815.87221,110.14779 L 819.10542,110.30945 L 823.63192,108.85451 L 831.19711,106.78334 L 831.7169,111.76301 L 834.14182,118.22945 L 834.95012,123.4026 L 833.98016,127.28246 L 836.56673,131.80896 L 837.37503,133.91055 L 836.56673,136.82045 L 839.47663,138.11373 L 840.12327,138.43705 L 843.19483,149.42999 L 842.65854,154.48966 L 842.17356,165.32093 L 842.98186,170.8174 L 843.79016,174.37394 L 845.24511,181.64868 L 845.24511,189.73172 L 844.11348,191.99497 L 845.95281,193.98776 L 846.74936,195.66618 L 844.80944,197.44445 L 845.13276,198.73773 L 846.42604,198.41441 L 847.88099,197.12113 L 850.14423,194.53456 L 851.27586,193.88792 L 852.89246,194.53456 L 855.15571,194.69622 L 863.07707,190.81637 L 865.98696,188.06814 L 867.28024,186.6132 L 871.48341,188.2298 L 868.08854,191.78633 L 864.20869,194.69622 L 857.09563,200.03101 L 854.50907,201.00098 L 848.68929,202.9409 L 844.64778,204.07253 L 843.47304,203.5396 L 843.22902,199.85107 L 843.714,197.10283 L 843.55234,195.00125 L 840.73883,193.30225 L 836.21233,192.33228 L 832.33247,191.20066 z",
+            				NJ: "M 828.16036,190.33018 L 826.05878,192.75509 L 826.05878,195.82665 L 824.11884,198.8982 L 823.95718,200.51482 L 825.25048,201.8081 L 825.08882,204.23302 L 822.82556,205.36464 L 823.63386,208.11287 L 823.79552,209.2445 L 826.54376,209.56782 L 827.51372,212.15439 L 831.07026,214.57931 L 833.49517,216.19591 L 833.49517,217.00422 L 830.26196,220.07578 L 828.64535,222.33902 L 827.1904,225.08726 L 824.92715,226.38054 L 823.7147,227.10802 L 823.4722,228.32048 L 822.86297,230.92722 L 823.95524,233.17141 L 827.18845,236.0813 L 832.03826,238.34455 L 836.07977,238.99119 L 836.24143,240.44613 L 835.43313,241.41609 L 835.75645,244.16432 L 836.56475,244.16432 L 838.66634,241.73942 L 839.47464,236.8896 L 842.22287,232.84809 L 845.29442,226.38167 L 846.42604,220.88522 L 845.7794,219.75359 L 845.61774,210.37728 L 844.00113,206.98242 L 842.86951,207.79072 L 840.12128,208.11404 L 839.6363,207.62906 L 840.76793,206.65909 L 842.86951,204.71917 L 842.93257,203.62534 L 842.54818,200.1915 L 843.03316,197.44326 L 842.8715,195.34167 L 840.28493,194.21004 L 835.75843,193.24008 L 831.87857,192.10845 z",
+            				PA: "M 822.20688,226.45982 L 823.33852,225.81317 L 825.60176,225.20074 L 827.05671,222.4525 L 828.67332,220.18925 L 831.90653,217.11769 L 831.90653,216.30939 L 829.48162,214.69279 L 825.92508,212.26787 L 824.95512,209.6813 L 822.20688,209.35798 L 822.04522,208.22635 L 821.23692,205.47812 L 823.50018,204.3465 L 823.66184,201.92158 L 822.36854,200.62829 L 822.5302,199.01168 L 824.47014,195.94013 L 824.47014,192.86857 L 826.81422,190.44366 L 827.02874,189.36021 L 824.44216,189.19855 L 822.17892,187.25863 L 819.754,181.92382 L 816.74942,180.99309 L 814.41919,178.85226 L 795.8282,182.89378 L 752.82642,191.62347 L 743.93507,193.07841 L 743.4394,185.99452 L 737.95187,191.62467 L 736.65858,192.10965 L 732.45629,195.11854 L 735.36705,214.25599 L 737.84871,223.98535 L 741.42051,243.24684 L 744.68982,242.60916 L 756.6334,241.10669 L 794.56003,233.44149 L 809.43624,230.61817 L 817.73659,228.99581 L 818.0037,228.75728 L 820.1053,227.14066 z",
+            				DE: "M 822.35259,230.42318 L 822.94187,228.32048 L 822.96339,227.11557 L 821.69394,227.02719 L 819.59234,228.6438 L 818.13739,230.09874 L 819.59234,234.30193 L 821.8556,239.96005 L 823.95718,249.6597 L 825.5738,255.96448 L 830.58528,255.80282 L 836.7274,254.59089 L 834.46317,247.23587 L 833.4932,247.72085 L 829.93667,245.29595 L 828.15841,240.60779 L 826.21848,237.05126 L 823.95524,236.0813 L 821.85365,232.52477 z",
+            				MD: "M 836.95336,255.30492 L 830.81223,256.59715 L 825.00642,256.75881 L 823.16286,249.6597 L 821.06127,239.96005 L 818.79801,234.30193 L 817.50963,229.9036 L 810.00361,231.52596 L 795.1274,234.34928 L 757.67597,241.90018 L 758.80727,246.91184 L 759.77723,252.56995 L 760.10055,252.24663 L 762.20215,249.82173 L 764.46539,247.20407 L 766.8903,246.58851 L 768.34526,245.13356 L 770.12352,242.54699 L 771.4168,243.19364 L 774.32669,242.87031 L 776.91327,240.76873 L 778.92016,239.31546 L 780.76539,238.83048 L 782.40974,239.96043 L 785.31963,241.41537 L 787.25955,243.19364 L 788.47201,244.72942 L 792.59436,246.42685 L 792.59436,249.33674 L 798.09082,250.63003 L 799.23526,251.17201 L 800.64716,249.14369 L 803.52913,251.11385 L 802.25096,253.59578 L 801.48569,257.58144 L 799.70743,260.16801 L 799.70743,262.2696 L 800.35407,264.04787 L 805.41802,265.40356 L 809.72912,265.34184 L 812.80066,266.31181 L 814.90225,266.63513 L 815.87221,264.53354 L 814.41727,262.43196 L 814.41727,260.65369 L 811.99236,258.5521 L 809.89078,253.05565 L 811.18406,247.72085 L 811.0224,245.61927 L 809.72912,244.32598 C 809.72912,244.32598 811.18406,242.70938 811.18406,242.06274 C 811.18406,241.41609 811.66904,239.96115 811.66904,239.96115 L 813.60897,238.66787 L 815.54889,237.05126 L 816.03387,238.02123 L 814.57893,239.63783 L 813.28565,243.35602 L 813.60897,244.48764 L 815.38723,244.81096 L 815.87221,250.30742 L 813.77063,251.27738 L 814.09395,254.83391 L 814.57893,254.67225 L 815.71055,252.73233 L 817.32716,254.51059 L 815.71055,255.80388 L 815.38723,259.19875 L 817.9738,262.59362 L 821.85365,263.0786 L 823.47026,262.2703 L 826.70681,266.45323 L 828.06516,266.98953 L 834.71883,264.19258 L 836.72641,260.16871 z M 820.32087,264.28945 L 821.45249,266.7952 L 821.61415,268.57347 L 822.74578,270.43257 C 822.74578,270.43257 823.63492,269.54343 823.63492,269.22011 C 823.63492,268.89679 822.90745,266.14855 822.90745,266.14855 L 822.17997,263.80446 z",
+                            KY: "M 721.78301,297.81787 L 719.45844,300.5008 L 715.25525,304.05734 L 710.9557,309.95951 L 709.17743,311.73778 L 709.17743,313.83936 L 705.29757,315.94095 L 699.63945,319.33583 L 696.11989,319.72047 L 644.252,324.61933 L 628.49244,326.39759 L 623.87124,326.9103 L 620.00289,326.88258 L 619.77594,331.10286 L 611.59653,331.24742 L 604.64512,331.89406 L 594.21453,332.09966 L 596.12731,331.87803 L 598.30736,330.11601 L 600.36496,328.97291 L 600.59359,325.77218 L 601.50808,323.9432 L 599.90126,321.4043 L 600.70309,319.49749 L 602.96635,317.71923 L 605.06793,317.07258 L 607.81616,318.36587 L 611.3727,319.65915 L 612.50433,319.33583 L 612.66599,317.07258 L 611.3727,314.64767 L 611.69602,312.38442 L 613.63595,310.92948 L 616.22253,310.28283 L 617.83913,309.63619 L 617.03083,307.85792 L 616.38419,305.91799 L 617.51581,305.10969 L 618.5666,301.79563 L 621.55732,300.0982 L 627.37711,299.12824 L 630.93365,298.64326 L 632.38859,300.58319 L 634.16686,301.39149 L 635.94513,298.15828 L 638.85502,296.70333 L 640.79495,298.31994 L 641.60325,299.45156 L 643.70485,298.96658 L 643.54318,295.57171 L 646.45308,293.9551 L 647.5847,293.14679 L 648.71632,294.7634 L 653.40449,294.7634 L 654.21279,292.66181 L 653.88947,290.39857 L 656.79936,286.84202 L 661.48752,282.96217 L 661.9725,278.43567 L 664.72074,278.11235 L 668.60059,276.33408 L 671.34883,274.39415 L 671.0255,272.45422 L 669.57055,270.99928 L 670.13637,268.81687 L 674.25872,268.57437 L 676.68363,267.76607 L 679.59352,269.38267 L 681.21013,273.74751 L 687.02992,274.07083 L 688.80818,275.8491 L 690.90977,276.01076 L 693.33468,274.55582 L 696.40623,275.0408 L 697.69952,276.49574 L 700.44776,273.90917 L 702.22602,272.61588 L 703.84263,272.61588 L 704.48927,275.36412 L 706.26754,276.33408 L 708.68933,278.54915 L 708.85099,284.04561 L 709.65929,285.66222 L 712.24587,287.11716 L 712.89251,289.38042 L 715.8024,293.09861 L 718.38896,295.84685 z",
+            				VA: "M 828.90662,269.2457 L 828.76271,267.29867 L 835.21614,264.74879 L 834.44573,267.96663 L 831.52578,271.74574 L 831.10769,276.33156 L 831.56944,279.722 L 829.74147,284.70016 L 827.5772,286.6163 L 826.10686,281.97549 L 826.55275,276.52638 L 828.13975,272.34331 z M 831.18615,297.54706 L 773.01197,310.12249 L 735.585,315.40156 L 728.90667,315.02638 L 726.32142,316.95276 L 718.98229,317.17345 L 710.60018,318.15112 L 701.67396,319.10283 L 710.15465,314.15454 L 710.14153,312.07961 L 711.66158,309.93348 L 722.21536,298.43205 L 719.52371,295.73337 L 716.93714,292.98513 L 714.02726,289.26694 L 713.38061,287.00369 L 710.79404,285.54874 L 709.98573,283.93214 L 709.74324,278.67816 L 711.92566,278.59733 L 713.8656,277.78903 L 714.02726,275.0408 L 715.64386,273.58585 L 715.80552,268.57437 L 716.77548,264.69451 L 718.06877,264.04787 L 719.36205,265.17949 L 719.84704,266.95776 L 721.62531,265.98779 L 722.11029,264.37119 L 720.97867,262.59292 L 720.97867,260.16801 L 721.94863,258.87472 L 724.21188,255.47985 L 725.50516,254.02491 L 727.60676,254.50989 L 729.87,252.89327 L 732.94155,249.4984 L 735.20481,245.61854 L 735.52813,239.96043 L 736.01311,234.94894 L 736.01311,230.26078 L 734.88149,227.18923 L 735.85145,225.73427 L 737.13493,224.44099 L 740.62618,244.26811 L 745.25719,243.51696 L 756.56051,241.96731 L 757.67252,246.91184 L 758.75596,253.81817 L 762.31563,251.06994 L 764.57887,247.99838 L 767.11725,247.38283 L 768.5722,245.92789 L 770.35047,243.34132 L 771.53028,243.98796 L 774.44017,243.66464 L 777.02675,241.56305 L 779.03364,240.10979 L 780.87887,239.6248 L 782.18279,240.64127 L 784.41183,241.75579 L 786.35176,243.53406 L 787.72588,244.82734 L 787.78864,250.22549 C 788.46949,250.56591 788.44474,245.44151 788.44474,245.44151 L 792.49505,246.81886 L 792.03305,249.44766 L 800.18916,252.38732 L 801.48203,254.18171 L 800.61409,257.86385 L 799.35101,259.18967 L 798.84509,260.93571 L 799.339,263.33843 L 801.29798,264.61681 L 805.21607,266.06202 L 808.16474,267.02998 L 813.02121,267.97209 L 815.17352,270.06055 L 818.36396,270.46308 L 819.23203,271.6631 L 818.79254,276.35318 L 820.16727,277.45573 L 819.68832,279.38612 L 820.91773,280.17589 L 820.69593,281.56049 L 818.00194,281.46555 L 818.0909,283.08107 L 820.37189,284.62394 L 820.49343,286.03584 L 822.26654,287.82122 L 822.75833,290.34535 L 820.20529,291.72666 L 821.77751,293.22096 L 827.57853,291.53513 z",
+            				TX: "m 495.02039,52.914177 -0.64018,0.226562 -0.35274,8.229994 -4.57961,-0.04354 0.85464,22.920222 3.05738,1.120311 4.37078,-0.841342 4.49536,0.907457 3.37182,1.281967 3.49638,2.905391 0.37492,5.527381 -2.49944,3.764069 -2.87233,1.640761 -3.74794,3.76205 -3.87131,3.01464 1.12193,7.63497 3.8709,6.26109 1.83628,4.31394 2.95417,3.22548 3.38713,2.68085 5.80474,1.44967 6.79,3.44761 6.24375,7.87886 2.70705,6.41669 0.20802,3.01384 2.96908,2.96909 h 3.42584 l 1.82741,3.19766 3.42584,0.45675 3.88259,5.7096 7.08025,4.11117 2.05559,2.74091 0.9135,7.42252 0.68533,3.31175 2.28376,1.59883 0.22857,1.37025 -2.05558,3.42625 0.22817,3.19726 2.51234,3.88259 2.51234,1.14208 2.96949,0.45675 1.34082,1.37872 -0.19915,0.81957 0.22858,2.36963 2.28376,0.68533 0.9135,1.14208 0.45716,1.827 3.88259,3.42584 0.68492,2.28416 -0.68492,3.42584 -1.82741,3.65401 -0.68493,2.51234 -2.28416,1.82741 -1.82701,0.68492 -5.25324,1.37066 -0.68493,1.82701 -0.68533,2.05558 0.68533,1.37026 1.82701,1.59883 -0.22818,4.11117 -1.82741,1.59883 -0.68492,1.59883 v 2.74051 l -1.82741,0.45675 -1.59884,1.14208 -0.22817,1.37026 0.22817,2.05558 -1.71291,1.31342 -1.02759,2.79775 0.45675,3.65441 2.28375,7.30843 7.30884,7.53702 5.48142,3.6544 -0.22858,4.33935 0.91391,1.37024 6.39492,0.45676 2.74051,1.37067 -0.68492,3.65401 -2.28416,5.93858 -0.68493,3.19725 2.28376,3.883 6.39492,5.25284 4.56792,0.68532 2.05559,5.02469 2.05558,3.19725 -0.9135,2.96909 1.59883,4.11118 1.82701,2.05556 1.9423,-0.79133 0.68613,-2.16123 2.03422,-1.43635 3.23314,-1.09935 3.08559,1.17875 2.87274,1.0651 0.79055,-0.20963 -0.0653,-1.24086 -1.06508,-2.76228 0.43619,-2.37446 2.27812,-1.56699 2.35712,-0.98606 1.16184,-0.41927 -0.58092,-1.32307 -0.75951,-2.16445 1.24408,-1.26099 0.96873,-2.71148 0.61519,-0.74541 2.907,-1.54965 5.58704,-0.96913 4.45988,-0.48458 1.45371,1.59803 1.43637,0.80748 1.54964,-3.00334 3.24725,-1.34002 2.16443,1.50168 0.46764,1.0171 1.19247,-0.25759 -0.16165,-3.05174 2.68044,-1.50127 2.49097,-1.26101 1.58391,1.61496 h 3.32304 l 0.58092,-1.53273 -0.32331,-2.37446 2.79372,-4.00634 4.57034,-3.30933 0.59785,-4.86181 3.19887,-0.54988 3.53589,-1.54965 2.51879,-1.59803 -0.0964,-1.37106 -1.22674,-1.79354 0.37088,-2.26118 -0.10682,-1.03001 0.86794,0.20397 4.11803,-0.129 2.42283,-0.80748 3.36013,1.50168 2.06849,4.36072 5.13392,-0.0173 1.88989,2.11646 1.75928,-0.0649 2.53572,-1.34041 2.50185,0.37128 1.97214,1.4533 1.72541,-2.13016 2.34302,-1.29204 2.06849,-0.68049 0.64622,2.74574 1.77621,0.96874 3.4722,2.34181 2.18056,-0.0806 1.14409,-1.14774 -0.0649,-1.38516 1.61496,-1.4533 0.16125,-5.00654 0.96914,-3.87614 1.5186,-1.43918 1.51902,0.90342 0.82441,1.2098 1.2098,-0.17536 -0.42248,-2.40873 -0.56358,-0.6426 v -2.42243 l 0.96873,-1.29205 2.26118,-3.39157 1.29205,-1.4533 2.09952,0.48417 2.26078,-1.61496 3.06866,-3.39157 2.26078,-3.87574 0.20963,-5.42579 0.48457,-5.00653 v -4.68322 l -1.13039,-3.06866 0.96873,-1.4537 0.91955,-0.95341 -1.40331,-9.83286 -2.907,-19.3424 -6.08734,4.04908 -3.87614,2.26118 -3.39157,3.71449 -4.03739,3.87573 -3.22992,0.80748 -2.907,0.48457 -5.4911,2.58409 -2.09912,0.16126 -3.39157,-3.06826 -5.16819,0.64582 -2.58369,-1.4533 -2.3789,-1.3497 -1.28035,0.18424 0.12981,-0.50876 0.13787,-0.58696 0.16166,-1.4533 2.09912,-3.71449 1.99874,-1.7363 -0.22213,-5.04684 1.59561,-1.5952 1.08927,-0.34267 0.22213,-3.55283 1.53433,-3.02834 1.04976,0.60591 0.16125,0.64582 0.80748,0.16166 1.93827,-0.96914 -0.32331,-9.52849 -3.22991,-8.23644 -2.26079,-9.04393 -2.42243,-3.22991 -2.58409,-1.77662 -1.61496,1.13039 -3.87614,1.77662 -1.93787,5.00653 -2.74535,3.71448 -1.13079,0.64582 -1.4533,-0.64582 c 0,0 -2.58394,-1.45353 -2.42244,-2.09953 0.1615,-0.64599 0.48457,-5.00653 0.48457,-5.00653 l 3.39117,-1.29204 0.80748,-3.39117 0.64622,-2.5841 2.42244,-1.61495 -0.32291,-10.01306 -1.61496,-2.26078 -1.29204,-0.80748 -0.80748,-2.09952 0.80748,-0.80748 1.61495,0.32291 0.16166,-1.61496 -2.42284,-2.26118 -1.29164,-2.58369 h -2.5841 l -4.52196,-1.45371 -5.4911,-3.39157 h -2.74534 l -0.64623,0.64623 -0.96873,-0.48457 -3.06866,-2.26118 -2.90701,1.77661 -2.907,2.26118 0.32331,3.55283 0.96874,0.32291 2.09952,0.48457 0.48457,0.80748 -2.58409,0.80747 -2.58369,0.32292 -1.45371,1.77661 -0.32291,2.09953 0.32291,1.61495 0.32291,5.4911 -3.55282,2.09953 -0.64623,-0.16166 v -4.19905 l 1.29205,-2.42244 0.64622,-2.42243 -0.80747,-0.80748 -1.93828,0.80748 -0.96873,4.19905 -2.74575,1.13039 -1.77621,1.93787 -0.16166,0.96913 0.64623,0.80748 -0.64623,2.58409 -2.26078,0.48417 v 1.13079 l 0.80748,2.42244 -1.13079,6.13692 -1.61496,4.03739 0.64623,4.68362 0.48456,1.13039 -0.80748,2.42243 -0.32331,0.80748 -0.32291,2.74535 3.55323,5.97567 2.9066,6.45983 1.4537,4.84527 -0.80747,4.68322 -0.96914,5.97566 -2.42244,5.16779 -0.32291,2.74534 -3.25571,3.08237 -1.02356,0.79337 -2.82678,1.61536 -2.09953,1.93787 -1.13039,0.32331 -1.4533,-0.96913 -3.06826,-0.88851 -1.00179,-0.29026 -0.129,-0.43619 -0.80748,-2.58409 -1.29205,-3.71449 -1.61495,-1.77661 -1.45371,-2.58369 -0.23301,-5.48344 -0.29872,-1.07798 0.37048,-2.96707 -1.61496,-4.52196 -0.64622,-6.13692 -1.13039,-2.42244 0.96913,-3.06866 0.80748,-2.90701 1.4533,-2.58409 -0.64582,-3.39117 -0.64622,-3.55323 0.48456,-1.77621 1.93787,-2.42243 0.16166,-2.74575 -0.80748,-1.29205 0.64582,-2.58369 0.48457,-3.23032 2.74575,-5.65235 2.9066,-6.78274 0.16166,-2.26119 -0.32291,-0.96873 -0.80748,0.48417 -4.19905,6.29857 -2.74535,4.0374 -1.93827,1.77661 -0.80748,2.26078 -1.4533,0.80748 -1.13039,1.93827 -1.4537,-0.32291 -0.16126,-1.77661 1.29165,-2.42244 2.09952,-4.68362 1.77662,-1.61496 1.10015,-2.2894 0.46562,-0.98042 0.10119,0.0891 3.17791,-6.99358 0.96913,-4.03739 1.93787,-4.36071 0.80748,-0.16126 1.13039,1.61496 h 0.64623 l 4.52196,-2.42243 1.4533,1.61495 0.48457,0.16126 1.29204,-1.13039 1.13039,-3.06866 2.42244,-0.80748 6.9448,-0.64582 1.93787,-2.5841 5.16778,-0.16125 5.81401,1.29164 h 1.77662 l 3.22991,-1.4533 2.26078,0.16166 2.09953,-0.64622 3.71448,0.48456 0.80748,0.32291 1.29204,-0.32291 -1.29204,-0.96913 -1.29165,-0.64583 -3.23031,-3.06866 v -6.94439 l -1.45331,-0.48457 -1.13038,1.13079 -6.13692,1.61496 -1.93827,0.48457 -2.90701,-0.80748 -0.48416,-0.32332 v -5.65235 l -1.45371,-0.16166 -2.58409,1.29205 -4.52196,1.93827 -6.62149,0.32291 -3.39117,1.13039 -4.0378,3.55283 -1.61495,0.96913 h -1.13039 l -1.29205,0.80748 -1.61496,-0.48456 -1.61496,-1.29205 -1.4533,0.96913 -3.87614,0.16166 -2.74534,-2.74575 -1.45371,-3.06826 -1.4533,-1.13039 -3.22991,-0.96913 h -2.26118 l -1.29205,-1.29205 -3.55283,2.90701 -0.58212,0.67888 -0.15844,-0.0947 0.32372,-2.5853 2.28497,-3.047704 v -2.689717 l 1.84636,-0.659528 1.4533,-3.068257 3.71448,-0.969135 0.32331,-0.968733 -1.13079,-1.130793 -4.68322,0.484568 -4.3607,2.422437 -2.26078,2.261181 -1.29205,1.776211 -1.77661,0.807479 -1.93787,2.907006 -0.16166,1.292045 -4.3603,2.09953 -2.42244,1.93787 -5.97567,0.96913 -0.64582,0.64623 v 0.96873 l -3.55282,2.26118 -2.74575,0.80748 -0.71557,0.57971 0.36766,0.50875 -0.15803,0.0968 -0.18947,-0.24632 -0.2052,0.4882 -0.34105,0.20922 -0.49021,-0.63534 -0.44506,1.05984 -0.17698,-0.0254 -0.64582,-1.12959 -2.74535,-0.80788 -0.84255,0.12054 -0.19511,-0.0572 -1.1308,0.16165 -1.15377,0.6297 -0.55471,-0.37048 0.64582,-1.93747 1.93746,-3.06745 1.1316,-1.1316 -1.93746,-1.4537 -0.74177,0.28542 -0.2959,-0.22173 -2.09953,0.80748 -2.907,1.93787 -7.42897,3.22991 -2.29625,0.51037 -2.47968,-0.41281 -0.98164,-0.87802 -0.23986,-0.72807 0.64018,-0.58132 0.90141,-0.58132 2.14024,-1.6859 1.25093,-0.16973 4.52478,-5.042 1.74033,-0.801838 1.03606,-1.861271 3.48873,-5.30727 3.33271,-2.745347 17.94473,-7.822021 0.4624,-2.347454 -4.34942,0.43337 -0.59906,1.053392 -0.90504,-0.09554 -1.70163,-3.01061 -8.8093,0.345082 -0.93487,0.776842 -1.11023,0.02862 -1.19771,-3.108169 -2.56797,0.470458 -2.96385,3.116232 -1.72864,0.954219 -3.27426,-0.01451 -2.47968,-0.932853 -0.098,-2.167655 -1.20175,-0.04878 -0.53657,0.393862 -2.52684,-1.240849 -0.53859,-2.961831 -1.42226,0.524882 -0.45071,0.967523 -2.43695,-0.401522 -2.12855,-0.932853 -3.09849,-1.416615 -4.02732,-2.8292 -2.4821,0.171736 -0.53657,-0.226159 -1.20174,-0.842954 -2.22813,0.712339 -1.08121,1.152965 -0.28663,1.285597 -4.92267,0.0048 -0.10925,-2.112828 -5.67211,-0.259619 -0.55229,-0.171735 -0.37451,-1.319057 -4.92107,-0.0387 -1.39122,-1.584319 -1.56658,-5.955106 -0.72806,-5.779339 -2.05236,-0.833279 z m 99.31465,21.878925 -0.87924,0.220112 -0.15763,-0.157625 -2.28375,0.57124 -5.36734,3.882591 -2.16967,0.799417 -1.82701,2.055583 1.59843,1.141677 0.69219,-0.307591 0.34347,0.245106 2.05639,-0.9131 3.31135,-1.941497 5.13915,-5.139161 z m 76.55245,37.448388 -2.18015,0.24229 -1.61496,0.16165 -0.32291,1.13039 0.96914,0.48457 0.64582,2.50306 3.22991,0.16166 1.29205,-1.21142 c 0,0 -0.0805,-1.45345 -0.40354,-1.61496 -0.323,-0.1615 -1.61536,-1.85724 -1.61536,-1.85724 z",
+            				AK: "M 697.05288,320.62911 L 645.15979,325.6406 L 629.40023,327.41886 L 624.77903,327.93157 L 620.91068,327.90385 L 620.91068,331.78371 L 612.50433,332.26869 L 605.55292,332.91533 L 594.45689,332.96824 L 594.19215,338.80367 L 592.05398,345.07921 L 591.05891,348.09522 L 589.71017,352.47628 L 589.38685,355.06285 L 585.34533,357.32609 L 586.80027,360.88263 L 585.83031,365.24747 L 584.86193,366.03712 L 592.11797,365.84281 L 616.20542,363.90289 L 621.54027,363.74122 L 629.62326,363.25623 L 657.42891,360.66967 L 667.59966,359.86136 L 676.01988,358.8914 L 684.42624,357.75978 L 689.27606,356.95147 L 689.14548,352.44207 L 690.92375,350.98713 L 693.67198,350.34049 L 694.31863,346.62229 L 698.52181,343.87406 L 702.40166,342.4191 L 706.60484,338.86257 L 710.96967,336.76099 L 711.84326,333.23553 L 716.17702,329.35568 L 716.82367,329.19402 C 716.82367,329.19402 716.82367,330.32564 717.63197,330.32564 C 718.44027,330.32564 719.5719,330.64896 719.5719,330.64896 L 721.83515,327.09242 L 723.93674,326.44578 L 726.19998,326.7691 L 727.8166,323.21257 L 729.93216,320.96641 L 730.53062,319.99957 L 730.70699,316.06745 L 729.22336,315.77929 L 726.79845,317.71923 L 718.87707,317.88089 L 706.88174,319.78157 z",
+            				RI: "M 874.07001,179.82344 L 873.58706,175.61904 L 872.77876,171.2542 L 871.08133,165.35359 L 876.82028,163.81781 L 878.43688,164.94943 L 881.83176,169.31427 L 884.74063,173.76056 L 881.82968,175.29696 L 880.5364,175.1353 L 879.40478,176.91357 L 876.97987,178.85349 z",
+                            TN: "M 697.05288,320.62911 L 645.15979,325.6406 L 629.40023,327.41886 L 624.77903,327.93157 L 620.91068,327.90385 L 620.91068,331.78371 L 612.50433,332.26869 L 605.55292,332.91533 L 594.45689,332.96824 L 594.19215,338.80367 L 592.05398,345.07921 L 591.05891,348.09522 L 589.71017,352.47628 L 589.38685,355.06285 L 585.34533,357.32609 L 586.80027,360.88263 L 585.83031,365.24747 L 584.86193,366.03712 L 592.11797,365.84281 L 616.20542,363.90289 L 621.54027,363.74122 L 629.62326,363.25623 L 657.42891,360.66967 L 667.59966,359.86136 L 676.01988,358.8914 L 684.42624,357.75978 L 689.27606,356.95147 L 689.14548,352.44207 L 690.92375,350.98713 L 693.67198,350.34049 L 694.31863,346.62229 L 698.52181,343.87406 L 702.40166,342.4191 L 706.60484,338.86257 L 710.96967,336.76099 L 711.84326,333.23553 L 716.17702,329.35568 L 716.82367,329.19402 C 716.82367,329.19402 716.82367,330.32564 717.63197,330.32564 C 718.44027,330.32564 719.5719,330.64896 719.5719,330.64896 L 721.83515,327.09242 L 723.93674,326.44578 L 726.19998,326.7691 L 727.8166,323.21257 L 729.93216,320.96641 L 730.53062,319.99957 L 730.70699,316.06745 L 729.22336,315.77929 L 726.79845,317.71923 L 718.87707,317.88089 L 706.88174,319.78157 z",
+            				};
+                        var i = {};
+                        for (var s in r) {
+                            i = {};
+                            if (this.options.stateSpecificStyles[s]) {
+                                e.extend(i, t, this.options.stateSpecificStyles[s])
+                            } else {
+                                i = t
+                            }
+                            this.stateShapes[s] = n.path(r[s]).attr(i);
+                            this.topShape = this.stateShapes[s];
+                            this.stateHitAreas[s] = n.path(r[s]).attr({
+                                fill: "#000",
+                                "stroke-width": 0,
+                                opacity: 0,
+                                cursor: "pointer"
+                            });
+                            this.stateHitAreas[s].node.dataState = s
+                        }
+                        this._onClickProxy = e.proxy(this, "_onClick");
+                        this._onMouseOverProxy = e.proxy(this, "_onMouseOver"),
+                        this._onMouseOutProxy = e.proxy(this, "_onMouseOut");
+                        for (var s in this.stateHitAreas) {
+                            this.stateHitAreas[s].toFront();
+                            e(this.stateHitAreas[s].node).bind("mouseout", this._onMouseOutProxy);
+                            e(this.stateHitAreas[s].node).bind("click", this._onClickProxy);
+                            e(this.stateHitAreas[s].node).bind("mouseover", this._onMouseOverProxy)
+                        }
+                    },
+                    _initCreateLabels: function() {
+                        var t = this.paper;
+                        var n = ["VT", "NH", "MA", "RI", "CT", "NJ", "DE", "MD"];
+                        var r = 860;
+                        var i = 220;
+                        var s = this.options.labelWidth;
+                        var o = this.options.labelHeight;
+                        var u = this.options.labelGap;
+                        var a = this.options.labelRadius;
+                        var f = s / this.scale;
+                        var l = o / this.scale;
+                        var c = (s + u) / this.scale;
+                        var h = (o + u) / this.scale * .5;
+                        var p = a / this.scale;
+                        var d = this.options.labelBackingStyles;
+                        var v = this.options.labelTextStyles;
+                        var m = {};
+                        for (var g = 0, y, b, w; g < n.length; ++g) {
+                            w = n[g];
+                            y = (g + 1) % 2 * c + r;
+                            b = g * h + i;
+                            m = {};
+                            if (this.options.stateSpecificLabelBackingStyles[w]) {
+                                e.extend(m, d, this.options.stateSpecificLabelBackingStyles[w])
+                            } else {
+                                m = d
+                            }
+                            this.labelShapes[w] = t.rect(y, b, f, l, p).attr(m);
+                            m = {};
+                            if (this.options.stateSpecificLabelTextStyles[w]) {
+                                e.extend(m, v, this.options.stateSpecificLabelTextStyles[w])
+                            } else {
+                                e.extend(m, v)
+                            }
+                            if (m["font-size"]) {
+                                m["font-size"] = parseInt(m["font-size"]) / this.scale + "px"
+                            }
+                            this.labelTexts[w] = t.text(y + f / 2, b + l / 2, w).attr(m);
+                            this.labelHitAreas[w] = t.rect(y, b, f, l, p).attr({
+                                fill: "#000",
+                                "stroke-width": 0,
+                                opacity: 0,
+                                cursor: "pointer"
+                            });
+                            this.labelHitAreas[w].node.dataState = w
+                        }
+                        for (var w in this.labelHitAreas) {
+                            this.labelHitAreas[w].toFront();
+                            e(this.labelHitAreas[w].node).bind("mouseout", this._onMouseOutProxy);
+                            e(this.labelHitAreas[w].node).bind("click", this._onClickProxy);
+                            e(this.labelHitAreas[w].node).bind("mouseover", this._onMouseOverProxy)
+                        }
+                    },
+                    _getStateFromEvent: function(e) {
+                        var t = e.target && e.target.dataState || e.dataState;
+                        return this._getState(t)
+                    },
+                    _getState: function(e) {
+                        var t = this.stateShapes[e];
+                        var n = this.stateHitAreas[e];
+                        var r = this.labelShapes[e];
+                        var i = this.labelTexts[e];
+                        var s = this.labelHitAreas[e];
+                        return {
+                            shape: t,
+                            hitArea: n,
+                            name: e,
+                            labelBacking: r,
+                            labelText: i,
+                            labelHitArea: s
+                        }
+                    },
+                    _onMouseOut: function(e) {
+                        var t = this._getStateFromEvent(e);
+                        if (!t.hitArea) {
+                            return
+                        }
+                        return !this._triggerEvent("mouseout", e, t)
+                    },
+                    _defaultMouseOutAction: function(t) {
+                        var n = {};
+                        if (this.options.stateSpecificStyles[t.name]) {
+                            e.extend(n, this.options.stateStyles, this.options.stateSpecificStyles[t.name])
+                        } else {
+                            n = this.options.stateStyles
+                        }
+                        t.shape.animate(n, this.options.stateHoverAnimation);
+                        if (t.labelBacking) {
+                            var n = {};
+                            if (this.options.stateSpecificLabelBackingStyles[t.name]) {
+                                e.extend(n, this.options.labelBackingStyles, this.options.stateSpecificLabelBackingStyles[t.name])
+                            } else {
+                                n = this.options.labelBackingStyles
+                            }
+                            t.labelBacking.animate(n, this.options.stateHoverAnimation)
+                        }
+                    },
+                    _onClick: function(e) {
+                        var t = this._getStateFromEvent(e);
+                        if (!t.hitArea) {
+                            return
+                        }
+                        return !this._triggerEvent("click", e, t)
+                    },
+                    _onMouseOver: function(e) {
+                        var t = this._getStateFromEvent(e);
+                        if (!t.hitArea) {
+                            return
+                        }
+                        return !this._triggerEvent("mouseover", e, t)
+                    },
+                    _defaultMouseOverAction: function(t) {
+                        this.bringShapeToFront(t.shape);
+                        this.paper.safari();
+                        var n = {};
+                        if (this.options.stateSpecificHoverStyles[t.name]) {
+                            e.extend(n, this.options.stateHoverStyles, this.options.stateSpecificHoverStyles[t.name])
+                        } else {
+                            n = this.options.stateHoverStyles
+                        }
+                        t.shape.animate(n, this.options.stateHoverAnimation);
+                        if (t.labelBacking) {
+                            var n = {};
+                            if (this.options.stateSpecificLabelBackingHoverStyles[t.name]) {
+                                e.extend(n, this.options.labelBackingHoverStyles, this.options.stateSpecificLabelBackingHoverStyles[t.name])
+                            } else {
+                                n = this.options.labelBackingHoverStyles
+                            }
+                            t.labelBacking.animate(n, this.options.stateHoverAnimation)
+                        }
+                    },
+                    _triggerEvent: function(t, n, r) {
+                        var i = r.name;
+                        var s = false;
+                        var o = e.Event("usmap" + t + i);
+                        o.originalEvent = n;
+                        if (this.options[t + "State"][i]) {
+                            s = this.options[t + "State"][i](o, r) === false
+                        }
+                        if (o.isPropagationStopped()) {
+                            this.element.trigger(o, [r]);
+                            s = s || o.isDefaultPrevented()
+                        }
+                        if (!o.isPropagationStopped()) {
+                            var u = e.Event("usmap" + t);
+                            u.originalEvent = n;
+                            if (this.options[t]) {
+                                s = this.options[t](u, r) === false || s
+                            }
+                            if (!u.isPropagationStopped()) {
+                                this.element.trigger(u, [r]);
+                                s = s || u.isDefaultPrevented()
+                            }
+                        }
+                        if (!s) {
+                            switch (t) {
+                            case "mouseover":
+                                this._defaultMouseOverAction(r);
+                                break;
+                            case "mouseout":
+                                this._defaultMouseOutAction(r);
+                                break
+                            }
+                        }
+                        return !s
+                    },
+                    trigger: function(e, t, n) {
+                        t = t.replace("usmap", "");
+                        e = e.toUpperCase();
+                        var r = this._getState(e);
+                        this._triggerEvent(t, n, r)
+                    },
+                    bringShapeToFront: function(e) {
+                        if (this.topShape) {
+                            e.insertAfter(this.topShape)
+                        }
+                        this.topShape = e
+                    }
+                };
+                var c = [];
+                s(e, "usmap", l, c)
+            })(jQuery, document, window, Raphael)
+            campaignTrail_temp.cyoa = true;
+            e = campaignTrail_temp
+            e.noCounter = 0
+            const MASTER_QUESTIONS = campaignTrail_temp.questions_json.slice();
+            function CYCLE_QUESTION(new_q){
+                return MASTER_QUESTIONS.find(q => q && q.pk === new_q) || null;
+            }
+            function shuffleArray(array) {
+              for (let i = array.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [array[i], array[j]] = [array[j], array[i]];
+              }
+              return array;
+            }
+            e = campaignTrail_temp;
+            e.multiple_endings = true;
+            e.congEVs = false
+            e.ElectionPopup = "No, not yet.";
+            campaignTrail_temp.global_parameter_json [0]["fields"].question_count = "7"
+            campaignTrail_temp.candidate_image_url = 'https://thecampaigntrail.net/static/images/1788/washington.png';
+            campaignTrail_temp.candidate_last_name = 'Washington';
+            campaignTrail_temp.player_answers = [];
+            campaignTrail_temp.player_visits = [];
+            campaignTrail_temp.answer_feedback_flg = 1;
+            campaignTrail_temp.game_start_logging_id = '3668734';
+            campaignTrail_temp.running_mate_image_url = 'https://thecampaigntrail.net/static/images/1788/martha.png';
+            campaignTrail_temp.running_mate_last_name = '';
+            campaignTrail_temp.running_mate_state_id = '352';
+            var CYCLEABLE_QUESTIONS_NUM = [6] // Add the Q num, no need to offset by 1
+            var CYCLEABLE_QUESTIONS_IDS = [23423459, 23423480, 23423487, 23423494] // Add the Q IDs you want cycled.
+            var CYCLED_QUESTION
+            var Q_ACCESS = 0
+            shuffleArray(CYCLEABLE_QUESTIONS_IDS)
+            CYCLEABLE_QUESTIONS_NUM.forEach(q =>{
+                campaignTrail_temp.questions_json[q-1] = CYCLE_QUESTION(CYCLEABLE_QUESTIONS_IDS[Q_ACCESS]);
+                console.log("Q", q, " set to be: ", CYCLEABLE_QUESTIONS_IDS[Q_ACCESS])
+                Q_ACCESS += 1
+            });
+            const originalElectionNight = electionNight;
+            electionNight = function(type = 'general', timestep = 10, states = []) {
+                if (!e.congEVs) {
+                    e.congEVs = true;
+                    if (e.player_answers.includes(5497)) {
+                        congressionalEVSystemManual(1010, 8, 7);
+                    }
+                    if (e.player_answers.includes(5392)) {
+                        congressionalEVSystemManual(1008, 9, 3);
+                    } else if (e.player_answers.includes(5400)) {
+                        congressionalEVSystemManual(1008, 6, 6);
+                    } else if (e.player_answers.includes(5404)) {
+                        congressionalEVSystemManual(1008, 9, 3);
+                    } else if (e.player_answers.includes(5503)) {
+                        congressionalEVSystem(1009, {
+                            200: 0.9,
+                            201: 1.1
+                        });
+                    }
+                    if (window.initializeCustomEVs) {
+                        window.initializeCustomEVs();
+                    }
+                    forcePatchFinalTable();
+                }
+                originalElectionNight(type, timestep, states);
+            };
+            generateCandidateList = function(cands, results, stateResults, total, statesHaveEVs) {
+              if (!cands || !results || total == null) return "";
+              return cands.map((f) => {
+                const candResult = results.find((g) => g.candidate === f.candidate)
+                  || { electoral_votes: 0, popular_votes: 0 };
+                let candEVs = candResult.electoral_votes;
+                const candPVs = candResult.popular_votes;
+                const candPVP = total > 0 ? ((candPVs / total) * 100).toFixed(1) : "0.0";
+                const hasNoVotes = stateResults.every(
+                  (st) => st.result.every(
+                    (c) => (c.candidate !== f.candidate) || (c.votes === 0 && c.electoral_votes === 0)
+                  )
+                );
+                let showCandidate = !hasNoVotes;
+                if (f.candidate === 202) {
+                    showCandidate = !stateResults.every(st => st.result.every(c => c.candidate !== 201 || (c.votes === 0)));
+                } else if (f.candidate === 203) {
+                    showCandidate = !stateResults.every(st => st.result.every(c => c.candidate !== 200 || (c.votes === 0)));
+                }
+                return !showCandidate ? '' : `
+                  <li>
+                    <span style="color:${f.color}; background-color:${f.color}">--</span>
+                      ${f.last_name}: ${statesHaveEVs ? `${formatNumbers(candEVs)} / ` : ""}${candPVP}%
+                  </li>
+                `;
+              }).join("");
+            };
+            var newYorkVoting = 0;
+            cyoAdventure = function(a) {
+                ans = campaignTrail_temp.player_answers[campaignTrail_temp.player_answers.length-1];
+                e.noCounter += 1
+                if(ans == 23423427 || ans == 23423434 || ans == 23423441 || ans == 23423483){
+                    newYorkVoting += 1;
+                }
+                if (newYorkVoting == 4) {
+                clintonEVs += 8;
+                campaignTrail_temp.states_json = [
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1000,
+                    "fields": {
+                        "name": "Connecticut",
+                        "abbr": "CT",
+                        "electoral_votes": 7,
+                        "popular_votes": 0,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1001,
+                    "fields": {
+                        "name": "Delaware",
+                        "abbr": "DE",
+                        "electoral_votes": 3,
+                        "popular_votes": 685,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1002,
+                    "fields": {
+                        "name": "Georgia",
+                        "abbr": "GA",
+                        "electoral_votes": 5,
+                        "popular_votes": 0,
+                        "poll_closing_time": 60,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1004,
+                    "fields": {
+                        "name": "Maryland",
+                        "abbr": "MD",
+                        "electoral_votes": 8,
+                        "popular_votes": 8472,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1005,
+                    "fields": {
+                        "name": "Massachusetts",
+                        "abbr": "MA",
+                        "electoral_votes": 10,
+                        "popular_votes": 8403,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1006,
+                    "fields": {
+                        "name": "New Hampshire",
+                        "abbr": "NH",
+                        "electoral_votes": 5,
+                        "popular_votes": 1893,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1007,
+                    "fields": {
+                        "name": "New Jersey",
+                        "abbr": "NJ",
+                        "electoral_votes": 6,
+                        "popular_votes": 0,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1008,
+                    "fields": {
+                        "name": "New York",
+                        "abbr": "NY",
+                        "electoral_votes": 8,
+                        "popular_votes": 0,
+                        "poll_closing_time": 180,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1009,
+                    "fields": {
+                        "name": "North Carolina",
+                        "abbr": "NC",
+                        "electoral_votes": 0,
+                        "popular_votes": 0,
+                        "poll_closing_time": 90,
+                        "winner_take_all_flg": 1,
+                        "election": 24
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1010,
+                    "fields": {
+                        "name": "Pennsylvania",
+                        "abbr": "PA",
+                        "electoral_votes": 10,
+                        "popular_votes": 7630,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1011,
+                    "fields": {
+                        "name": "Rhode Island",
+                        "abbr": "RI",
+                        "electoral_votes": 0,
+                        "popular_votes": 0,
+                        "poll_closing_time": 120,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1012,
+                    "fields": {
+                        "name": "South Carolina",
+                        "abbr": "SC",
+                        "electoral_votes": 7,
+                        "popular_votes": 0,
+                        "poll_closing_time": 60,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                },
+                {
+                    "model": "campaign_trail.state",
+                    "pk": 1015,
+                    "fields": {
+                        "name": "Virginia",
+                        "abbr": "VA",
+                        "electoral_votes": 12,
+                        "popular_votes": 6377,
+                        "poll_closing_time": 60,
+                        "winner_take_all_flg": 1,
+                        "election": 0
+                    }
+                }
+                ];
+                }
+                if (ans == 23423434) {
+                    miltonEVs -= 1;
+                    clintonEVs += 1;
+                }
+                if (ans == 23423441) {
+                    jayEVs -= 1;
+                    clintonEVs += 1;
+                }
+                if (ans == 23423448) {
+                    adamsEVs -= 33;
+                    lincolnEVs += 8;
+                    jayEVs += 9;
+                    hancockEVs += 7;
+                    clintonEVs += 6;
+                    huntingtonEVs += 3;
+                }
+                if (ans == 23423450) {
+                    adamsEVs -= 33;
+                    lincolnEVs += 2;
+                    jayEVs += 9;
+                    hancockEVs += 11;
+                    clintonEVs += 6;
+                    huntingtonEVs += 5;
+                }
+                if (ans == 23423483) {
+                    if (adamsEVs >= 3) {
+                        adamsEVs -= 3;
+                        clintonEVs += 3;
+                    }
+                    else {
+                        adamsEVs -= adamsEVs;
+                        clintonEVs += adamsEVs;
+                    }
+                }
+            }
+            var originalEnd;
+            congressionalEVSystem = (statePK, bias = {}) => {
+                const stateIndex = e.states_json.findIndex(f => f.pk === statePK);
+                if (stateIndex === -1) return null;
+                const state = e.states_json[stateIndex];
+                const electoralVoteCount = state.fields.electoral_votes;
+                const sMI = e.final_state_results.findIndex(f => f.state === statePK);
+                if (sMI === -1) return null;
+                const results = e.final_state_results[sMI].result;
+                if (!results || !results.length) return null;
+                const oldEVsByCandidate = {};
+                results.forEach(r => {
+                    oldEVsByCandidate[r.candidate] = r.electoral_votes || 0;
+                });
+                const getPopularVotes = (r) =>
+                    r.popular_votes ??
+                    r.votes ??
+                    r.vote_count ??
+                    r.raw_votes ??
+                    0;
+                const weightedVotes = results.map(r => {
+                    const raw = getPopularVotes(r);
+                    const multiplier = bias[r.candidate] ?? 1;
+                    return {
+                        candidate: r.candidate,
+                        votes: raw * multiplier
+                    };
+                });
+                const totalVotes = weightedVotes.reduce((sum, r) => sum + r.votes, 0);
+                if (totalVotes <= 0) return null;
+                const allocations = weightedVotes.map(r => {
+                    const exact = (r.votes / totalVotes) * electoralVoteCount;
+                    const base = Math.floor(exact);
+                    const remainder = exact - base;
+                    return {
+                        candidate: r.candidate,
+                        base,
+                        remainder
+                    };
+                });
+                let assigned = allocations.reduce((sum, a) => sum + a.base, 0);
+                let remaining = electoralVoteCount - assigned;
+                allocations.sort((a, b) => b.remainder - a.remainder);
+                for (let i = 0; i < remaining; i++) {
+                    allocations[i].base += 1;
+                }
+                allocations.forEach(a => {
+                    const r = results.find(x => x.candidate === a.candidate);
+                    if (r) r.electoral_votes = a.base;
+                });
+                const delta = {};
+                allocations.forEach(a => {
+                    const oldEV = oldEVsByCandidate[a.candidate] || 0;
+                    const newEV = a.base;
+                    const diff = newEV - oldEV;
+                    if (e.final_overall_results) {
+                        const overall = e.final_overall_results.find(f => f.candidate === a.candidate);
+                        if (overall) {
+                            overall.electoral_votes += diff;
+                        }
+                    }
+                    delta[a.candidate] = diff;
+                });
+                return delta;
+            };
+            congressionalEVSystemManual = (statePK, ...evSplit) => {
+                const stateIndex = e.states_json.findIndex(f => f.pk === statePK);
+                if (stateIndex === -1) return null;
+                const state = e.states_json[stateIndex];
+                const electoralVoteCount = state.fields.electoral_votes;
+                const sMI = e.final_state_results.findIndex(f => f.state === statePK);
+                if (sMI === -1) return null;
+                const results = e.final_state_results[sMI].result;
+                if (!results || !results.length) return null;
+                const requestedTotal = evSplit.reduce((sum, n) => sum + (Number(n) || 0), 0);
+                if (requestedTotal !== electoralVoteCount) {
+                    console.warn(
+                        `EV split mismatch for state ${statePK}: got ${requestedTotal}, expected ${electoralVoteCount}`
+                    );
+                    return null;
+                }
+                const oldEVsByCandidate = {};
+                results.forEach(r => {
+                    oldEVsByCandidate[r.candidate] = r.electoral_votes || 0;
+                });
+                const delta = {};
+                results.forEach((r, i) => {
+                    const newEV = Number(evSplit[i]) || 0;
+                    const oldEV = oldEVsByCandidate[r.candidate] || 0;
+                    const diff = newEV - oldEV;
+                    r.electoral_votes = newEV;
+                    if (e.final_overall_results) {
+                        const overall = e.final_overall_results.find(f => f.candidate === r.candidate);
+                        if (overall) {
+                            overall.electoral_votes += diff;
+                        }
+                    }
+                    delta[r.candidate] = diff;
+                });
+                return delta;
+            };
+            var adamsEVs = 34;
+            var jayEVs = 9;
+            var harrisonEVs = 6;
+            var rutledgeEVs = 6;
+            var hancockEVs = 4;
+            var clintonEVs = 2;
+            var huntingtonEVs = 2;
+            var miltonEVs = 2;
+            var armstrongEVs = 1;
+            var lincolnEVs = 1;
+            var telfairEVs = 1;
+            function readScopedVar(name, fallback = 0) {
+                try {
+                    return Function(`
+                        try {
+                            return typeof ${name} !== "undefined" ? ${name} : ${JSON.stringify(fallback)};
+                        } catch (e) {
+                            return ${JSON.stringify(fallback)};
+                        }
+                    `)();
+                } catch (e) {
+                    return fallback;
+                }
+            }
+                (() => {
+                    if (window.__finalTableHierarchyInstalled) return;
+                    window.__finalTableHierarchyInstalled = true;
+                    window.candidateRunningMateMap = window.candidateRunningMateMap || {
+                        178801: {
+                            children: [
+                                { id: 178807, alwaysShow: false, evVar: "clintonEVs",    name: "George Clinton",    color_hex: "#0000ff" },
+                            ]
+                        },
+                        0: {
+                            children: [
+                                { id: 178802, alwaysShow: false, evVar: "adamsEVs",      name: "John Adams",         color_hex: "#ff0000" },
+                                { id: 178803, alwaysShow: false, evVar: "jayEVs",        name: "John Jay",           color_hex: "#ff0000" },
+                                { id: 178804, alwaysShow: false, evVar: "harrisonEVs",   name: "Robert Harrison",     color_hex: "#ff0000" },
+                                { id: 178805, alwaysShow: false, evVar: "rutledgeEVs",   name: "John Rutledge",       color_hex: "#ff0000" },
+                                { id: 178806, alwaysShow: false, evVar: "hancockEVs",    name: "John Hancock",        color_hex: "#ff0000" },
+                                { id: 178808, alwaysShow: false, evVar: "huntingtonEVs", name: "Samuel Huntington",   color_hex: "#ff0000" },
+                                { id: 178809, alwaysShow: false, evVar: "miltonEVs",     name: "John Milton",         color_hex: "#ff0000" },
+                                { id: 178810, alwaysShow: false, evVar: "armstrongEVs",  name: "James Armstrong",     color_hex: "#ff0000" },
+                                { id: 178811, alwaysShow: false, evVar: "lincolnEVs",    name: "Benjamin Lincoln",    color_hex: "#ff0000" },
+                                { id: 178812, alwaysShow: false, evVar: "telfairEVs",    name: "Edward Telfair",      color_hex: "#ff0000" },
+                            ]
+                        }
+                    };
+                    function normalizeParent(parentId) {
+                        parentId = Number(parentId);
+                        if (!window.candidateRunningMateMap[parentId]) {
+                            window.candidateRunningMateMap[parentId] = { children: [] };
+                        }
+                        if (!Array.isArray(window.candidateRunningMateMap[parentId].children)) {
+                            window.candidateRunningMateMap[parentId].children = [];
+                        }
+                        return window.candidateRunningMateMap[parentId];
+                    }
+                    function findChildEntry(parentId, childId) {
+                        const parent = normalizeParent(parentId);
+                        childId = Number(childId);
+                        return parent.children.find(c => Number(c.id) === childId) || null;
+                    }
+                    window.setRunningMateEV = function(parentId, childId, ev) {
+                        parentId = Number(parentId);
+                        childId = Number(childId);
+                        ev = Number(ev) || 0;
+                        const parent = normalizeParent(parentId);
+                        let child = findChildEntry(parentId, childId);
+                        if (!child) {
+                            child = { id: childId, alwaysShow: false, ev: 0, name: `Candidate ${childId}`, color_hex: "#888888" };
+                            parent.children.push(child);
+                        }
+                        child.ev = ev;
+                        if (window.forcePatchFinalTable) window.forcePatchFinalTable();
+                    };
+                    window.addRunningMate = function(parentId, childId, ev = 0, alwaysShow = false, name = null, color_hex = null) {
+                        parentId = Number(parentId);
+                        childId = Number(childId);
+                        ev = Number(ev) || 0;
+                        const parent = normalizeParent(parentId);
+                        let child = findChildEntry(parentId, childId);
+                        if (child) {
+                            child.ev = ev;
+                            child.alwaysShow = !!alwaysShow;
+                            if (name != null) child.name = name;
+                            if (color_hex != null) child.color_hex = color_hex;
+                        } else {
+                            parent.children.push({
+                                id: childId,
+                                alwaysShow: !!alwaysShow,
+                                ev,
+                                name: name || `Candidate ${childId}`,
+                                color_hex: color_hex || "#888888"
+                            });
+                        }
+                        if (window.forcePatchFinalTable) window.forcePatchFinalTable();
+                    };
+                    window.removeRunningMate = function(parentId, childId) {
+                        const parent = normalizeParent(parentId);
+                        childId = Number(childId);
+                        parent.children = parent.children.filter(c => Number(c.id) !== childId);
+                        if (window.forcePatchFinalTable) window.forcePatchFinalTable();
+                    };
+                    function getCandidateMeta(candidateId) {
+                        if (!window.e || !Array.isArray(e.candidate_json)) return null;
+                        const idx = e.candidate_json.findIndex(c => c.pk == candidateId);
+                        return idx >= 0 ? e.candidate_json[idx].fields : null;
+                    }
+                    function getDisplayMeta(candidateId, childEntry = null) {
+                        const real = getCandidateMeta(candidateId);
+                        if (real) {
+                            return {
+                                name: `${real.first_name} ${real.last_name}`,
+                                color_hex: real.color_hex || "#000"
+                            };
+                        }
+                        return {
+                            name: childEntry?.name || `Candidate ${candidateId}`,
+                            color_hex: childEntry?.color_hex || "#888888"
+                        };
+                    }
+                    function getResultRow(candidateId) {
+                        if (!window.e || !Array.isArray(e.final_overall_results)) return null;
+                        return e.final_overall_results.find(r => r.candidate == candidateId);
+                    }
+                    function ensureParentRow(candidateId, templateId = null) {
+                        let row = getResultRow(candidateId);
+                        if (row) return row;
+                        const template =
+                            (templateId != null && getResultRow(templateId)) ||
+                            (Array.isArray(e.final_overall_results) && e.final_overall_results[0]) ||
+                            { electoral_votes: 0, popular_votes: 0 };
+                        row = JSON.parse(JSON.stringify(template));
+                        row.candidate = Number(candidateId);
+                        row.electoral_votes = Number(row.electoral_votes) || 0;
+                        row.popular_votes = Number(row.popular_votes) || 0;
+                        e.final_overall_results.push(row);
+                        return row;
+                    }
+                    function sortParentIds(parentIds) {
+                        parentIds.sort((a, b) => {
+                            const rowA = getResultRow(a) || { electoral_votes: 0, popular_votes: 0 };
+                            const rowB = getResultRow(b) || { electoral_votes: 0, popular_votes: 0 };
+                            const evDiff = (Number(rowB.electoral_votes) || 0) - (Number(rowA.electoral_votes) || 0);
+                            if (evDiff) return evDiff;
+                            return (Number(rowB.popular_votes) || 0) - (Number(rowA.popular_votes) || 0);
+                        });
+                    }
+                    function childShouldShow(child) {
+                        const ev = getChildDisplayEV(child);
+                        return !!child.alwaysShow || ev > 0;
+                    }
+                    function num(x) {
+                        return Number(x) || 0;
+                    }
+                    window.getBaseCandidateEV = function(candidateId)  {
+                        const row = e.final_overall_results.find(r => r.candidate === candidateId);
+                        return row ? Number(row.electoral_votes) || 0 : 0;
+                    }
+                    function didCandidateWinState(statePK, candidateId) {
+                        if (!window.e || !Array.isArray(e.final_state_results)) return false;
+                        const stateEntry = e.final_state_results.find(s => s.state == statePK);
+                        if (!stateEntry || !Array.isArray(stateEntry.result)) return false;
+                        let winner = null;
+                        let maxVotes = -Infinity;
+                        for (const r of stateEntry.result) {
+                            const votes =
+                                r.popular_votes ??
+                                r.votes ??
+                                r.vote_count ??
+                                r.raw_votes ??
+                                0;
+                            if (votes > maxVotes) {
+                                maxVotes = votes;
+                                winner = r.candidate;
+                            }
+                        }
+                        return winner == candidateId;
+                    }
+                    function getDisplayEVs() {
+                        return {
+                            parents: {
+                                0: 69,
+                                178801: 0
+                            },
+                            children: {
+                                178802: Math.max(0, num(adamsEVs)),
+                                178803: Math.max(0, num(jayEVs)),
+                                178804: Math.max(0, num(harrisonEVs)),
+                                178805: Math.max(0, num(rutledgeEVs)),
+                                178806: Math.max(0, num(hancockEVs)),
+                                178807: Math.max(0, num(clintonEVs)),
+                                178808: Math.max(0, num(huntingtonEVs)),
+                                178809: Math.max(0, num(miltonEVs)),
+                                178810: Math.max(0, num(armstrongEVs)),
+                                178811: Math.max(0, num(lincolnEVs)),
+                                178812: Math.max(0, num(telfairEVs))
+                            }
+                        };
+                    }
+                    window.getDisplayEVs = getDisplayEVs;
+                	window.initializeCustomEVs = function() {
+                        return;
+                    };
+                    window.getEndingEVs = function () {
+                        const evs = getDisplayEVs();
+                        return {
+                            W:   Number(evs.parents[0]) || 0,
+                            AF:  Number(evs.parents[178801]) || 0,
+                            Jay: Number(evs.children[178802]) || 0,
+                            Har: Number(evs.children[178803]) || 0,
+                            Rut: Number(evs.children[178804]) || 0,
+                            Han: Number(evs.children[178805]) || 0,
+                            Cli: Number(evs.children[178806]) || 0,
+                            Hun: Number(evs.children[178807]) || 0,
+                            Mil: Number(evs.children[178808]) || 0,
+                            Arm: Number(evs.children[178809]) || 0,
+                            Lin: Number(evs.children[178810]) || 0,
+                            Tel: Number(evs.children[178811]) || 0
+                        };
+                    };
+                    function getParentDisplayEV(parentId) {
+                        const evs = getDisplayEVs();
+                        if (parentId in evs.parents) return num(evs.parents[parentId]);
+                        const row = getResultRow(parentId);
+                        return row ? num(row.electoral_votes) : 0;
+                    }
+                    function getChildDisplayEV(child) {
+                        const childId = num(child.id);
+                        const evs = getDisplayEVs();
+                        if (childId in evs.children) return num(evs.children[childId]);
+                        return num(child.ev);
+                    }
+                    function buildRowsHtml() {
+                        if (!window.e || !Array.isArray(e.final_overall_results)) return "";
+                        let totalPopularVotes = e.final_overall_results.reduce(
+                            (sum, row) => sum + (Number(row.popular_votes) || 0),
+                            0
+                        );
+                        if (totalPopularVotes <= 0) totalPopularVotes = 1;
+                        const map = window.candidateRunningMateMap || {};
+                        const parentIds = Object.keys(map).map(Number);
+                        for (const parentId of parentIds) {
+                            ensureParentRow(parentId);
+                        }
+                        sortParentIds(parentIds);
+                        let html = "";
+                        for (const parentId of parentIds) {
+                            const parentMeta = getCandidateMeta(parentId);
+                            if (!parentMeta) continue;
+                            const parentRow = ensureParentRow(parentId);
+                            const parentName = `${parentMeta.first_name} ${parentMeta.last_name}`;
+                            const parentColor = parentMeta.color_hex || "#000";
+                            const parentEV = getParentDisplayEV(parentId);
+                            const parentPV = Number(parentRow.popular_votes) || 0;
+                            const parentPct = ((parentPV / totalPopularVotes) * 100).toFixed(1);
+                            const visibleChildren = normalizeParent(parentId).children.filter(childShouldShow);
+                            const rowspan = visibleChildren.length + 1;
+                            html += `
+                                <tr>
+                                    <td style="text-align:left; vertical-align:top;">
+                                        <div>
+                                            <span style="background-color:${parentColor}; color:${parentColor};">----</span>
+                                            ${parentName}
+                                        </div>
+                                    </td>
+                                    <td>${parentEV}</td>
+                                    <td rowspan="${rowspan}" style="vertical-align:middle;">${parentPV.toLocaleString()}</td>
+                                    <td rowspan="${rowspan}" style="vertical-align:middle;">${parentPct}%</td>
+                                </tr>
+                            `;
+                            for (const child of visibleChildren) {
+                                const childId = Number(child.id);
+                                const childDisplay = getDisplayMeta(childId, child);
+                                const childEV = getChildDisplayEV(child);
+                                html += `
+                                    <tr>
+                                        <td style="text-align:left; padding-left:20px; vertical-align:top;">
+                                            <div>
+                                                <span style="background-color:${childDisplay.color_hex}; color:${childDisplay.color_hex};">----</span>
+                                                ${childDisplay.name}
+                                            </div>
+                                        </td>
+                                        <td>${childEV}</td>
+                                    </tr>
+                                `;
+                            }
+                        }
+                        return html;
+                    }
+                    function patchFinalTable() {
+                        if (!window.e || !Array.isArray(e.final_overall_results) || !Array.isArray(e.candidate_json)) {
+                            return;
+                        }
+                        const table = document.querySelector(".final_results_table");
+                        if (!table) return;
+                        const ths = table.querySelectorAll("th");
+                        const evHeader = ths[1] ? ths[1].textContent : "Electoral Votes";
+                        const rowsHtml = buildRowsHtml();
+                        if (table.dataset.ctHierarchySig === rowsHtml) return;
+                        table.dataset.ctHierarchySig = rowsHtml;
+                        table.innerHTML = `
+                            <tbody>
+                                <tr>
+                                    <th>Candidate</th>
+                                    <th>${evHeader}</th>
+                                    <th>Popular Votes</th>
+                                    <th>Popular Vote %</th>
+                                </tr>
+                                ${rowsHtml}
+                            </tbody>
+                        `;
+                    }
+                    window.forcePatchFinalTable = patchFinalTable;
+                    window.__finalTableHierarchyWatcher = setInterval(() => {
+                        try {
+                            patchFinalTable();
+                        } catch (err) {
+                            console.error("final table hierarchy patch failed:", err);
+                        }
+                    }, 1);
+                    window.stopFinalTableWatcher = () => {
+                        clearInterval(window.__finalTableHierarchyWatcher);
+                        delete window.__finalTableHierarchyWatcher;
+                        delete window.__finalTableHierarchyInstalled;
+                    };
+                    console.log("Final table hierarchy watcher installed.");
+                })();
+            construct = (a = 1) => {
+                let html;
+                html = e.pages;
+                endingConstructor = (a = 1) => {
+                    originalEnd = $("#final_results_description")[0].innerHTML;
+                    $("#final_results_description")[0].innerHTML = construct(a);
+                }
+                return html
+            }
+            endingPicker = (out, totv, aa, quickstats) => {
+            const secondPlaceCandidates = [
+                { key: "adams", value: adamsEVs },
+                { key: "lincoln", value: lincolnEVs },
+                { key: "hancock", value: hancockEVs },
+                { key: "clinton", value: clintonEVs }
+            ].sort((a, b) => b.value - a.value);
+            const secondPlace = secondPlaceCandidates[0].key;
+            if (secondPlace === "adams") {
+                e.pages = "<h3>Congratulations, you have been made a President.</h3><p>The Electoral College meets on February 4, 1789, but it is not until April that Congress is finally able to achieve a quorum to certify the results. On the 14th, Charles Thomson, Secretary of Congress, rides onto Mount Vernon. Standing in your banquet hall, surrounded by your slaves and trophies taken from various tribes, he informs you that you have been unanimously elected. You shall be called upon to preserve a government allegedly created to acknowledge certain inalienable truths: That all men are created equal, endowed by their Creator with certain unalienable Rights.</p><p>The messiness of this Nation’s founding will be forgotten. Few shall care to remember the circumstances that led you to agree to become this Nation’s first executive nor your own human failings. Though you are loathe to clearly indicate your intentions, you shall find that every action you take sets precedent for this untested office, each thoughtless gesture and careless stumble echoing through the annals of history.</p><p>After two terms, you shall go into retirement, whereupon your unhappy vice president, John Adams, shall be forced to contend with the many unresolved questions you left him. In your silence and unknowability, you shall seem to all your Nation as a God. Others will need to do the harder work—governing as men.</p>";
+            } else if (secondPlace === "lincoln") {
+                e.pages = "<h3>Congratulations, you have been made a President.</h3><p>The Electoral College meets on February 4, 1789, but it is not until April that Congress is finally able to achieve a quorum to certify the results. On the 14th, Charles Thomson, Secretary of Congress, rides onto Mount Vernon. Standing in your banquet hall, surrounded by your slaves and trophies taken from various tribes, he informs you that you have been unanimously elected. You shall be called upon to preserve a government allegedly created to acknowledge certain inalienable truths: That all men are created equal, endowed by their Creator with certain unalienable Rights.</p><p>The messiness of this Nation’s founding will be forgotten. Few shall care to remember the circumstances that led you to agree to become this Nation’s first executive nor your own human failings. Though you are loathe to clearly indicate your intentions, you shall find that every action you take sets precedent for this untested office, each thoughtless gesture and careless stumble echoing through the annals of history. </p><p>After two terms, you shall go into retirement, whereupon Thomas Jefferson, unhappy idealist, shall be forced to contend with the many unresolved questions you left him. In your silence and unknowability, you shall seem to all your Nation as a God. Others will need to do the harder work—governing as men.</p>";
+            } else if (secondPlace === "hancock") {
+                e.pages = "<h3>Congratulations, you have been made a President.</h3><p>The Electoral College meets on February 4, 1789, but it is not until April that Congress is finally able to achieve a quorum to certify the results. On the 14th, Charles Thomson, Secretary of Congress, rides onto Mount Vernon. Standing in your banquet hall, surrounded by your slaves and trophies taken from various tribes, he informs you that you have been unanimously elected. You shall be called upon to preserve a government allegedly created to acknowledge certain inalienable truths: That all men are created equal, endowed by their Creator with certain unalienable Rights.</p><p>The messiness of this Nation’s founding will be forgotten. Few shall care to remember the circumstances that led you to agree to become this Nation’s first executive nor your own human failings, particularly your unwise elevation of John Hancock, whose death in 1793 shall spark a crisis. Though you are loathe to clearly indicate your intentions, you shall find that every action you take sets precedent for this untested office, each thoughtless gesture and careless stumble echoing through the annals of history. </p><p>After two terms, you shall go into retirement, whereupon the miserable John Jay shall be forced to contend with the many unresolved questions you left him. In your silence and unknowability, you shall seem to all your Nation as a God. Others will need to do the harder work—governing as men.</p>";
+            } else if (secondPlace === "clinton") {
+                e.pages = "<h3>Congratulations, you have been made a President.</h3><p>The Electoral College meets on February 4, 1789, but it is not until April that Congress is finally able to achieve a quorum to certify the results. On the 14th, Charles Thomson, Secretary of Congress, rides onto Mount Vernon. Standing in your banquet hall, surrounded by your slaves and trophies taken from various tribes, he informs you that while you have been unanimously elected, a most unexpected development has occurred—George Clinton, Anti-Federalist, has become your vice president.</p><p>The elevation of this man shall force you to Earth, to govern not as a distant God but to defend the real inadequacies at the heart of the Constitution and the contradictions in a government that professes equality for all while giving grace to a narrow few. Though each of your actions set precedent, the need for you to justify yourself shall make them appear not as  wise and divinely inspired, but an accident of history.</p><p>You shall retire after a single term. A fierce contest between John Adams and George Clinton shall result in Clinton’s narrow victory. As he inaugurates a Second Constitutional Convention, you and all your contemporaries shall be exposed as no more than creatures of your era, no more special than any generation before or after.</p>";
+            } else if (out === "win") {
+                e.pages = "<h3>Congratulations, you have been made a President.</h3><p>The Electoral College meets on February 4, 1789, but it is not until April that Congress is finally able to achieve a quorum to certify the results. On the 14th, Charles Thomson, Secretary of Congress, rides onto Mount Vernon. Standing in your banquet hall, surrounded by your slaves and trophies taken from various tribes, he informs you that you have been unanimously elected. You shall be called upon to preserve a government allegedly created to acknowledge certain inalienable truths: That all men are created equal, endowed by their Creator with certain unalienable Rights.</p><p>The messiness of this Nation’s founding will be forgotten. Few shall care to remember the circumstances that led you to agree to become this Nation’s first executive nor your own human failings. Though you are loathe to clearly indicate your intentions, you shall find that every action you take sets precedent for this untested office, each thoughtless gesture and careless stumble echoing through the annals of history.</p><p>After two terms, you shall go into retirement. In your silence and unknowability, you shall seem to all your Nation as a God. Others will need to do the harder work—governing as men.</p>";
+            } else {
+                e.pages = "<h3>Something has gone horribly awry.</h3><p>Instead of behaving as a deliberative body, using their best expertise to select a president, it appears that the Electoral College has been staffed by schemers and miscreants who—believing that others would vote for you—have instead used both their Electoral votes to promote their own allies. By astonishing improbability, nearly the entire chamber has cast their ballots for candidates other than yourself. After a day’s ride, an embarrassed Charles Thomson informs you of all this and notes that you will not be the first president after all.</p><p>This humiliation will outrage and scandalize and prove to discredit the efforts of the Constitutional Convention. Several months later, Alexander Hamilton shall organize a second convention, putting in place an even more monarchical and controlling system, even less capable of reform. In 1791, you shall be inaugurated as president for life, though you shall derive little pleasure from the Office and ruminate much on the circumstances that allowed this first constitution to fail.</p>";
+            }
+                return construct(0);
+            }
+            const mapVersion = (typeof oldMapStyle !== 'undefined' && oldMapStyle) ? '1.0.0' : '1.0.1';
+            const mapScript = document.createElement('script');
+            mapScript.src = `../static/js/us-map-${mapVersion}/jquery.usmap_1800.js`;
+            document.head.appendChild(mapScript);
+        }
+    }
+}
+
 // override the A function to remove the "player-only"
 // filter on global and state multipliers, on CTS/NCT/TCT.net
 

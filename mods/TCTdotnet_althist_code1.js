@@ -5,12 +5,27 @@ RecReading = true;
 campaignTrail_temp.modBoxTheme = {
     "header_color": "#002b49",
     "header_text_color": "#ffffff",
-    "description_text_color": "#000000",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
     "description_background_color": "#e3f2fd",
+    "description_text_color": "#000000",
     "main_color": "#bbdefb",
     "secondary_color": "#001a33",
+    "secondary_hover_color": "#263c52",
+    "scrollbar_color": "#001a33 #bbdefb",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #111827",
     "ui_text_color": "#ffffff"
 };
+
+// candidates that skip the running mate selection screen (e.g. 1788)
+const NO_VP_CANDIDATES = new Set([]);
+
+function normalizeId(val) {
+    if (val !== undefined && val !== null && val !== "" && !isNaN(val)) {
+        return Number(val);
+    }
+    return val;
+}
 
 // helper function to update mod credits based on the selected scenario
 updateCredits = function(id) {
@@ -43,15 +58,15 @@ updateCredits = function(id) {
 };
 
 // automatically update credits
-var _election_id = campaignTrail_temp.election_id;
+var _election_id = normalizeId(campaignTrail_temp.election_id);
 try {
     Object.defineProperty(campaignTrail_temp, "election_id", {
         get: function() {
             return _election_id;
         },
         set: function(val) {
-            _election_id = val;
-            updateCredits(val);
+            _election_id = normalizeId(val);
+            updateCredits(_election_id);
         },
         configurable: true,
         enumerable: true
@@ -63,28 +78,100 @@ try {
 // update credits when the election dropdown changes on the start screen
 document.addEventListener("change", function(e) {
     if (e.target && (e.target.id === "election_id" || e.target.name === "election_id")) {
-        _election_id = e.target.value;
-        updateCredits(e.target.value);
+        _election_id = normalizeId(e.target.value);
+        updateCredits(_election_id);
     }
 });
 
 if (typeof $ !== 'undefined') {
     $(document).on("change", "#election_id", function() {
-        _election_id = $(this).val();
-        updateCredits($(this).val());
+        _election_id = normalizeId($(this).val());
+        updateCredits(_election_id);
     });
 }
 
-// check when clicking "Continue"
+// check when clicking "Continue" and track Back navigation on difficulty screen
+var _lastSelectedCandId = null;
+var _goingBackFromDifficulty = false;
+
 document.addEventListener("click", function(e) {
-    if (e.target && (e.target.id === "election_id_button" || e.target.id === "game_start")) {
+    if (!e.target || !e.target.closest) return;
+    if (e.target.closest("#election_id_button, #game_start")) {
         var sel = document.getElementById("election_id");
         if (sel && sel.value) {
-            _election_id = sel.value;
-            updateCredits(sel.value);
+            _election_id = normalizeId(sel.value);
+            updateCredits(_election_id);
+        }
+    } else if (e.target.closest("#candidate_id_button")) {
+        var candSel = document.getElementById("candidate_id");
+        if (candSel && candSel.value) {
+            _lastSelectedCandId = normalizeId(candSel.value);
+            _goingBackFromDifficulty = false;
+        }
+    } else if (e.target.closest("#opponent_selection_id_back")) {
+        var curCand = normalizeId(campaignTrail_temp.candidate_id ?? _lastSelectedCandId);
+        if (NO_VP_CANDIDATES.has(curCand)) {
+            _goingBackFromDifficulty = true;
+        }
+    } else if (e.target.closest("#opponent_selection_id_button")) {
+        var curCandStart = normalizeId(campaignTrail_temp.candidate_id ?? _lastSelectedCandId);
+        if (NO_VP_CANDIDATES.has(curCandStart) && !campaignTrail_temp.running_mate_id) {
+            campaignTrail_temp.running_mate_id = curCandStart;
         }
     }
-});
+}, true);
+
+// Running mate skipper for no-VP / self-VP scenarios (e.g. 1788)
+(function initRunningMateSkipper() {
+    var _skipInProgress = false;
+
+    function isSelfVpCandidate(candId) {
+        if (candId === undefined || candId === null || candId === "") return false;
+        if (NO_VP_CANDIDATES.has(Number(candId))) return true;
+        var pairs = (campaignTrail_temp.running_mate_json || []).filter(function(f) {
+            return f.fields && f.fields.candidate == candId;
+        });
+        return pairs.length === 1 && pairs[0].fields.running_mate == candId;
+    }
+
+    function checkRunningMateScreen() {
+        if (_skipInProgress) return;
+        var candButton = document.getElementById("candidate_id_button");
+        var rmButton = document.getElementById("running_mate_id_button");
+        if (candButton || !rmButton) return;
+
+        var candId = normalizeId(campaignTrail_temp.candidate_id ?? _lastSelectedCandId);
+        if (!isSelfVpCandidate(candId)) return;
+
+        _skipInProgress = true;
+        try {
+            if (_goingBackFromDifficulty) {
+                _goingBackFromDifficulty = false;
+                var rmBack = document.getElementById("running_mate_id_back");
+                if (rmBack) {
+                    rmBack.click();
+                    return;
+                }
+            }
+            var rmSelect = document.getElementById("running_mate_id");
+            if (rmSelect && String(rmSelect.value) !== String(candId)) {
+                rmSelect.value = String(candId);
+            }
+            campaignTrail_temp.running_mate_id = candId;
+            rmButton.click();
+        } finally {
+            setTimeout(function() { _skipInProgress = false; }, 0);
+        }
+    }
+
+    if (typeof MutationObserver !== "undefined") {
+        var target = document.getElementById("game_window") || document.body || document.documentElement;
+        if (target) {
+            var observer = new MutationObserver(checkRunningMateScreen);
+            observer.observe(target, { childList: true, subtree: true });
+        }
+    }
+})();
 
 // this snippet is necessary so mods with custom IDs/PKs can load
 // overwrite realityCheck to support loose equality (==) for string/number comparisons
@@ -97,16 +184,10 @@ window.realityCheck = function(cand, running_mate) {
   return pairs.some((pr) => pr[0] == cand && pr[1] == running_mate);
 };
 
-// sync base election datasets so custom PKs are resolvable
-if (typeof ree !== 'undefined' && ree) {
-  ree.election_json = campaignTrail_temp.election_json;
-  ree.candidate_json = campaignTrail_temp.candidate_json;
-}
-
 // this is so we can use the mod historical data
 histFunction = function() {
     updateCredits();
-    switch (campaignTrail_temp.election_id) {
+    switch (Number(campaignTrail_temp.election_id)) {
         case 1968: // 1968a
             HistHexcolour = ["#FF0000","#0000FF","#800080"];
             HistName=[" Richard M. Nixon"," Robert F. Kennedy"," George C. Wallace"];
@@ -969,6 +1050,8 @@ campaignTrail_temp.opponents_default_json = [
     }
 ];
 
+campaignTrail_temp.opponents_weighted_json = campaignTrail_temp.opponents_default_json;
+
 campaignTrail_temp.temp_election_list = [
     {
         "id": 1968,
@@ -985,5 +1068,14 @@ campaignTrail_temp.temp_election_list = [
         "display_year": "1920a"
     }
 ];
+
+// sync base election datasets so custom PKs are resolvable
+if (typeof ree !== 'undefined' && ree) {
+  ree.election_json = campaignTrail_temp.election_json;
+  ree.candidate_json = campaignTrail_temp.candidate_json;
+  ree.running_mate_json = campaignTrail_temp.running_mate_json;
+  ree.opponents_default_json = campaignTrail_temp.opponents_default_json;
+  ree.opponents_weighted_json = campaignTrail_temp.opponents_weighted_json;
+}
 
 updateCredits();
