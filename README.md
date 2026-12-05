@@ -445,7 +445,11 @@ The iPod-inspired music player for the *Sundance 2008* mod. Shown here is a modi
 This simpler player, used on *The Apple Trail*, is a modified version of the *2000N* player made by DecstarG.  See source [here](./players/tat_player.js).
 ![The Apple Trail player](./images/tat_player.png)
 
-### TTNW player
+### The Major Leagues player
+The YouTube-powered music player shown in the mod *2012: Little Big Man*, which was built on top of the *A Lifetime of This* player code. See source [here](./players/tml_player.js).
+![The Major Leagues player](./images/tml_player.png)
+
+### Things That Never Were player
 The vinyl-esque music player shown in *Things That Never Were*. Shown here is a modified version of the player with the ability to switch playlists by clicking on the album art, and some optimizations. See source [here](./players/ttnw_player.js).
 ![TTNW player](./images/ttnw_player.png)
 
