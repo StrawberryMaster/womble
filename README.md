@@ -385,6 +385,10 @@ This music player was shown in the sneak peeks/demo for the mod *2005 UK: Forwar
 This old radio-like music player can be seen in the mod *1932: Happy Days Are Here Again!*, and a series of other pre-1960 mods. See source [here](./players/old_player.js).
 ![Happy Days Are Here Again! player](./images/old_player.png)
 
+### Hope player
+This other 1990s radio-like music player can be seen in the mod *Hope*. See source [here](./players/old_player.js).
+![Hope player](./images/hope_player.png)
+
 ### Icarus player
 Another Windows Media Player-themed music player, this music player was made for *2008: Icarus*. Shown here is a somewhat more standardized version of the player with fixed icons. See source [here](./players/icarus_player.js).
 ![Icarus player](./images/icarus_player.png)
