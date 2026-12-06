@@ -386,7 +386,7 @@ This old radio-like music player can be seen in the mod *1932: Happy Days Are He
 ![Happy Days Are Here Again! player](./images/old_player.png)
 
 ### Hope player
-This other 1990s radio-like music player can be seen in the mod *Hope*. The version here includes the secondary (live) playlist available by default. See source [here](./players/old_player.js).
+This other 1990s radio-like music player can be seen in the mod *Hope*. The version here includes the secondary (live) playlist available by default. See source [here](./players/hope_player.js).
 ![Hope player](./images/hope_player.png)
 
 ### Icarus player
