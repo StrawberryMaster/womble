@@ -556,6 +556,10 @@ This is a patched version of the original *1993* mod on NCT, with a new start sc
 This is a patched version of the original *2000N* mod by DecstarG, with a music player and new design. Codes can be found [here](./mods/restored/2000N_init.js) (Code 1) and here (Code 2), for [Nunn](./mods/restored/2000N_NunnBreaux.js) and [Specter](./mods/restored/2000N_SpecterWeld.js). See example:
 ![2000N](./images/2000N.png)
 
+## 2004 Joementum
+This is a patched version of the original *2004: I've Got The Joementum!* mod on CTS, with image fixes and some design improvements, including a new music player. Part of this was built upon a version made by metheguy, who is credited in the further reading. Do note some images are still broken, as the original ones have since went down. Code can be found [here](./mods/restored/2004Joementum_init.js) (Code 1) and [here](./mods/restored/2004Joementum_LiebermanLandrieu.js). See example:
+![2004 Joementum](./images/2004Joementum.png)
+
 ## American Nihilism
 This is a patched version of the original *American Nihilism* mod by chezburger, with a music player and slightly new design. Codes can be found [here](./mods/2012%20-%20American%20Nihilism_init.js) (Code 1) and [here](./mods/2012%20-%20American%20Nihilism_RomneyRubio.js) (Code 2). See example:
 ![American Nihilism](./images/americannihilism.png)
