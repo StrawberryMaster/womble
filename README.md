@@ -548,6 +548,10 @@ This is a patched version of the original *1964 Scoop* mod on NCT and CTS. It in
 This is a patched version of the original *1976Preach* mod on NCT, with the addition of the Udall and Jackson sides (from the original repo but not on NCT) and a brand new Glenn side, with fixed images and other minor design improvements. Codes can be found [here](./mods/restored/1976Preach_init.js) (Code 1) and [here](./mods/restored/1976Preach_ChurchCarter.js) (Code 2). See example:
 ![1976Preach](./images/1976Preach.png)
 
+## 1988 Iran Contra
+This is a patched version of the original *1988 Iran Contra* mod on NCT, with fixed images, a new music player, third-party candidates, and other minor design improvements. Codes can be found [here](./mods/restored/1988IranContra_init.js) (Code 1) and [here](./mods/restored/1988IranContra_WrightSarbanes.js) (Code 2). See example:
+![1988 Iran Contra](./images/1988IranContra.png)
+
 ## 1993
 This is a patched version of the original *1993* mod on NCT, with a new start screen and other improvements. Code can be found [here](./mods/restored/1993_init.js). See example:
 ![1993](./images/1993.png)
@@ -560,7 +564,7 @@ This is a patched version of the original *2000N* mod by DecstarG, with a music 
 This is a patched version of the original *2004: I've Got The Joementum!* mod on CTS, with image fixes and some design improvements, including a new music player. Part of this was built upon a version made by metheguy, who is credited in the further reading. Do note some images are still broken, as the original ones have since went down. Code can be found [here](./mods/restored/2004Joementum_init.js) (Code 1) and [here](./mods/restored/2004Joementum_LiebermanLandrieu.js). See example:
 ![2004 Joementum](./images/2004%20Joementum.png)
 
-### 2019NK
+## 2019NK
 This is a patched version of the original *2019NK* mod on NCT, with fixed images and other minor design improvements. Codes can be found [here](./mods/restored/2019NK_init.js) (Code 1) and [here](./mods/restored/2019NK_FrontJong-un.js) (Code 2). See example:
 ![2019NK](./images/2019NK.png)
 
