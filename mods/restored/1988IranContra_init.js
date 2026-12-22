@@ -275,6 +275,14 @@ function applyTheme(theme) {
             #results_container { color: #ffffff; }
             #wittyquote { color: #e7d49c; }
             .game_header h2 { color: #ffffff; }
+			
+			#header {
+				display: block;
+				width: 100%;
+				height: 300px;
+				object-fit: cover;
+				object-position: center 25%;
+			}
 
             .inner_window_w_desc {
                 background-color: #1e293b !important;
@@ -468,7 +476,7 @@ const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 theme.coloring_title     = "#1b2a41";
 theme.coloring_window    = "#2c3b52";
 theme.coloring_container = "#111824";
-theme.header_image       = "";
+theme.header_image       = "https://media.gettyimages.com/id/1276504932/pt/foto/view-of-us-president-ronald-reagan-as-he-meets-with-bipartisan-congressional-leaders-in-the.jpg?s=612x612&w=0&k=20&c=7okK8FdBDEg7k1OMwAzetmTOaqs8Y70dUqk-kMWe6zE=";
 theme.body_background    = "https://upload.wikimedia.org/wikipedia/commons/f/f8/White_House_at_Night_%283596772928%29.jpg";
 
 applyTheme(theme);
