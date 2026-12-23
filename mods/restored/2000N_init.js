@@ -100,6 +100,7 @@ e.creditsPage = () => {
   credits_html = `
     <h3>Coding</h3>
     <p><font color='#1f6f43'>DecstarG#4326</font></p>
+    <p>This mod was restored by the Womble Restoration Project.</p>
     <h3>Writing</h3>
     <p><font color='#7b2cbf'>Mocha#0096</font></p>
     <p><font color='#9a6700'>DecstarG#4326</font></p>

@@ -51,7 +51,7 @@ campaignTrail_temp.temp_election_list = [
     }
 ];
 
-campaignTrail_temp.credits = "Newinduvidual2700";
+campaignTrail_temp.credits = "Newinduvidual2700<br>This mod was restored by the Womble Restoration Project.";
 
 campaignTrail_temp.candidate_json = [
     {
