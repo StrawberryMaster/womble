@@ -590,7 +590,7 @@ This is a patched version of the original *2019NK* mod on NCT, with fixed images
 ![2019NK](./images/2019NK.png)
 
 ### American Nihilism
-This is a patched version of the original *American Nihilism* mod by chezburger, with a music player and slightly new design. Codes can be found [here](./mods/2012%20-%20American%20Nihilism_init.js) (Code 1) and [here](./mods/2012%20-%20American%20Nihilism_RomneyRubio.js) (Code 2). See example:
+This is a patched version of the original *American Nihilism* mod, patched by chezburger, with a music player and slightly new design. Codes can be found [here](./mods/2012%20-%20American%20Nihilism_init.js) (Code 1) and [here](./mods/2012%20-%20American%20Nihilism_RomneyRubio.js) (Code 2). See example:
 
 ![American Nihilism](./images/americannihilism.png)
 

@@ -4,17 +4,17 @@ campaignTrail_temp.election_json = [
         "pk": 20,
         "fields": {
             "year": 2016,
-            "summary": "<div style=\"overflow-y:scroll;height:200px;\"><h1>American Nihilism</h1>\n\n<p>Lead-up, Belly Up, late Massachusetts governor 𝘔𝘪𝘵𝘵 𝘙𝘰𝘮𝘯𝘦𝘺 finds himself marching with the banner of a Republican Party which no longer loves or cares about “Compassionate Conservatism” it’s so sicking watching this Rich Aristocrat spit a Chewed Out America, sold a bag of cigarettes once told to be candy, now bled with the regret of the borderline Socialism that’s come out of this Obamanation, Lie and Flip Flop your way out of this, please, please, please trick again more Americans into a butcher house but when the sun sleeps behind a mountain range, make sure you can still call yourself a man when you shut your eyes. American Nihilism.</p></div>",
+            "summary": "<div style='overflow:auto;height:200px;'><h1>American Nihilism</h1><p>Lead-up, Belly Up, late Massachusetts governor 𝘔𝘪𝘵𝘵 𝘙𝘰𝘮𝘯𝘦𝘺 finds himself marching with the banner of a Republican Party which no longer loves or cares about “Compassionate Conservatism” it’s so sicking watching this Rich Aristocrat spit a Chewed Out America, sold a bag of cigarettes once told to be candy, now bled with the regret of the borderline Socialism that’s come out of this Obamanation, Lie and Flip Flop your way out of this, please, please, please trick again more Americans into a butcher house but when the sun sleeps behind a mountain range, make sure you can still call yourself a man when you shut your eyes. American Nihilism.</p></div>",
             "image_url": "https://static01.nyt.com/images/2011/09/22/us/22romney1_cnd/22romney1_cnd-articleLarge.jpg?quality=75&auto=webp&disable=upscale",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://preview.redd.it/lmvcfxtr3a9e1.png?width=300&format=png&auto=webp&s=cb9a884808e4fddcd96f43463992ad8165151dbb",
-            "recommended_reading": "<ul style=\"list-style-type: none; padding: 0; margin: 0;\">\n  <li>\"Well... First of all we eat... Then a nap... and after that, let’s think of something.\"</li>\n</ul>",
+            "recommended_reading": "<ul style='list-style-type: none; padding: 0; margin: 0;'><li>\"Well... First of all we eat... Then a nap... and after that, let’s think of something.\"</li></ul>",
+            "recommended_reading_enabled": true,
             "has_visits": 1,
             "no_electoral_majority_image": "https://www.jetsimon.com/public/static/images/2012-no-majority.jpg",
             "creator": "Dan Bryan",
             "display_year": "2012",
-            "recommended_reading_enabled": true,
-            "site_description": "<div style=\"overflow-y:scroll;height:200px;\"><h1>American Nihilism</h1>\n\n<p>Lead-up, Belly Up, late Massachusetts governor 𝘔𝘪𝘵𝘵 𝘙𝘰𝘮𝘯𝘦𝘺 finds himself marching with the banner of a Republican Party which no longer loves or cares about “Compassionate Conservatism” it’s so sicking watching this Rich Aristocrat spit a Chewed Out America, sold a bag of cigarettes once told to be candy, now bled with the regret of the borderline Socialism that’s come out of this Obamanation, Lie and Flip Flop your way out of this, please, please, please trick again more Americans into a butcher house but when the sun sleeps behind a mountain range, make sure you can still call yourself a man when you shut your eyes. American Nihilism.</p></div>"
+            "site_description": "<h1>American Nihilism</h1><p>Lead-up, Belly Up, late Massachusetts governor 𝘔𝘪𝘵𝘵 𝘙𝘰𝘮𝘯𝘦𝘺 finds himself marching with the banner of a Republican Party which no longer loves or cares about “Compassionate Conservatism” it’s so sicking watching this Rich Aristocrat spit a Chewed Out America, sold a bag of cigarettes once told to be candy, now bled with the regret of the borderline Socialism that’s come out of this Obamanation, Lie and Flip Flop your way out of this, please, please, please trick again more Americans into a butcher house but when the sun sleeps behind a mountain range, make sure you can still call yourself a man when you shut your eyes. American Nihilism.</p>"
         }
     }
 ];
@@ -30,16 +30,23 @@ campaignTrail_temp.temp_election_list = [
 
 RecReading = true;
 
-campaignTrail_temp.credits = "<button onclick='credits()'>𝐰𝐚𝐣𝐣𝐚𝐫𝐡𝐨𝐫𝐧𝐢𝐭</button>"
+campaignTrail_temp.credits = "<button onclick='credits()'>𝐰𝐚𝐣𝐣𝐚𝐫𝐡𝐨𝐫𝐧𝐢𝐭</button>";
 
-  credits = function() {
-    c = ["This mod was orginally made by 𝐰𝐚𝐣𝐣𝐚𝐫𝐡𝐨𝐫𝐧𝐢𝐭/2johls_19955","Music player addition, slight QoL changes, and imported into CTS by chezburger.", "Music player from Biden 08.", "Banner Image code from 1988: TTWH", "Code 1 and 2 worked on Strawberrymaster's forks of Jet's Code 1 and 2."]
-    text = "CREDITS:\n\n"
-    for (i in c) {
-        text += c[i] + "\n"
+credits = function () {
+    const c = [
+        "This mod was orginally made by 𝐰𝐚𝐣𝐣𝐚𝐫𝐡𝐨𝐫𝐧𝐢𝐭/2johls_19955",
+        "Music player addition, slight QoL changes, and imported into CTS by chezburger.",
+        "Music player from Biden 08.",
+        "Banner Image code from 1988: TTWH",
+        "Code 1 and 2 worked on Strawberrymaster's forks of Jet's Code 1 and 2.",
+        "This mod was partially restored by the Womble Restoration Project."
+    ];
+    let text = "CREDITS:\n\n";
+    for (const line of c) {
+        text += line + "\n";
     }
-    alert(text)
-  }
+    alert(text);
+};
 
 campaignTrail_temp.global_parameter_json = [
     {
@@ -77,7 +84,7 @@ campaignTrail_temp.candidate_json = [
             "party": "Republican",
             "state": "Massachusetts",
             "priority": 1,
-            "description": "<p>\"𝙝𝙤𝙬 𝙢𝙪𝙘𝙝 𝙬𝙤𝙪𝙡𝙙 𝙮𝙤𝙪 𝙨𝙤𝙪𝙡 𝙘𝙤𝙨𝙩?\"\n\n<h3> his eyes have seen the 𝘿𝙚𝙖𝙩𝙝 𝙤𝙛 𝙈𝙘𝘾𝙖𝙞𝙣, once in line to be the GOP’s nominee in 2008, ᴍɪᴛᴛ ʀᴏᴍɴᴇʏ ᴅᴏᴅɢᴇᴅ ᴀɴ ᴇᴀʀʟʏ ʙᴜʟʟᴇᴛ being lucky enough to lose the nomination just like his father in 𝟏𝟗𝟔𝟖, Romney is the adopted father of a party which has dropped the “𝐂𝐨𝐦𝐩𝐚𝐬𝐬𝐢𝐨𝐧 𝐎𝐟 𝐓𝐡𝐞 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐯𝐞” after conservatism spent its political power on ᴳᵉᵒʳᵍᵉ ᵂ. ᴮᵘˢʰ, who slaughtered millions of Iraqis and crashed an economy like a middle school bus, accept the way the wind is blowing or attempt to grab a dying breed of Republican, 𝐌𝐢𝐭𝐭 𝐑𝐨𝐦𝐧𝐞𝐲.</p>",
+            "description": "<h3>\"𝙝𝙤𝙬 𝙢𝙪𝙘𝙝 𝙬𝙤𝙪𝙡𝙙 𝙮𝙤𝙪 𝙨𝙤𝙪𝙡 𝙘𝙤𝙨𝙩?\"</h3><p>his eyes have seen the 𝘿𝙚𝙖𝙩𝙝 𝙤𝙛 𝙈𝙘𝘾𝙖𝙞𝙣, once in line to be the GOP’s nominee in 2008, ᴍɪᴛᴛ ʀᴏᴍɴᴇʏ ᴅᴏᴅɢᴇᴅ ᴀɴ ᴇᴀʀʟʏ ʙᴜʟʟᴇᴛ being lucky enough to lose the nomination just like his father in 𝟏𝟗𝟔𝟖, Romney is the adopted father of a party which has dropped the “𝐂𝐨𝐦𝐩𝐚𝐬𝐬𝐢𝐨𝐧 𝐎𝐟 𝐓𝐡𝐞 𝐂𝐨𝐧𝐬𝐞𝐫𝐯𝐚𝐭𝐢𝐯𝐞” after conservatism spent its political power on ᴳᵉᵒʳᵍᵉ ᵂ. ᴮᵘˢʰ, who slaughtered millions of Iraqis and crashed an economy like a middle school bus, accept the way the wind is blowing or attempt to grab a dying breed of Republican, 𝐌𝐢𝐭𝐭 𝐑𝐨𝐦𝐧𝐞𝐲.</p>",
             "color_hex": "#985252",
             "secondary_color_hex": "#FFA0A0",
             "is_active": 1,
@@ -177,7 +184,7 @@ campaignTrail_temp.candidate_json = [
             "electoral_victory_message": "'",
             "electoral_loss_message": "'",
             "no_electoral_majority_message": "'",
-            "description_as_running_mate": "<h3>“ɴᴇᴡ ꜰᴀᴄᴇꜱ, ɴᴇᴡ ᴄᴀꜱᴇꜱ.”\n\n\n\n<p> ᴋɪᴅꜱ ɪɴ ᴀᴍᴇʀɪᴄᴀ, a sensitive young man, Marco Rubio is a Florida beach boy fresh 𝐟𝐫𝐞𝐬𝐡𝐦𝐚𝐧 𝐬𝐞𝐧𝐚𝐭𝐨𝐫 who rode the 𝘛𝘦𝘢 𝘗𝘢𝘳𝘵𝘺 waves during the 2010 midterms, being a Tea Party crewmate his tricky stumbling into the ticket makes him nothing but a bridge for Romney, his career isn’t important enough to be remembered now but how he’s framed and handled by Romney will ultimately decide his reputation in the GOP, to mitt he’s nothing but a cutting knife to open any possible 3rd party resistance from the Tea Party, but that 𝐰𝐨𝐧’𝐭 𝐡𝐚𝐩𝐩𝐞𝐧 𝐫𝐢𝐠𝐡𝐭? Marco Rubio </p>",
+            "description_as_running_mate": "<h3>“ɴᴇᴡ ꜰᴀᴄᴇꜱ, ɴᴇᴡ ᴄᴀꜱᴇꜱ.”</h3><p>ᴋɪᴅꜱ ɪɴ ᴀᴍᴇʀɪᴄᴀ, a sensitive young man, Marco Rubio is a Florida beach boy fresh 𝐟𝐫𝐞𝐬𝐡𝐦𝐚𝐧 𝐬𝐞𝐧𝐚𝐭𝐨𝐫 who rode the 𝘛𝘦𝘢 𝘗𝘢𝘳𝘵𝘺 waves during the 2010 midterms, being a Tea Party crewmate his tricky stumbling into the ticket makes him nothing but a bridge for Romney, his career isn’t important enough to be remembered now but how he’s framed and handled by Romney will ultimately decide his reputation in the GOP, to mitt he’s nothing but a cutting knife to open any possible 3rd party resistance from the Tea Party, but that 𝐰𝐨𝐧’𝐭 𝐡𝐚𝐩𝐩𝐞𝐧 𝐫𝐢𝐠𝐡𝐭? Marco Rubio</p>",
             "candidate_score": 0,
             "running_mate": true
         }
@@ -439,10 +446,15 @@ campaignTrail_temp.opponents_weighted_json = [
 campaignTrail_temp.modBoxTheme = {
     "header_color": "#3e3f70",
     "header_text_color": "#ffffff",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
     "description_background_color": "#ffffff",
     "description_text_color": "#111827",
     "main_color": "#d1d1d1",
     "secondary_color": "#3e3f70",
+    "secondary_hover_color": "#2f3057",
+    "scrollbar_color": "#8586c0 #d6d6d6",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #8586c0",
     "ui_text_color": "#f8f8f8",
     "site_title": "",
     "site_image_url": ""
@@ -463,18 +475,7 @@ jet_data = {
     "gameTitle": "American Nihilism",
     "customQuote": "",
     "quoteTextColor": "#ffffff",
-    "endingTextColor": "#000000",
-    "modBoxTheme": {
-        "header_color": "#3e3f70",
-        "header_text_color": "#ffffff",
-        "description_background_color": "#ffffff",
-        "description_text_color": "#111827",
-        "main_color": "#d1d1d1",
-        "secondary_color": "#3e3f70",
-        "ui_text_color": "#f8f8f8",
-        "site_title": "",
-        "site_image_url": ""
-    }
+    "endingTextColor": "#000000"
 };
 
 //#startcode
@@ -501,20 +502,212 @@ function applyTheme(theme) {
 
     if (theme.body_background) {
         document.body.style.backgroundImage = `url("${theme.body_background}")`;
+        document.body.style.backgroundPosition = "center";
+        document.body.style.backgroundRepeat = "no-repeat";
         document.body.style.backgroundSize = "cover";
         document.body.style.backgroundAttachment = "fixed";
     }
 
-    const style = document.createElement("style");
-    style.textContent = `
-      #results_container { color: #000000; }
-      #wittyquote { color: #ffffff; }
-      .game_header h2 { color: #ffffff; }
-      .inner_window_w_desc { background-color: #d6d6d6 !important; color: #111827; }
-      .inner_window_front, .person_description_window, .election_description_window, .description_window_small { background-color: #ffffff !important; color: #111827; }
-      .campaign_trail_start_emphasis { background-color: #ffa0a0 !important; }
-    `;
-    document.head.appendChild(style);
+    if (!document.getElementById("modStyles")) {
+        const style = document.createElement("style");
+        style.id = "modStyles";
+        style.textContent = `
+            #results_container { color: #000000; }
+            #wittyquote { color: #ffffff; }
+            .game_header h2 { color: #ffffff; }
+
+            #header {
+                display: block;
+                width: 100%;
+                height: auto;
+                max-height: 300px;
+                object-fit: cover;
+                object-position: center;
+            }
+
+            .inner_window_w_desc {
+                background-color: #d6d6d6 !important;
+                color: #111827;
+            }
+            .inner_window_w_desc h3, #credits {
+                color: #111827;
+            }
+            .inner_window_front,
+            .person_description_window,
+            .election_description_window,
+            .description_window_small {
+                background-color: #ffffff !important;
+                color: #111827;
+            }
+            .campaign_trail_start_emphasis {
+                background-color: #ffa0a0 !important;
+                color: #111827 !important;
+            }
+
+            #game_window {
+                border-color: #8586c0;
+                position: relative;
+                display: flex;
+                flex-direction: column;
+                min-height: 575px;
+                height: auto;
+                /* necessary so tooltips don't break */
+                overflow-x: visible !important;
+                overflow-y: visible !important;
+            }
+
+            .inner_window_question {
+                position: relative !important;
+                min-height: 305px;
+                height: auto !important;
+                padding-bottom: 62px !important;
+                box-sizing: border-box !important;
+                display: flex;
+                flex-direction: column;
+            }
+
+            .inner_window_question h3,
+            .overlay_window h3 {
+                background: #e5e7eb;
+                border-color: #3e3f70;
+                color: #111827;
+                padding: .2em .5em;
+            }
+
+            /* lock buttons to bottom */
+            .inner_window_question p:has(#answer_select_button),
+            .inner_window_question p:has(#view_electoral_map),
+            .inner_window_question div:has(> #answer_select_button),
+            .inner_window_question div:has(> #view_electoral_map) {
+                position: absolute !important;
+                bottom: 14px !important;
+                left: 0 !important;
+                right: 0 !important;
+                margin: 0 !important;
+                text-align: center !important;
+            }
+
+            #campaign_sign {
+                background-color: #3e3f70;
+                border-color: #8586c0;
+                color: #ffffff;
+            }
+
+            #map_container {
+                background-color: #ffffff;
+                height: 30.78em;
+            }
+
+            #menu_container,
+            #overall_result_container,
+            #overall_result {
+                background-color: #ffffff;
+                color: #111827;
+            }
+
+            #menu_container h3 {
+                background-color: #e5e7eb;
+                color: #111827;
+            }
+
+            #results_container .person_image {
+                width: 230px;
+                object-fit: cover;
+                object-position: top center;
+            }
+
+            .overlay_window {
+                height: auto;
+            }
+
+            .overlay_window img,
+            .person_image img,
+            #election_image img {
+                object-fit: cover;
+                object-position: top center;
+            }
+
+            #game_window g {
+                display: flex;
+                flex-flow: row wrap;
+                justify-content: center;
+                align-items: center;
+                gap: 6px;
+                padding: 5px 0;
+            }
+
+            #candidate_pic,
+            img#candidate_pic {
+                order: 1;
+                width: 13em;
+                height: 14em;
+                object-fit: cover;
+                object-position: top center;
+                flex-shrink: 0;
+                margin: 0;
+            }
+
+            #running_mate_pic,
+            img#running_mate_pic {
+                order: 3;
+                width: 13em;
+                height: 14em;
+                object-fit: cover;
+                object-position: top center;
+                flex-shrink: 0;
+                margin: 0;
+            }
+
+            .inner_window_sign_display {
+                order: 2;
+                flex: 1;
+                min-width: 180px;
+                max-width: 290px;
+                min-height: 160px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                margin: .5em;
+            }
+
+            .person_description_window {
+                display: flex;
+                height: 320px;
+            }
+
+            .person_summary ul {
+                padding: 0;
+            }
+
+            #map_footer {
+                margin: 2.5em;
+            }
+
+            #election_description_window {
+                height: 210px;
+            }
+
+            #inner_window_2 {
+                height: 465px;
+            }
+
+            #inner_window_3,
+            #inner_window_4 {
+                height: 475px;
+            }
+
+            #game_window:has(#overall_results_button) table th {
+                background: #3e3f70 !important;
+                color: #ffffff !important;
+            }
+
+            #game_window:has(#overall_results_button) table td {
+                background: #ffffff !important;
+                color: #111827 !important;
+            }
+        `;
+        document.head.appendChild(style);
+    }
 }
 
 // This is the music player
@@ -635,10 +828,10 @@ function setupMusicPlayer() {
     ["Sea, Swallow Me", "Cocteau Twins, Harold Budd", "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/96/39/2096390c-a094-aecb-1f54-e093d680b16c/652637061185.png/296x296bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/ssm"],
     ["Inside Out", "Duster", "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4e/87/0c/4e870c4a-f447-2c91-5b7a-53eabb2eb9a1/cover.jpg/300x300bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/io"],
     ["Head in the Ceiling Fan", "Title Fight", "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/15/bb/4d15bb56-54f3-2b4f-1513-5e8ca4f3fa51/109570.jpg/208x208bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/hitcf"],
-	["Married With Children", "Oasis", "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/e7/ea/9fe7eac2-87dc-c1df-3333-dc30b82bdd74/5051961006100.jpg/300x300bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/mwc"],
+    ["Married With Children", "Oasis", "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/e7/ea/9fe7eac2-87dc-c1df-3333-dc30b82bdd74/5051961006100.jpg/300x300bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/mwc"],
     ["NOT THAT I'M ANYWHERE", "Cities Aviv", "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/72/15/5a721500-b521-c586-bf2d-ea6b3848f8e3/840200591485_cover.jpg/296x296bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/ntia"],
     ["Aisatsana [102]", "Aphex Twin", "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d5/7f/6e/d57f6e8e-068c-ef83-2a62-663e47d3f002/Syro_digital_packshot_RGB_1400.jpg/208x208bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/asis"],
-	["Blue (Flightcamp)", "Cats Millionaire", "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/9e/92/ea9e92cb-f2dd-9860-3b41-ad87533d9a87/cover_195069981411.jpg/316x316bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/bf"],
+    ["Blue (Flightcamp)", "Cats Millionaire", "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/9e/92/ea9e92cb-f2dd-9860-3b41-ad87533d9a87/cover_195069981411.jpg/316x316bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/bf"],
     ["A Quick One Before the Enternal Worm Devours Connecticut", "Have a Nice Life", "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/dd/6f/aa/dd6faa7e-c8be-2cca-30b9-678405e978b6/723175699267.jpg/296x296bb.webp", "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/aqobbewdc"]
   ];
 
@@ -662,8 +855,7 @@ function setupMusicPlayer() {
               rgba(240,246,254,.65),
               rgba(248,251,255,.82),
               rgba(255,255,255,.95)
-          )/*,
-          url("${ASSETS.bg}")*/;
+          );
       box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 2px 8px rgba(0,0,0,.18);
       font-family: sans-serif;
     }
@@ -711,83 +903,82 @@ function setupMusicPlayer() {
       --w7-sdt-icon-a: url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAASCAYAAABit09LAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACsSURBVHgB3ZKxCoMwEIYvJWOn0r10LHTuVDp1KIU+RN+gT9FZ6AP0LYqDY+nQWXAScXMQdRYh+ouRqEF0cPGHHJfcl7sbfkaFroYlqEefx5lxQK/blu6rjRZ6R34RLcFxAWSkmRZEbUkeLWigZgVymZhuoid264lGjwMvTkhmtYsqvKEGMQQY43jYNwoy//7t0j31b8DPXyBOcVYe5Kr9mDpKdoY6ndoCrDNyDnRZRNbxQWFyAAAAAElFTkSuQmCC");
     }
 
-        input[type=range] {
-          -webkit-appearance: none;
-          -moz-appearance: none;
-          appearance: none;
-          background: transparent;
-          padding: 10px 1px;
-          width: 100%;
-        }
-        input[type=range]:focus-visible {
-          outline: 1px dotted #000;
-        }
+    input[type=range] {
+      -webkit-appearance: none;
+      -moz-appearance: none;
+      appearance: none;
+      background: transparent;
+      padding: 10px 1px;
+      width: 100%;
+    }
+    input[type=range]:focus-visible {
+      outline: 1px dotted #000;
+    }
 
-        input[type=range]::-webkit-slider-thumb {
-          -webkit-appearance: none;
-          background: var(--w7-sdt-icon);
-          filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.125));
-          height: var(--w7-sdt-h);
-          transform: translateY(-7px);
-          width: var(--w7-sdt-w);
-        }
-        input[type=range]::-webkit-slider-thumb:hover {
-          background: var(--w7-sdt-icon-h);
-        }
-        input[type=range]::-webkit-slider-thumb:active {
-          background: var(--w7-sdt-icon-a);
-        }
+    input[type=range]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      background: var(--w7-sdt-icon);
+      filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.125));
+      height: var(--w7-sdt-h);
+      transform: translateY(-7px);
+      width: var(--w7-sdt-w);
+    }
+    input[type=range]::-webkit-slider-thumb:hover {
+      background: var(--w7-sdt-icon-h);
+    }
+    input[type=range]::-webkit-slider-thumb:active {
+      background: var(--w7-sdt-icon-a);
+    }
 
-        input[type=range]::-moz-range-thumb {
-          background: var(--w7-sdt-icon);
-          border: 0;
-          border-radius: 0;
-          filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.125));
-          height: var(--w7-sdt-h);
-          width: var(--w7-sdt-w);
-        }
-        input[type=range]::-moz-range-thumb:hover {
-          background: var(--w7-sdt-icon-h);
-        }
-        input[type=range]::-moz-range-thumb:active {
-          background: var(--w7-sdt-icon-a);
-        }
+    input[type=range]::-moz-range-thumb {
+      background: var(--w7-sdt-icon);
+      border: 0;
+      border-radius: 0;
+      filter: drop-shadow(1px 1px 0 rgba(0, 0, 0, 0.125));
+      height: var(--w7-sdt-h);
+      width: var(--w7-sdt-w);
+    }
+    input[type=range]::-moz-range-thumb:hover {
+      background: var(--w7-sdt-icon-h);
+    }
+    input[type=range]::-moz-range-thumb:active {
+      background: var(--w7-sdt-icon-a);
+    }
 
-        input[type=range]::-webkit-slider-runnable-track {
-          background: var(--w7-surface);
-          box-shadow: inset 1px 1px 1px #999, inset -1px 0 #999, 0 1px #fff;
-          box-sizing: border-box;
-          height: 3px;
-          width: 100%;
-        }
-        input[type=range]::-moz-range-track {
-          background: var(--w7-surface);
-          box-shadow: inset 1px 1px 1px #999, inset -1px 0 #999, 0 1px #fff;
-          box-sizing: border-box;
-          height: 3px;
-          width: 100%;
-        }
+    input[type=range]::-webkit-slider-runnable-track {
+      background: var(--w7-surface);
+      box-shadow: inset 1px 1px 1px #999, inset -1px 0 #999, 0 1px #fff;
+      box-sizing: border-box;
+      height: 3px;
+      width: 100%;
+    }
+    input[type=range]::-moz-range-track {
+      background: var(--w7-surface);
+      box-shadow: inset 1px 1px 1px #999, inset -1px 0 #999, 0 1px #fff;
+      box-sizing: border-box;
+      height: 3px;
+      width: 100%;
+    }
 
-        .is-vertical {
-          display: inline-block;
-          height: 150px;
-          transform: translateY(50%);
-          width: 4px;
-        }
-        .is-vertical > input[type=range] {
-          height: 4px;
-          margin: 0 16px 0 10px;
-          transform: rotate(270deg) translateX(calc(-50% + 8px));
-          transform-origin: left;
-          width: 150px;
-        }
-        .is-vertical > input[type=range]::-webkit-slider-thumb {
-          transform: translateY(-8px) scaleX(-1);
-        }
-        .is-vertical > input[type=range]::-moz-range-thumb {
-          transform: translateY(2px) scaleX(-1);
-        }
-
+    .is-vertical {
+      display: inline-block;
+      height: 150px;
+      transform: translateY(50%);
+      width: 4px;
+    }
+    .is-vertical > input[type=range] {
+      height: 4px;
+      margin: 0 16px 0 10px;
+      transform: rotate(270deg) translateX(calc(-50% + 8px));
+      transform-origin: left;
+      width: 150px;
+    }
+    .is-vertical > input[type=range]::-webkit-slider-thumb {
+      transform: translateY(-8px) scaleX(-1);
+    }
+    .is-vertical > input[type=range]::-moz-range-thumb {
+      transform: translateY(2px) scaleX(-1);
+    }
   `;
   document.head.appendChild(style);
 
@@ -822,22 +1013,23 @@ function setupMusicPlayer() {
       <span id="volume-display" style="font-weight: bold; display: none;">1</span>
     </div>
   `;
-  
-  const originalElectionNight = electionNight;
 
-  electionNight = function (...args) {
-  const electionPlaylist = new Playlist();
-  const electionSong = new Song(
-    "Welcome! | おいでやす！",
-    "essenceォ液ー",
-    "https://f4.bcbits.com/img/a0320617799_10.jpg",
-    "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/welcom"
-  );
-  electionPlaylist.addSong(electionSong);
-  changePlaylist(electionPlaylist);
+  if (typeof electionNight === "function") {
+    const originalElectionNight = electionNight;
+    electionNight = function (...args) {
+      const electionPlaylist = new Playlist();
+      const electionSong = new Song(
+        "Welcome! | おいでやす！",
+        "essenceォ液ー",
+        "https://f4.bcbits.com/img/a0320617799_10.jpg",
+        "https://file.garden/aTj_6KIR4zgOaWxK/american%20nil%20music/welcom"
+      );
+      electionPlaylist.addSong(electionSong);
+      changePlaylist(electionPlaylist);
 
-  return originalElectionNight.apply(this, args);
-};
+      return originalElectionNight.apply(this, args);
+    };
+  }
 
   gameWindow.insertAdjacentElement("afterend", playerContainer);
 
@@ -930,14 +1122,14 @@ const theme = nct_stuff.themes[nct_stuff.selectedTheme];
 theme.coloring_title     = "#3e3f70";
 theme.coloring_window    = "#d1d1d1";
 theme.coloring_container = "#ffffff";
-theme.header_image = "https://preview.redd.it/dcb5rzu16h7e1.png?auto=webp&s=3c2e3798592e8d7d7f9e015f32337e3fcb76025a";
-theme.body_background = "https://i.postimg.cc/6WwS7w57/Wind7Ult64-img0.jpg?dl=1";
+theme.header_image       = "https://preview.redd.it/dcb5rzu16h7e1.png?auto=webp&s=3c2e3798592e8d7d7f9e015f32337e3fcb76025a";
+theme.body_background    = "https://i.postimg.cc/6WwS7w57/Wind7Ult64-img0.jpg?dl=1";
 
 applyTheme(theme);
 //#endcode
 
-HistHexcolour=["#985252","#26415e","#685136","#1c591c"];
-HistName=["Mitt Romney", "Barack Obama","Rudy Giuliani","Green Party"];
-HistEV=["356","182","0","0"];
-HistPV=["66,701,611","58,801,593","10,490,785","1,298,033"];
-HistPVP=["48.6%","42.8%","7.6%","0.9%"];
+HistHexcolour = ["#985252", "#26415e", "#685136", "#1c591c"];
+HistName = ["Mitt Romney", "Barack Obama", "Rudy Giuliani", "Green Party"];
+HistEV = ["356", "182", "0", "0"];
+HistPV = ["66,701,611", "58,801,593", "10,490,785", "1,298,033"];
+HistPVP = ["48.6%", "42.8%", "7.6%", "0.9%"];
