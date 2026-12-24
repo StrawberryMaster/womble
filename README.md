@@ -526,209 +526,97 @@ And this other, smaller, more compactt player is a loose recreation of one shown
 ----
 
 # Mod notes
+Mods listed here are in various stages of development, and may be incomplete or buggy. Some may be intended for private use, but are being shared here for the sake of open-source-ness and preservation. Finally, a few others were canceled before they were finished, but are being shared here for the sake of "what could have been", or are here after being removed from the CTS mod gallery.
 
-Mods listed here are in various stages of development, and may be
-incomplete or buggy. Some may be intended for private use, but are being
-shared here for the sake of open-source-ness and preservation. Finally,
-a few others were canceled before they were finished, but are being
-shared here for the sake of "what could have been", or are here after
-being removed from the CTS mod gallery.
-
-I do not own the content in these mods (unless otherwise specified), and
-am not responsible for any of it. All credit goes to the original
-creators. If you are the creator or responsible for any of the content
-in these mods and would like it removed, please contact me so I can take
-it down.
+I do not own the content in these mods (unless otherwise specified), and am not responsible for any of it. All credit goes to the original creators. If you are the creator or responsible for any of the content in these mods and would like it removed, please contact me so I can take it down.
 
 See [the mods folder](./mods) for the full list of mods.
 
 ## Patched mods & compilations
 
 ### 1900 Dewey
-
-This is a patched version of the original *1900 Dewey* mod on NCT, with
-image fixes and some design improvements. Code can be found
-[here](./mods/restored/1900%20Dewey_init.js) (Code 1) and
-[here](./mods/restored/1900%20Dewey_DeweyStevenson.js) (Code 2). See
-example:
+This is a patched version of the original *1900 Dewey* mod on NCT, with image fixes and some design improvements. Code can be found [here](./mods/restored/1900%20Dewey_init.js) (Code 1) and [here](./mods/restored/1900%20Dewey_DeweyStevenson.js) (Code 2). See example:
 
 ![1900 Dewey](./images/1900%20Dewey.png)
 
 ### 1952T
-
-This is a patched version of the original *1952T* mod on NCT, with fixed
-images and other minor design improvements. Codes can be found
-[here](./mods/restored/1952T_init.js) (Code 1) and
-[here](./mods/restored/1952T_TrumanBarkley.js) (Code 2). See example:
+This is a patched version of the original *1952T* mod on NCT, with fixed images and other minor design improvements. Codes can be found [here](./mods/restored/1952T_init.js) (Code 1) and [here](./mods/restored/1952T_TrumanBarkley.js) (Code 2). See example:
 
 ![1952T](./images/1952T.png)
 
 ### 1964 Scoop
-
-This is a patched version of the original *1964 Scoop* mod on NCT and
-CTS. It includes, alongside image patches (including some original
-images recovered by HelloLyndon), a new music player and other minor
-design improvements. Codes can be found
-[here](./mods/restored/1964Scoop_init.js) (Code 1) and
-[here](./mods/restored/1964Scoop_JacksonConnally.js) (Code 2). See
-example:
+This is a patched version of the original *1964 Scoop* mod on NCT and CTS. It includes, alongside image patches (including some original images recovered by HelloLyndon), a new music player and other minor design improvements. Codes can be found [here](./mods/restored/1964Scoop_init.js) (Code 1) and [here](./mods/restored/1964Scoop_JacksonConnally.js) (Code 2). See example:
 
 ![1964 Scoop](./images/1964Scoop.png)
 
 ### 1968 Landon
-
-This is a patched version of the original *1968 Landon* mod on NCT. It
-includes image patches and other minor design improvements. Codes can be
-found [here](./mods/restored/1968Landon_init.js) (Code 1) and
-[here](./mods/restored/1968Landon_LandonRockefeller.js) (Code 2). See
-example:
+This is a patched version of the original *1968 Landon* mod on NCT. It includes image patches and other minor design improvements. Codes can be found [here](./mods/restored/1968Landon_init.js) (Code 1) and [here](./mods/restored/1968Landon_LandonRockefeller.js) (Code 2). See example:
 
 ![1968 Landon](./images/1968Landon.png)
 
 ### 1976Preach
-
-This is a patched version of the original *1976Preach* mod on NCT, with
-the addition of the Udall and Jackson sides (from the original repo but
-not on NCT) and a brand new Glenn side, with fixed images and other
-minor design improvements. Codes can be found
-[here](./mods/restored/1976Preach_init.js) (Code 1) and
-[here](./mods/restored/1976Preach_ChurchCarter.js) (Code 2). See
-example:
+This is a patched version of the original *1976Preach* mod on NCT, with the addition of the Udall and Jackson sides (from the original repo but not on NCT) and a brand new Glenn side, with fixed images and other minor design improvements. Codes can be found [here](./mods/restored/1976Preach_init.js) (Code 1) and [here](./mods/restored/1976Preach_ChurchCarter.js) (Code 2). See example:
 
 ![1976Preach](./images/1976Preach.png)
 
 ### 1988 Iran Contra
-
-This is a patched version of the original *1988 Iran Contra* mod on NCT,
-with fixed images, a new music player, third-party candidates, and other
-minor design improvements. Codes can be found
-[here](./mods/restored/1988IranContra_init.js) (Code 1) and
-[here](./mods/restored/1988IranContra_WrightSarbanes.js) (Code 2). See
-example:
+This is a patched version of the original *1988 Iran Contra* mod on NCT, with fixed images, a new music player, third-party candidates, and other minor design improvements. Codes can be found [here](./mods/restored/1988IranContra_init.js) (Code 1) and [here](./mods/restored/1988IranContra_WrightSarbanes.js) (Code 2). See example:
 
 ![1988 Iran Contra](./images/1988IranContra.png)
 
 ### 1993
-
-This is a patched version of the original *1993* mod on NCT, with a new
-start screen and other improvements. Code can be found
-[here](./mods/restored/1993_init.js). See example:
+This is a patched version of the original *1993* mod on NCT, with a new start screen and other improvements. Code can be found [here](./mods/restored/1993_init.js). See example:
 
 ![1993](./images/1993.png)
 
 ### 2000N
-
-This is a patched version of the original *2000N* mod by DecstarG, with
-a music player and new design. Codes can be found
-[here](./mods/restored/2000N_init.js) (Code 1) and here (Code 2), for
-[Nunn](./mods/restored/2000N_NunnBreaux.js) and
-[Specter](./mods/restored/2000N_SpecterWeld.js). See example:
+This is a patched version of the original *2000N* mod by DecstarG, with a music player and new design. Codes can be found [here](./mods/restored/2000N_init.js) (Code 1) and here (Code 2), for [Nunn](./mods/restored/2000N_NunnBreaux.js) and [Specter](./mods/restored/2000N_SpecterWeld.js). See example:
 
 ![2000N](./images/2000N.png)
 
 ### 2004 Joementum
-
-This is a patched version of the original *2004: I've Got The
-Joementum!* mod on CTS, with image fixes and some design improvements,
-including a new music player. Part of this was built upon a version made
-by metheguy, who is credited in the further reading. Do note some images
-are still broken, as the original ones have since gone down. Code can be
-found [here](./mods/restored/2004Joementum_init.js) (Code 1) and
-[here](./mods/restored/2004Joementum_LiebermanLandrieu.js) (Code 2). See
-example:
+This is a patched version of the original *2004: I've Got The Joementum!* mod on CTS, with image fixes and some design improvements, including a new music player. Part of this was built upon a version made by metheguy, who is credited in the further reading. Do note some images are still broken, as the original ones have since gone down. Code can be found [here](./mods/restored/2004Joementum_init.js) (Code 1) and [here](./mods/restored/2004Joementum_LiebermanLandrieu.js) (Code 2). See example:
 
 ![2004 Joementum](./images/2004%20Joementum.png)
 
 ### 2008 Melly Deluxe
-
-This is a patched version of the original *2008 Melly* mod on CTS, which
-we have appropriately titled *Melly 2008 Deluxe*. It includes design
-improvements, a brand new music player, patched margins, and restored
-two unused running mates in the game's code. (A third one went unused
-due to it lacking an image.) Code can be found
-[here](./mods/restored/2008%20Melly_init.js) (Code 1) and
-[here](./mods/restored/2008%20Melly_YoungAnderson.js) (Code 2). See
-example:
+This is a patched version of the original *2008 Melly* mod on CTS, which we have appropriately titled *Melly 2008 Deluxe*. It includes design improvements, a brand new music player, patched margins, and restored two unused running mates in the game's code. (A third one went unused due to it lacking an image.) Code can be found [here](./mods/restored/2008%20Melly_init.js) (Code 1) and [here](./mods/restored/2008%20Melly_YoungAnderson.js) (Code 2). See example:
 
 ![2008 Melly](./images/2008Melly.png)
 
 ### 2019NK
-
-This is a patched version of the original *2019NK* mod on NCT, with
-fixed images and other minor design improvements. Codes can be found
-[here](./mods/restored/2019NK_init.js) (Code 1) and
-[here](./mods/restored/2019NK_FrontJong-un.js) (Code 2). See example:
+This is a patched version of the original *2019NK* mod on NCT, with fixed images and other minor design improvements. Codes can be found [here](./mods/restored/2019NK_init.js) (Code 1) and [here](./mods/restored/2019NK_FrontJong-un.js) (Code 2). See example:
 
 ![2019NK](./images/2019NK.png)
 
 ### American Nihilism
-
-This is a patched version of the original *American Nihilism* mod by
-chezburger, with a music player and slightly new design. Codes can be
-found [here](./mods/2012%20-%20American%20Nihilism_init.js) (Code 1) and
-[here](./mods/2012%20-%20American%20Nihilism_RomneyRubio.js) (Code 2).
-See example:
+This is a patched version of the original *American Nihilism* mod by chezburger, with a music player and slightly new design. Codes can be found [here](./mods/2012%20-%20American%20Nihilism_init.js) (Code 1) and [here](./mods/2012%20-%20American%20Nihilism_RomneyRubio.js) (Code 2). See example:
 
 ![American Nihilism](./images/americannihilism.png)
 
 ### But A Man
-
-This is a patched version of the mod *But A Man* with some extra fixes
-for the mod, primarily readability improvements to the question/tooltip
-text and some optimizations. Codes can be found
-[here](./mods/1972%20-%20But%20A%20Man_init.js) (Code 1) and
-[here](./mods/1972%20-%20But%20A%20Man_HumphreyMuskie.js) (Code 2). See
-example:
+This is a patched version of the mod *But A Man* with some extra fixes for the mod, primarily readability improvements to the question/tooltip text and some optimizations. Codes can be found [here](./mods/1972%20-%20But%20A%20Man_init.js) (Code 1) and [here](./mods/1972%20-%20But%20A%20Man_HumphreyMuskie.js) (Code 2). See example:
 
 ![But A Man](./images/butaman.png)
 
 ### Our Revolution
-
-This is a patched version with a couple of extra fixes for the mod,
-primarily in the economic mechanics, but also including some bug fixes,
-several optimizations, other UI changes, a brand new soundtrack and a
-revamped Game Stats design. Codes can be found
-[here](./mods/2024%20-%20Our%20Revolution_init.js) (Code 1) and
-[here](./mods/2024%20-%20Our%20Revolution_SandersHarris.js) (Code 2).
-See example:
+This is a patched version with a couple of extra fixes for the mod, primarily in the economic mechanics, but also including some bug fixes, several optimizations, other UI changes, a brand new soundtrack and a revamped Game Stats design. Codes can be found [here](./mods/2024%20-%20Our%20Revolution_init.js) (Code 1) and [here](./mods/2024%20-%20Our%20Revolution_SandersHarris.js) (Code 2). See example:
 
 ![Our Revolution](./images/ourrevolution.jpeg)
 
 ### TCT.net: the very best of
+This is a compilation of the mods seen in [thecampaigntrail.net](https://thecampaigntrail.net), extracted and compressed so that you are able to play several of its scenarios at once! Included here are 1996, 1984, 1980, 1972, 1964, 1956, 1940, 1932, 1908, 1892, 1888, 1884, 1876, 1872, 1828, 1800, and 1788. Included as well is a brief patch that should let issue effects for other candidates work on either side.
 
-This is a compilation of the mods seen in
-[thecampaigntrail.net](https://thecampaigntrail.net), extracted and
-compressed so that you are able to play several of its scenarios at
-once! Included here are 1996, 1984, 1980, 1972, 1964, 1956, 1940, 1932,
-1908, 1892, 1888, 1884, 1876, 1872, 1828, 1800, and 1788. Included as
-well is a brief patch that should let issue effects for other candidates
-work on either side.
+As of now, the 2008 and 2004 mods are not included due to their very minimal changes in comparison to their original counterparts (aside from image changes). They may be added in the future if there are significant changes.
 
-As of now, the 2008 and 2004 mods are not included due to their very
-minimal changes in comparison to their original counterparts (aside from
-image changes). They may be added in the future if there are significant
-changes.
+Code 1 can be found [here](./mods/TCTdotnet_code1.js), and Code 2 can be found [here](./mods/TCTdotnet_code2.min.js). Note that because of the size of Code 2, the version above is minified. If you wish to inspect the Code 2 for other mods, or want to try your hand at importing the uncompressed file, it can be found [here](./mods/TCTdotnet_code2.js).
 
-Code 1 can be found [here](./mods/TCTdotnet_code1.js), and Code 2 can be
-found [here](./mods/TCTdotnet_code2.min.js). Note that because of the
-size of Code 2, the version above is minified. If you wish to inspect
-the Code 2 for other mods, or want to try your hand at importing the
-uncompressed file, it can be found [here](./mods/TCTdotnet_code2.js).
-
-The alternative history scenarios on that same site (1968a and 1920a)
-can be found separately, with Code 1
-[here](./mods/TCTdotnet_althist_code1.js) and Code 2
-[here](./mods/TCTdotnet_althist_code2.js). (See minified versions
-[here](./mods/TCTdotnet_althist_code2.min.js).)
+The alternative history scenarios on that same site (1968a and 1920a) can be found separately, with Code 1 [here](./mods/TCTdotnet_althist_code1.js) and Code 2 [here](./mods/TCTdotnet_althist_code2.js). (See minified versions [here](./mods/TCTdotnet_althist_code2.min.js).)
 
 ![TCT.net](./images/tctdotnet.png)
 
 ### Year Zero
-
-This is a patched version of the mod *1976: Year Zero*, with some
-optimizations to the candidate loading screen and the music player,
-which will now fit on laptops and smaller screens. See code
-[here](./mods/1976%20-%20Year%20Zero_init.js). See example:
+This is a patched version of the mod *1976: Year Zero*, with some optimizations to the candidate loading screen and the music player, which will now fit on laptops and smaller screens. See code [here](./mods/1976%20-%20Year%20Zero_init.js). See example:
 
 ![Year Zero](./images/yearzero.png)
 
