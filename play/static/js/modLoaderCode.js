@@ -11,6 +11,7 @@ const modMap = new Map();
 const tagList = [];
 let originalModsData = [];
 const repoModsByValue = new Map();
+const legacyRepoModValues = new Map();
 window.repoModsByValue = repoModsByValue;
 
 let customMods = new Set();
@@ -1077,9 +1078,6 @@ $(document).ready(async () => {
     gridEl.appendChild(loader);
   }
 
-  const modNameParam = getUrlParam("modName");
-  const localModParam = getUrlParam("localMod");
-
   favoriteMods = new Set(
     localStorage.getItem("favoriteMods")?.split(",") || [],
   );
@@ -1089,6 +1087,10 @@ $(document).ready(async () => {
   customMods = new Set(customModNames);
 
   await loadEntries();
+
+  const requestedModName = getUrlParam("modName");
+  const modNameParam = legacyRepoModValues.get(requestedModName) || requestedModName;
+  const localModParam = getUrlParam("localMod");
 
   // if loading a specific mod, skip building the gallery
   if (localModParam || modNameParam) {
@@ -2195,6 +2197,8 @@ async function loadEntries() {
         throw new TypeError("Each mods.json entry must include value, text, code1, and code2");
       }
       repoModsByValue.set(mod.value, mod);
+      const legacyValue = `repo:${decodeURIComponent(mod.code1.slice(3).replace(/_init\.js$/, ""))}`;
+      legacyRepoModValues.set(legacyValue, mod.value);
       return {
         value: mod.value,
         text: mod.text,
