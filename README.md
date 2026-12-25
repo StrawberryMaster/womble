@@ -3,9 +3,6 @@ A series of tools/addons/etc for The Campaign Trail mods.
 
 (Any suggestions or bug reports? Send us a note [here](https://github.com/StrawberryMaster/womble/issues/new/choose)!)
 
-## Play bundled mods
-Open [`play/`](./play/) on GitHub Pages to browse and play the repository's bundled scenarios. The standalone page reads [`play/mods.json`](./play/mods.json) and loads each mod's code directly from `mods/`. When running locally, serve the repository root over HTTP (for example, `python -m http.server`) rather than opening the page as a `file://` URL.
-
 ## Addon notes
 ### Apply effects to all candidates
 By default, effects in the answer global/state JSON only apply if the candidate specified in the `candidate` field *is also* the player candidate. [This snippet](./codes/apply_all_effects.js) removes that filter, allowing effects to apply to all candidates regardless of which one the player is. No other changes are needed, and it should work on any mod without any extra setup.
@@ -533,7 +530,7 @@ Mods listed here are in various stages of development, and may be incomplete or 
 
 I do not own the content in these mods (unless otherwise specified), and am not responsible for any of it. All credit goes to the original creators. If you are the creator or responsible for any of the content in these mods and would like it removed, please contact me so I can take it down.
 
-See [the mods folder](./mods) for the full list of mods.
+See [the mods folder](./mods) for the full list of mods, or (experimentally) open [`play/`](./play/) to browse and play the repository's bundled scenarios.
 
 ## Patched mods & compilations
 
