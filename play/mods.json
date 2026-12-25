@@ -1,0 +1,751 @@
+{
+  "mods": [
+    {
+      "value": "repo:mods/others/1804 - Assassin's Creed",
+      "text": "1804 - Assassin's Creed",
+      "code1": "../mods/others/1804%20-%20Assassin's%20Creed_init.js",
+      "code2": [
+        {
+          "ticket": "KenwayPinckney",
+          "src": "../mods/others/1804%20-%20Assassin's%20Creed_KenwayPinckney.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1860",
+      "text": "1860",
+      "code1": "../mods/others/1860_init.js",
+      "code2": [
+        {
+          "ticket": "BreckinridgeLane",
+          "src": "../mods/others/1860_BreckinridgeLane.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1868Reconvergence",
+      "text": "1868Reconvergence",
+      "code1": "../mods/others/1868Reconvergence_init.js",
+      "code2": [
+        {
+          "ticket": "StevensSumner",
+          "src": "../mods/others/1868Reconvergence_StevensSumner.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1900 Dewey",
+      "text": "1900 Dewey",
+      "code1": "../mods/restored/1900%20Dewey_init.js",
+      "code2": [
+        {
+          "ticket": "DeweyStevenson",
+          "src": "../mods/restored/1900%20Dewey_DeweyStevenson.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1916 Redux",
+      "text": "1916 Redux",
+      "code1": "../mods/others/1916%20Redux_init.js",
+      "code2": [
+        {
+          "ticket": "WilsonBaker",
+          "src": "../mods/others/1916%20Redux_WilsonBaker.js"
+        },
+        {
+          "ticket": "WilsonMarshall",
+          "src": "../mods/others/1916%20Redux_WilsonMarshall.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1930 - Weimar",
+      "text": "1930 - Weimar",
+      "code1": "../mods/others/1930%20-%20Weimar_init.js",
+      "code2": [
+        {
+          "ticket": "NSDAPHitler",
+          "src": "../mods/others/1930%20-%20Weimar_NSDAPHitler.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1932 Ireland",
+      "text": "1932 Ireland",
+      "code1": "../mods/others/1932%20Ireland_init.js",
+      "code2": [
+        {
+          "ticket": "FaíldeValera",
+          "src": "../mods/others/1932%20Ireland_Fa%C3%ADldeValera.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1936 RF",
+      "text": "1936 RF",
+      "code1": "../mods/others/1936%20RF_init.js",
+      "code2": [
+        {
+          "ticket": "CuttingLandon",
+          "src": "../mods/others/1936%20RF_CuttingLandon.js"
+        },
+        {
+          "ticket": "MoodyBarkley",
+          "src": "../mods/others/1936%20RF_MoodyBarkley.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1936KX",
+      "text": "1936KX",
+      "code1": "../mods/others/1936KX_init.js",
+      "code2": [
+        {
+          "ticket": "LandonKnox",
+          "src": "../mods/others/1936KX_LandonKnox.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1952Blue",
+      "text": "1952Blue",
+      "code1": "../mods/others/1952Blue_init.js",
+      "code2": [
+        {
+          "ticket": "DeweyBridges",
+          "src": "../mods/others/1952Blue_DeweyBridges.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1952T",
+      "text": "1952T",
+      "code1": "../mods/restored/1952T_init.js",
+      "code2": [
+        {
+          "ticket": "TrumanBarkley",
+          "src": "../mods/restored/1952T_TrumanBarkley.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1956a",
+      "text": "1956a",
+      "code1": "../mods/others/1956a_init.js",
+      "code2": [
+        {
+          "ticket": "KnowlandLodge",
+          "src": "../mods/others/1956a_KnowlandLodge.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1960DtK",
+      "text": "1960DtK",
+      "code1": "../mods/others/1960DtK_init.js",
+      "code2": [
+        {
+          "ticket": "JohnsonTawes",
+          "src": "../mods/others/1960DtK_JohnsonTawes.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1964MidnightRedux",
+      "text": "1964MidnightRedux",
+      "code1": "../mods/others/1964MidnightRedux_init.js",
+      "code2": [
+        {
+          "ticket": "GoldwaterMiller",
+          "src": "../mods/others/1964MidnightRedux_GoldwaterMiller.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1964Scoop",
+      "text": "1964Scoop",
+      "code1": "../mods/restored/1964Scoop_init.js",
+      "code2": [
+        {
+          "ticket": "JacksonConnally",
+          "src": "../mods/restored/1964Scoop_JacksonConnally.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1968 - DeanDemocracy",
+      "text": "1968 - DeanDemocracy",
+      "code1": "../mods/others/1968%20-%20DeanDemocracy_init.js",
+      "code2": [
+        {
+          "ticket": "DeanClift",
+          "src": "../mods/others/1968%20-%20DeanDemocracy_DeanClift.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1968 - Go Goldwater",
+      "text": "1968 - Go Goldwater",
+      "code1": "../mods/others/1968%20-%20Go%20Goldwater_init.js",
+      "code2": [
+        {
+          "ticket": "GoldwaterE. Miller",
+          "src": "../mods/others/1968%20-%20Go%20Goldwater_GoldwaterE.%20Miller.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1968 Nixon Redux - Pain and Suffering",
+      "text": "1968 Nixon Redux - Pain and Suffering",
+      "code1": "../mods/others/1968%20Nixon%20Redux%20-%20Pain%20and%20Suffering_init.js",
+      "code2": [
+        {
+          "ticket": "NixonAgnew",
+          "src": "../mods/others/1968%20Nixon%20Redux%20-%20Pain%20and%20Suffering_NixonAgnew.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1968Landon",
+      "text": "1968Landon",
+      "code1": "../mods/restored/1968Landon_init.js",
+      "code2": [
+        {
+          "ticket": "LandonRockefeller",
+          "src": "../mods/restored/1968Landon_LandonRockefeller.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1968Midnight",
+      "text": "1968Midnight",
+      "code1": "../mods/others/1968Midnight_init.js",
+      "code2": [
+        {
+          "ticket": "McGovernMcCarthy",
+          "src": "../mods/others/1968Midnight_McGovernMcCarthy.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/1972 - But A Man",
+      "text": "1972 - But A Man",
+      "code1": "../mods/1972%20-%20But%20A%20Man_init.js",
+      "code2": [
+        {
+          "ticket": "HumphreyMuskie",
+          "src": "../mods/1972%20-%20But%20A%20Man_HumphreyMuskie.js"
+        }
+      ],
+      "tags": [
+        "featured"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1972 - Go Goldwater",
+      "text": "1972 - Go Goldwater",
+      "code1": "../mods/others/1972%20-%20Go%20Goldwater_init.js",
+      "code2": [
+        {
+          "ticket": "ReaganTower",
+          "src": "../mods/others/1972%20-%20Go%20Goldwater_ReaganTower.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1972Viva",
+      "text": "1972Viva",
+      "code1": "../mods/others/1972Viva_init.js",
+      "code2": [
+        {
+          "ticket": "ReaganBaker",
+          "src": "../mods/others/1972Viva_ReaganBaker.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1976",
+      "text": "1976",
+      "code1": "../mods/others/1976_init.js",
+      "code2": [
+        {
+          "ticket": "JobsApple_Computer_Company",
+          "src": "../mods/others/1976_JobsApple_Computer_Company.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/1976 - Year Zero",
+      "text": "1976 - Year Zero",
+      "code1": "../mods/1976%20-%20Year%20Zero_init.js",
+      "code2": [],
+      "tags": [
+        "featured"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1976AFTON",
+      "text": "1976AFTON",
+      "code1": "../mods/others/1976AFTON_init.js",
+      "code2": [
+        {
+          "ticket": "AftonConnally",
+          "src": "../mods/others/1976AFTON_AftonConnally.js"
+        },
+        {
+          "ticket": "AftonDole",
+          "src": "../mods/others/1976AFTON_AftonDole.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1976Preach",
+      "text": "1976Preach",
+      "code1": "../mods/restored/1976Preach_init.js",
+      "code2": [
+        {
+          "ticket": "ChurchCarter",
+          "src": "../mods/restored/1976Preach_ChurchCarter.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1988IranContra",
+      "text": "1988IranContra",
+      "code1": "../mods/restored/1988IranContra_init.js",
+      "code2": [
+        {
+          "ticket": "WrightSarbanes",
+          "src": "../mods/restored/1988IranContra_WrightSarbanes.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/1993",
+      "text": "1993",
+      "code1": "../mods/restored/1993_init.js",
+      "code2": [],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1995 - Iraq",
+      "text": "1995 - Iraq",
+      "code1": "../mods/others/1995%20-%20Iraq_init.js",
+      "code2": [
+        {
+          "ticket": "HusseinIDB",
+          "src": "../mods/others/1995%20-%20Iraq_HusseinIDB.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1996 - Vincent Vega",
+      "text": "1996 - Vincent Vega",
+      "code1": "../mods/others/1996%20-%20Vincent%20Vega_init.js",
+      "code2": [
+        {
+          "ticket": "VegaWinnfield",
+          "src": "../mods/others/1996%20-%20Vincent%20Vega_VegaWinnfield.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/1997HK",
+      "text": "1997HK",
+      "code1": "../mods/others/1997HK_init.js",
+      "code2": [
+        {
+          "ticket": "ChinPatten",
+          "src": "../mods/others/1997HK_ChinPatten.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/2000N",
+      "text": "2000N",
+      "code1": "../mods/restored/2000N_init.js",
+      "code2": [
+        {
+          "ticket": "NunnBreaux",
+          "src": "../mods/restored/2000N_NunnBreaux.js"
+        },
+        {
+          "ticket": "SpecterWeld",
+          "src": "../mods/restored/2000N_SpecterWeld.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/2004Joementum",
+      "text": "2004Joementum",
+      "code1": "../mods/restored/2004Joementum_init.js",
+      "code2": [
+        {
+          "ticket": "LiebermanLandrieu",
+          "src": "../mods/restored/2004Joementum_LiebermanLandrieu.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2008 - Vice",
+      "text": "2008 - Vice",
+      "code1": "../mods/others/2008%20-%20Vice_init.js",
+      "code2": [
+        {
+          "ticket": "CheneyRumsfeld",
+          "src": "../mods/others/2008%20-%20Vice_CheneyRumsfeld.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/2008 Melly",
+      "text": "2008 Melly",
+      "code1": "../mods/restored/2008%20Melly_init.js",
+      "code2": [
+        {
+          "ticket": "YoungAnderson",
+          "src": "../mods/restored/2008%20Melly_YoungAnderson.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/2012 - American Nihilism",
+      "text": "2012 - American Nihilism",
+      "code1": "../mods/2012%20-%20American%20Nihilism_init.js",
+      "code2": [
+        {
+          "ticket": "RomneyRubio",
+          "src": "../mods/2012%20-%20American%20Nihilism_RomneyRubio.js"
+        }
+      ],
+      "tags": [
+        "featured"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2012 - Razistorija",
+      "text": "2012 - Razistorija",
+      "code1": "../mods/others/2012%20-%20Razistorija_init.js",
+      "code2": [
+        {
+          "ticket": "DodikMilanovic",
+          "src": "../mods/others/2012%20-%20Razistorija_DodikMilanovic.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2014 - Coracao Valente",
+      "text": "2014 - Coracao Valente",
+      "code1": "../mods/others/2014%20-%20Coracao%20Valente_init.js",
+      "code2": [
+        {
+          "ticket": "RousseffTemer",
+          "src": "../mods/others/2014%20-%20Coracao%20Valente_RousseffTemer.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/restored/2019NK",
+      "text": "2019NK",
+      "code1": "../mods/restored/2019NK_init.js",
+      "code2": [
+        {
+          "ticket": "FrontJong-un",
+          "src": "../mods/restored/2019NK_FrontJong-un.js"
+        }
+      ],
+      "tags": [
+        "restored"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2020 - The Heir (Clean)",
+      "text": "2020 - The Heir (Clean)",
+      "code1": "../mods/others/2020%20-%20The%20Heir%20(Clean)_init.js",
+      "code2": [
+        {
+          "ticket": "TrumpPence",
+          "src": "../mods/others/2020%20-%20The%20Heir%20(Clean)_TrumpPence.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2020 - The Heir (Uncut)",
+      "text": "2020 - The Heir (Uncut)",
+      "code1": "../mods/others/2020%20-%20The%20Heir%20(Uncut)_init.js",
+      "code2": [
+        {
+          "ticket": "TrumpPence",
+          "src": "../mods/others/2020%20-%20The%20Heir%20(Uncut)_TrumpPence.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2022JAIR",
+      "text": "2022JAIR",
+      "code1": "../mods/others/2022JAIR_init.js",
+      "code2": [
+        {
+          "ticket": "BolsonaroCommittee",
+          "src": "../mods/others/2022JAIR_BolsonaroCommittee.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2024 - Go Pat Go!",
+      "text": "2024 - Go Pat Go!",
+      "code1": "../mods/others/2024%20-%20Go%20Pat%20Go!_init.js",
+      "code2": [],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/2024 - Our Revolution",
+      "text": "2024 - Our Revolution",
+      "code1": "../mods/2024%20-%20Our%20Revolution_init.js",
+      "code2": [
+        {
+          "ticket": "SandersHarris",
+          "src": "../mods/2024%20-%20Our%20Revolution_SandersHarris.js"
+        }
+      ],
+      "tags": [
+        "featured"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2024 - Washington Governor",
+      "text": "2024 - Washington Governor",
+      "code1": "../mods/others/2024%20-%20Washington%20Governor_init.js",
+      "code2": [
+        {
+          "ticket": "ReichertState GOP",
+          "src": "../mods/others/2024%20-%20Washington%20Governor_ReichertState%20GOP.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2024LT",
+      "text": "2024LT",
+      "code1": "../mods/others/2024LT_init.js",
+      "code2": [
+        {
+          "ticket": "NAŽemaitaitis",
+          "src": "../mods/others/2024LT_NA%C5%BDemaitaitis.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2025 to 2029",
+      "text": "2025 to 2029",
+      "code1": "../mods/others/2025%20to%202029_init.js",
+      "code2": [
+        {
+          "ticket": "HarrisWalz",
+          "src": "../mods/others/2025%20to%202029_HarrisWalz.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2028 - Smoke In The Air",
+      "text": "2028 - Smoke In The Air",
+      "code1": "../mods/others/2028%20-%20Smoke%20In%20The%20Air_init.js",
+      "code2": [
+        {
+          "ticket": "ExeonPerson",
+          "src": "../mods/others/2028%20-%20Smoke%20In%20The%20Air_ExeonPerson.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2028 - Soul of the Nation",
+      "text": "2028 - Soul of the Nation",
+      "code1": "../mods/others/2028%20-%20Soul%20of%20the%20Nation_init.js",
+      "code2": [
+        {
+          "ticket": "Harris_",
+          "src": "../mods/others/2028%20-%20Soul%20of%20the%20Nation_Harris_.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2028Redux",
+      "text": "2028Redux",
+      "code1": "../mods/others/2028Redux_init.js",
+      "code2": [
+        {
+          "ticket": "NewsomWarnock",
+          "src": "../mods/others/2028Redux_NewsomWarnock.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/2073-2076",
+      "text": "2073-2076",
+      "code1": "../mods/others/2073-2076_init.js",
+      "code2": [
+        {
+          "ticket": "'Opposition'Nordeck",
+          "src": "../mods/others/2073-2076_'Opposition'Nordeck.js"
+        },
+        {
+          "ticket": "RodneyRichardson",
+          "src": "../mods/others/2073-2076_RodneyRichardson.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    },
+    {
+      "value": "repo:mods/others/Clacton By-election",
+      "text": "Clacton By-election",
+      "code1": "../mods/others/Clacton%20By-election_init.js",
+      "code2": [
+        {
+          "ticket": "BinfaceBinface",
+          "src": "../mods/others/Clacton%20By-election_BinfaceBinface.js"
+        }
+      ],
+      "tags": [
+        "others"
+      ]
+    }
+  ]
+}

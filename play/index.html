@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Play Campaign Trail scenarios and community-made mods from the womble repository.">
+  <meta name="theme-color" content="#3a3360">
+  <title>Campaign Trail - womble</title>
+  <link rel="stylesheet" href="./static/amusa_main_2016032801.css">
+  <link rel="stylesheet" href="./static/css/community.css">
+  <link rel="stylesheet" href="https://code.jquery.com/ui/1.14.1/themes/base/jquery-ui.css">
+  <link rel="shortcut icon" href="./static/34starcircle-2.png" type="image/png">
+  <script src="https://code.jquery.com/jquery-4.0.0.min.js" defer></script>
+  <script src="https://code.jquery.com/ui/1.14.1/jquery-ui.min.js" defer></script>
+  <script src="./static/js/lib/raphael.js" defer></script>
+  <script src="./static/js/indexCode.js" defer></script>
+  <script src="./static/js/customThemeCode.js" defer></script>
+  <script src="./static/js/modLoaderCode.js" defer></script>
+  <script src="./static/js/cheats.js" defer></script>
+  <script src="./static/js/consoleCheats.js" defer></script>
+  <script src="./static/js/achievements.js" defer></script>
+  <script src="./static/js/lib/md5.js" defer></script>
+  <script src="./static/js/lib/gradient.js" defer></script>
+  <script src="./static/js/sea_to_sea.js" defer></script>
+  <script src="./static/js/campaign_trail.js" defer></script>
+  <script src="./static/js/remote.js" defer></script>
+  <script src="./static/js/mobileStyle.js" defer></script>
+  <script src="./static/js/variableChangeTooltip.js" defer></script>
+</head>
+<body class="base">
+  <div id="announcement" class="announcement" style="display:none"></div>
+  <div id="cheatIndicator" class="cheatIndicator" style="display:none">AUTO-PLAY ENABLED</div>
+  <div id="benefitwindow" style="display:none"><div id="benefitwindowheader">Benefit Checker</div><div id="benefitcontent"></div></div>
+  <div id="achwindow" style="display:none"><div id="achwindowheader">Achievements</div><div id="achcontent"></div></div>
+  <div id="wittyquote" style="display:none"></div>
+
+  <div class="container">
+    <div class="center">
+      <img src="https://opapeldetrouxa.neocities.org/files/pierce.webp" id="header" alt="Campaign Trail Showcase" width="900" height="299">
+    </div>
+    <div class="content_box">
+      <div class="content_single">
+        <div id="game_window">
+          <div class="game_header"><h2>The Campaign Trail</h2></div>
+          <div class="below_header" id="below_header">
+            <div class="inner_window_front" id="inner_window_1">
+              <h3>Do you have what it takes to win a presidential election?</h3>
+              <ul>
+                <li>Select a year and a candidate to find out.</li>
+                <li>You will answer questions about your platform and positions, and also about your campaign strategy.</li>
+                <li>The answers will affect your popularity for better or worse, both nationally and in individual states.</li>
+                <li>Walk the fine line between appealing to your base and winning a majority of the votes.</li>
+              </ul>
+              <span class="campaign_trail_start_emphasis">
+                <button id="game_start"><strong>Click here to begin!</strong></button>
+              </span>
+            </div>
+          </div>
+          <div id="bottomBar" class="inner_window_front" style="display:none"></div>
+        </div>
+
+        <section class="footer" aria-label="Game controls">
+          <h3>Campaign options</h3>
+          <div id="theme_picker" class="theme-picker-controls"></div>
+          <div id="music_player" style="display:none">
+            <button onclick="document.getElementById('campaigntrailmusic').play()">Play soundtrack</button>
+            <button onclick="document.getElementById('campaigntrailmusic').pause()">Pause</button>
+            <audio id="campaigntrailmusic" loop hidden></audio>
+          </div>
+          <button id="modLoadReveal" onclick="const loader = document.getElementById('modloaddiv'); loader.style.display = loader.style.display === 'none' ? 'block' : 'none'">Choose a mod</button>
+          <div id="modloaddiv" style="display:none">
+            <label for="modSelect" class="mod-select-label">Available mods</label>
+            <select id="modSelect" onchange="modSelectChange()"></select>
+            <button id="submitMod">Play selected mod</button>
+            <div id="customMenu" style="display:none">
+              <textarea id="codeset1" aria-label="Code Set 1"></textarea>
+              <textarea id="codeset2" aria-label="Code Set 2"></textarea>
+              <textarea id="codeset3" aria-label="Endings code"></textarea>
+              <input id="customModName" type="text" aria-label="Custom mod name">
+              <button id="saveMod" onclick="addCustomModButton()">Save custom mod</button>
+            </div>
+            <input id="importfile" type="file" hidden>
+          </div>
+          <button id="achButton" onclick="openAchievements()">Achievements</button>
+          <div id="copyLinkButton" style="display:none"><button onclick="copyModLink()">Copy mod link</button></div>
+          <button id="goBackButton" style="display:none" onclick="window.location.href = './index.html'">Back to mods</button>
+        </section>
+
+        <section id="featured-mods-area" aria-label="Community mods">
+          <div class="mod-modes" style="display:flex;justify-content:center">
+            <button class="mode-button pressed" onclick="setMode(event, 'all')">All Mods</button>
+            <button class="mode-button" onclick="setMode(event, 'new')">New Releases</button>
+          </div>
+          <div class="tab">
+            <button class="tablinks active" onclick="setCategory(event, 'all')">All</button>
+            <button class="tablinks tab-favorites" onclick="setCategory(event, 'favorites')">Favorites</button>
+          </div>
+          <div id="tags" class="tags-grid"></div>
+          <div class="mod-toolbar">
+            <div class="mod-search">
+              <label for="modSearch">Search mods</label>
+              <input id="modSearch" type="search" placeholder="Search by name..." oninput="filterMods(event)">
+            </div>
+            <div class="mod-sort">
+              <label for="modSorting" class="mod-sort-label">Sort by</label>
+              <select id="modSorting" class="mod-sort-select" onchange="onChangeModSorter(event)">
+                <option value="chrono">Year (oldest)</option>
+                <option value="chronoNew">Year (newest)</option>
+                <option value="mostFav">Popularity</option>
+                <option value="mostPlays">Plays</option>
+              </select>
+            </div>
+            <div class="mod-legacy-view"></div>
+          </div>
+          <div id="mod-grid" class="community-grid"></div>
+        </section>
+
+        <footer id="site_credits">
+          <p class="site-credit-copy">Bundled from the <a href="https://github.com/StrawberryMaster/womble">womble repository</a>.</p>
+          <p class="site-credit-attribution">A simplified adaptation of <a href="https://campaigntrailshowcase.com/">Campaign Trail Showcase</a>, based off American History USA, originally created by Dan Bryan in 2012.</p>
+          <div class="site-credit-actions" aria-label="Display options">
+            <button id="customThemesButton" type="button" onclick="toggleModBoxThemes()">Mod themes</button>
+            <button id="mobileModeButton" type="button" onclick="toggleMobileMode()">Mobile mode</button>
+          </div>
+          <span id="year" class="site-credit-year"></span>
+        </footer>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
