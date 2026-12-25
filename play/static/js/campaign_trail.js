@@ -2298,9 +2298,12 @@ function renderOptions(electionId, candId, runId) {
           const theorId = `${e.code2_id || year}_${cand}${run}`;
           // theorId = $("#modSelect")[0].value
 
-          const repoCode2 = campaignTrail_temp.repo_mod_code2?.[
-            `${cand}${run}`.toLowerCase().replace(/[^a-z0-9]/g, "")
-          ];
+          const repoCode2ByTicket = campaignTrail_temp.repo_mod_code2;
+          const repoTicket = `${cand}${run}`.toLowerCase().replace(/[^a-z0-9]/g, "");
+          const repoCode2 = repoCode2ByTicket?.[repoTicket]
+            ?? (campaignTrail_temp.repo_mod && Object.keys(repoCode2ByTicket ?? {}).length === 1
+              ? Object.values(repoCode2ByTicket)[0]
+              : undefined);
 
           if (repoCode2) {
             executeMod(repoCode2, {
@@ -2315,7 +2318,7 @@ function renderOptions(electionId, candId, runId) {
             evalFromUrl(`./static/mods/${theorId}.html`, () => {
               tempFuncO(e);
             });
-          } else {
+          } else if (typeof customMod === "string") {
             // check memory cache
             let code2 = window.campaignTrail_temp ? window.campaignTrail_temp.custom_code_2 : null;
 
@@ -2336,20 +2339,21 @@ function renderOptions(electionId, candId, runId) {
               }
             }
 
-            if (!campaignTrail_temp.repo_mod) {
-              if (code2) {
-                executeMod(code2, {
-                  campaignTrail_temp,
-                  window,
-                  document,
-                  $,
-                  jQuery
-                });
-              } else {
-                console.error("Code 2 was not found for custom mod: " + customMod);
-              }
+            if (code2) {
+              executeMod(code2, {
+                campaignTrail_temp,
+                window,
+                document,
+                $,
+                jQuery
+              });
+            } else {
+              console.error("Code 2 was not found for custom mod: " + customMod);
             }
 
+            tempFuncO(e);
+          } else {
+            console.error(`Code 2 was not found for repository mod ticket: ${repoTicket}`);
             tempFuncO(e);
           }
 
