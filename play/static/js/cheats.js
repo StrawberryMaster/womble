@@ -182,8 +182,6 @@ function activateBenefitCheck() {
   cheatsActive = true;
   const benefitWindow = document.getElementById("benefitwindow");
   if (benefitWindow) benefitWindow.style.display = "block";
-  const showBtn = document.getElementById("showBenefitCheckButton");
-  if (showBtn) showBtn.style.display = "inline-block";
   benefitCheckerEnabled = true;
   startBenefitObserver();
   // render once immediately to populate the window
@@ -192,13 +190,19 @@ function activateBenefitCheck() {
 
 let cheatMenuAlreadyActivated = false;
 function activateCheatMenu() {
-  if (cheatMenuAlreadyActivated) return;
-
   const menu = document.getElementById("cheatMenu");
-  if (menu) menu.style.display = "inline-block";
-  
+  if (!menu) return;
+
+  if (cheatMenuAlreadyActivated) {
+    menu.style.display = "block";
+    document.getElementById("cheatMenuToggle")?.setAttribute("aria-expanded", "true");
+    return;
+  }
+
+  menu.style.display = "block";
   cheatMenuAlreadyActivated = true;
   cheatsActive = true;
+  document.getElementById("cheatMenuToggle")?.setAttribute("aria-expanded", "true");
 
   const difficultySlider = document.getElementById("difficultySlider");
   const difficultyValue = document.getElementById("difficultyValue");
@@ -217,6 +221,20 @@ function activateCheatMenu() {
       campaignTrail_temp.difficulty_level_multiplier = Number.parseFloat(this.value);
     };
   }
+}
+
+function toggleCheatMenu() {
+  const menu = document.getElementById("cheatMenu");
+  if (!menu) return;
+
+  if (!cheatMenuAlreadyActivated) {
+    activateCheatMenu();
+    return;
+  }
+
+  const isOpen = menu.style.display !== "none";
+  menu.style.display = isOpen ? "none" : "block";
+  document.getElementById("cheatMenuToggle")?.setAttribute("aria-expanded", String(!isOpen));
 }
 
 async function benefitChecker() {

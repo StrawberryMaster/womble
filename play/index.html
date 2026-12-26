@@ -30,7 +30,7 @@
 <body class="base">
   <div id="announcement" class="announcement" style="display:none"></div>
   <div id="cheatIndicator" class="cheatIndicator" style="display:none">AUTO-PLAY ENABLED</div>
-  <div id="benefitwindow" style="display:none"><div id="benefitwindowheader">Benefit Checker</div><div id="benefitcontent"></div></div>
+  <div id="benefitwindow" style="display:none"><div id="benefitwindowheader"><button onclick="hideBenefitChecker()" id="benefitclose" aria-label="Close benefit checker">X</button> Benefit Checker</div><div id="benefitcontent"></div></div>
   <div id="achwindow" style="display:none"><div id="achwindowheader">Achievements</div><div id="achcontent"></div></div>
   <div id="wittyquote" style="display:none"></div>
 
@@ -119,8 +119,27 @@
           <p class="site-credit-copy">Bundled from the <a href="https://github.com/StrawberryMaster/womble">womble repository</a>.</p>
           <p class="site-credit-attribution">A simplified adaptation of <a href="https://campaigntrailshowcase.com/">Campaign Trail Showcase</a>, based off American History USA, originally created by Dan Bryan in 2012.</p>
           <div class="site-credit-actions" aria-label="Display options">
+            <button id="benefitCheckButton" type="button" onclick="activateBenefitCheck()">Benefit Checker</button>
+            <button id="cheatMenuToggle" type="button" aria-expanded="false" aria-controls="cheatMenu" onclick="toggleCheatMenu()">Cheat Menu</button>
             <button id="customThemesButton" type="button" onclick="toggleModBoxThemes()">Mod themes</button>
             <button id="mobileModeButton" type="button" onclick="toggleMobileMode()">Mobile mode</button>
+          </div>
+          <div id="cheatMenu" style="display:none">
+            <div class="cheat-menu-section">
+              <label for="difficultySlider">Difficulty</label>
+              <input type="range" min="0" max="100" step="0.25" value="1" id="difficultySlider">
+              <input type="number" step="any" id="difficultyValue" aria-label="Difficulty multiplier">
+            </div>
+            <div class="cheat-menu-section">
+              <button type="button" onclick="turnOffVisits()">Turn off visits</button>
+              <label class="sr-only" for="skipQuestionValue">Question number to skip to</label>
+              <input type="number" id="skipQuestionValue" placeholder="Question to skip to">
+              <button type="button" onclick="skipQuestion(event)">Skip to question</button>
+            </div>
+            <div class="cheat-menu-section">
+              <button type="button" onclick="addSTSSMoney()">"Borrow" $1,000,000 (STSS only)</button>
+              <button type="button" onclick="useConsoleCheats()">Open console</button>
+            </div>
           </div>
           <span id="year" class="site-credit-year"></span>
         </footer>

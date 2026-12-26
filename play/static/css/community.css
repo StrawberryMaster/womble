@@ -1142,6 +1142,49 @@
   margin-top: 8px;
 }
 
+#cheatMenu {
+  box-sizing: border-box;
+  margin: 12px auto;
+  padding: 14px;
+  max-width: 760px;
+  border: 1px solid rgba(120, 140, 170, .55);
+  border-radius: 8px;
+  text-align: left;
+}
+
+.cts-theme #cheatMenu {
+  color: #202936;
+  background: #f3f6f8;
+}
+
+.classic-theme #cheatMenu {
+  color: #202936;
+  background: #fff;
+}
+
+.cheat-menu-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.cheat-menu-section label {
+  font-weight: 700;
+}
+
+.cheat-menu-section input[type="number"] {
+  box-sizing: border-box;
+  max-width: 190px;
+  padding: 8px;
+}
+
+#difficultySlider {
+  max-width: min(320px, 55vw);
+}
+
 .cts-theme #site_credits {
   color: #fff;
   background: rgba(15, 29, 49, .72);
