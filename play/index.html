@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -27,28 +28,41 @@
   <script src="./static/js/mobileStyle.js" defer></script>
   <script src="./static/js/variableChangeTooltip.js" defer></script>
 </head>
+
 <body class="base">
   <div id="announcement" class="announcement" style="display:none"></div>
   <div id="cheatIndicator" class="cheatIndicator" style="display:none">AUTO-PLAY ENABLED</div>
-  <div id="benefitwindow" style="display:none"><div id="benefitwindowheader"><button onclick="hideBenefitChecker()" id="benefitclose" aria-label="Close benefit checker">X</button> Benefit Checker</div><div id="benefitcontent"></div></div>
-  <div id="achwindow" style="display:none"><div id="achwindowheader">Achievements</div><div id="achcontent"></div></div>
+  <div id="benefitwindow" style="display:none">
+    <div id="benefitwindowheader"><button onclick="hideBenefitChecker()" id="benefitclose"
+        aria-label="Close benefit checker">X</button> Benefit Checker</div>
+    <div id="benefitcontent"></div>
+  </div>
+  <div id="achwindow" style="display:none">
+    <div id="achwindowheader">Achievements</div>
+    <div id="achcontent"></div>
+  </div>
   <div id="wittyquote" style="display:none"></div>
 
   <div class="container">
     <div class="center">
-      <img src="https://opapeldetrouxa.neocities.org/files/pierce.webp" id="header" alt="Campaign Trail Showcase" width="900" height="299">
+      <img src="https://opapeldetrouxa.neocities.org/files/pierce.webp" id="header" alt="Campaign Trail Showcase"
+        width="900" height="299">
     </div>
     <div class="content_box">
       <div class="content_single">
         <div id="game_window">
-          <div class="game_header"><h2>The Campaign Trail</h2></div>
+          <div class="game_header">
+            <h2>The Campaign Trail</h2>
+          </div>
           <div class="below_header" id="below_header">
             <div class="inner_window_front" id="inner_window_1">
               <h3>Do you have what it takes to win a presidential election?</h3>
               <ul>
                 <li>Select a year and a candidate to find out.</li>
-                <li>You will answer questions about your platform and positions, and also about your campaign strategy.</li>
-                <li>The answers will affect your popularity for better or worse, both nationally and in individual states.</li>
+                <li>You will answer questions about your platform and positions, and also about your campaign strategy.
+                </li>
+                <li>The answers will affect your popularity for better or worse, both nationally and in individual
+                  states.</li>
                 <li>Walk the fine line between appealing to your base and winning a majority of the votes.</li>
               </ul>
               <span class="campaign_trail_start_emphasis">
@@ -67,7 +81,9 @@
             <button onclick="document.getElementById('campaigntrailmusic').pause()">Pause</button>
             <audio id="campaigntrailmusic" loop hidden></audio>
           </div>
-          <button id="modLoadReveal" onclick="const loader = document.getElementById('modloaddiv'); loader.style.display = loader.style.display === 'none' ? 'block' : 'none'">Choose a mod</button>
+          <button id="modLoadReveal"
+            onclick="const loader = document.getElementById('modloaddiv'); loader.style.display = loader.style.display === 'none' ? 'block' : 'none'">Choose
+            a mod</button>
           <div id="modloaddiv" style="display:none">
             <label for="modSelect" class="mod-select-label">Available mods</label>
             <select id="modSelect" onchange="modSelectChange()"></select>
@@ -83,7 +99,8 @@
           </div>
           <button id="achButton" onclick="openAchievements()">Achievements</button>
           <div id="copyLinkButton" style="display:none"><button onclick="copyModLink()">Copy mod link</button></div>
-          <button id="goBackButton" style="display:none" onclick="window.location.href = './index.html'">Back to mods</button>
+          <button id="goBackButton" style="display:none" onclick="window.location.href = './index.html'">Back to
+            mods</button>
         </section>
 
         <section id="featured-mods-area" aria-label="Community mods">
@@ -94,6 +111,18 @@
           <div class="tab">
             <button class="tablinks active" onclick="setCategory(event, 'all')">All</button>
             <button class="tablinks tab-favorites" onclick="setCategory(event, 'favorites')">Favorites</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('[0-1][0-6][0-9][0-9]|BCE'))">Pre
+              1700s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('1[7-8][0-9][0-9]'))">1700s-1800s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('19[0-3][0-9]'))">1900s-1930s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('19[4-5][0-9]'))">1940s-1950s</button>
+            <button class="tablinks"
+              onclick="setCategory(event, new RegExp('19[6-7][0-9]|1969-1972'))">1960s-1970s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('19[8-9][0-9]'))">1980s-1990s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('200[0-9][^(BCE)]?|2008'))">2000s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('201[0-9][^(BCE)]?'))">2010s</button>
+            <button class="tablinks" onclick="setCategory(event, new RegExp('20[2-9][0-9]|2[1-9][0-9][0-9]'))">2020s and
+              Beyond</button>
           </div>
           <div id="tags" class="tags-grid"></div>
           <div class="mod-toolbar">
@@ -116,11 +145,15 @@
         </section>
 
         <footer id="site_credits">
-          <p class="site-credit-copy">Bundled from the <a href="https://github.com/StrawberryMaster/womble">womble repository</a>.</p>
-          <p class="site-credit-attribution">A simplified adaptation of <a href="https://campaigntrailshowcase.com/">Campaign Trail Showcase</a>, based off American History USA, originally created by Dan Bryan in 2012.</p>
+          <p class="site-credit-copy">Bundled from the <a href="https://github.com/StrawberryMaster/womble">womble
+              repository</a>.</p>
+          <p class="site-credit-attribution">A simplified adaptation of <a
+              href="https://campaigntrailshowcase.com/">Campaign Trail Showcase</a>, based off American History USA,
+            originally created by Dan Bryan in 2012.</p>
           <div class="site-credit-actions" aria-label="Display options">
             <button id="benefitCheckButton" type="button" onclick="activateBenefitCheck()">Benefit Checker</button>
-            <button id="cheatMenuToggle" type="button" aria-expanded="false" aria-controls="cheatMenu" onclick="toggleCheatMenu()">Cheat Menu</button>
+            <button id="cheatMenuToggle" type="button" aria-expanded="false" aria-controls="cheatMenu"
+              onclick="toggleCheatMenu()">Cheat Menu</button>
             <button id="customThemesButton" type="button" onclick="toggleModBoxThemes()">Mod themes</button>
             <button id="mobileModeButton" type="button" onclick="toggleMobileMode()">Mobile mode</button>
           </div>
@@ -147,4 +180,5 @@
     </div>
   </div>
 </body>
+
 </html>
