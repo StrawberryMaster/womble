@@ -523,6 +523,21 @@ disableCheats = () => {
 
 disableCheats();
 
+campaignTrail_temp.modBoxTheme = {
+    "header_color": "#1b365d",
+    "header_text_color": "#ffffff",
+    "header_text_shadow": "1px 1px 2px rgba(0, 0, 0, 0.7)",
+    "description_background_color": "#e9f2fa",
+    "description_text_color": "#222",
+    "main_color": "#d6e6f5",
+    "secondary_color": "#132641",
+    "secondary_hover_color": "#36475e",
+    "scrollbar_color": "#d6e6f5 #ffffff",
+    "scrollbar_width": "auto",
+    "image_border": "4px solid #111827",
+    "ui_text_color": "#111827"
+};
+
 // Music player
 // This is a modified version of the music player
 // used in the mockup Perpetual American Terror.

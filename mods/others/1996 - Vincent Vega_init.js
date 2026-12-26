@@ -13,7 +13,6 @@ campaignTrail_temp.election_json = [
             "recommended_reading": "<div class=\"vv-tribute\" style=\"max-width:640px;margin:16px auto 14px;padding:0 14px;box-sizing:border-box;text-align:center;font-family:Arial,Helvetica,sans-serif;color:#434343\"><div style=\"font:11px/1.2 Arial,Helvetica,sans-serif;letter-spacing:.5px;color:#c8a24a\">INSPIRED BY THE FILM BY</div><div style=\"font:bold 22px/1.25 Arial,Helvetica,sans-serif;color:#434343;margin:2px 0 10px\">QUENTIN TARANTINO</div><p style=\"margin:0 0 12px;font:13px/1.4 Arial,Helvetica,sans-serif;color:#434343;text-align:center\">Vincent, Jules and Marsellus all come from <i>Pulp Fiction</i> (1994), written and directed by Quentin Tarantino. This whole crooked 1996 is a love letter to it. If you have never seen it, go watch it tonight. If you have, it is time to watch it again.</p><div style=\"font:bold 13px/1.6 Arial,Helvetica,sans-serif\"><a href=\"https://www.justwatch.com/us/movie/pulp-fiction\" style=\"color:#f2c12e;font-weight:bold;text-decoration:underline;margin:0 6px\" target=\"_blank\" rel=\"noopener\">Where to stream</a><a href=\"https://tv.apple.com/us/movie/pulp-fiction/umc.cmc.1hfvw2p79f9qdeydow8nmrn7t\" style=\"color:#f2c12e;font-weight:bold;text-decoration:underline;margin:0 6px\" target=\"_blank\" rel=\"noopener\">Apple TV</a><a href=\"https://www.amazon.com/s?k=pulp+fiction+1994&amp;i=instant-video\" style=\"color:#f2c12e;font-weight:bold;text-decoration:underline;margin:0 6px\" target=\"_blank\" rel=\"noopener\">Prime Video</a><a href=\"https://www.imdb.com/title/tt0110912/\" style=\"color:#f2c12e;font-weight:bold;text-decoration:underline;margin:0 6px\" target=\"_blank\" rel=\"noopener\">IMDb</a></div></div>",
             "has_visits": 1,
             "no_electoral_majority_image": "https://thecampaigntrail.net/static/images/1996deadlock.jpeg",
-            "creator": "Vincent Vega Mod",
             "display_year": "1996",
             "recommended_reading_enabled": true,
             "site_description": "<style>.vv-gore-h { margin: 0 0 6px !important; padding: 0 !important; text-align: center; font: 400 44px/1 Impact, 'Arial Narrow Bold', 'Arial Black', sans-serif !important; letter-spacing: 1px; color: #000000 !important; background: none !important; border: 0 !important; text-transform: uppercase; } .vv-gore-burger { margin: 10px 0 0 !important; font: 400 15px/1.2 Impact, 'Arial Narrow Bold', 'Arial Black', sans-serif !important; letter-spacing: .5px; color: #000000 !important; }</style><h2 class=\"vv-gore-h\">GORE</h2><p>In 1992, President George Bush narowly defeated Govenor Bill Clinton, winning a second term on the strenght of the Gulf War and a late economic recovery. Four years latter, Bush is retiring and Vice President Dan Qualye has secured the Republican nomination.</p><p>The Democrats, out of the Whitehouse since 1981, turn to Senator Al Gore of Tennesee. Can Gore end the Republican era or will Quayle extend it to twenty years??</p><p class=\"vv-gore-burger\">How much would a burger cost?....</p>",
@@ -205,7 +204,7 @@ campaignTrail_temp.temp_election_list = [
         "id": 9,
         "year": 1996,
         "is_premium": 0,
-        "display_year": "1996 (Gore vs. Qualye)"
+        "display_year": "1996 (Gore vs. Quayle)"
     }
 ];
 
