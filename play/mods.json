@@ -205,20 +205,6 @@
       ]
     },
     {
-      "value": "1968 - DeanDemocracy",
-      "text": "1968 DeanDemocracy",
-      "code1": "../mods/others/1968%20-%20DeanDemocracy_init.js",
-      "code2": [
-        {
-          "ticket": "DeanClift",
-          "src": "../mods/others/1968%20-%20DeanDemocracy_DeanClift.js"
-        }
-      ],
-      "tags": [
-        "Others"
-      ]
-    },
-    {
       "value": "1968 - Go Goldwater",
       "text": "1968: Go Goldwater",
       "code1": "../mods/others/1968%20-%20Go%20Goldwater_init.js",
@@ -643,7 +629,7 @@
     },
     {
       "value": "2028 - Smoke In The Air",
-      "text": "2028 - Smoke In The Air",
+      "text": "2028: Smoke In The Air",
       "code1": "../mods/others/2028%20-%20Smoke%20In%20The%20Air_init.js",
       "code2": [
         {
@@ -657,7 +643,7 @@
     },
     {
       "value": "2028 - Soul of the Nation",
-      "text": "2028 - Soul of the Nation",
+      "text": "2028: Soul of the Nation",
       "code1": "../mods/others/2028%20-%20Soul%20of%20the%20Nation_init.js",
       "code2": [
         {
