@@ -31,6 +31,7 @@ campaignTrail_temp.election_json = [
             "year": 2016,
             "display_year": "2028: SOUL OF THE NATION",
             "summary": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\" />\n  <title>Collapse Messaging — XP Blue Theme</title>\n  <style>\n    body {\n      color: #00224d;\n      font-size: 16px;\n      font-style: italic;\n    }\n\n    .xp-text {\n      letter-spacing: 0.02em;\n      font-weight: 500;\n      text-shadow: 1px 1px 0 #aaccff88;\n      max-width: 720px;\n      margin: auto;\n      padding: 20px;\n      border-radius: 12px;\n    }\n\n    .tooltip-word {\n      position: relative;\n      cursor: help;\n      font-weight: 600;\n      color: #002d6a;\n      border-bottom: 1.5px dotted #0044cc;\n      transition: color 0.3s ease, text-shadow 0.3s ease, border-color 0.3s ease;\n      font-style: italic;\n    }\n\n    .tooltip-word:hover {\n      color: #0055ff;\n      text-shadow:\n        0 0 1px #77aaff,\n        0 0 2px #003399;\n      border-color: #77aaff;\n    }\n\n    .tooltip-word .tooltip-content {\n      position: absolute;\n      bottom: 130%;\n      left: 50%;\n      transform: translateX(-50%) translateY(8px);\n      background: linear-gradient(180deg, #4d79ff, #003399);\n      color: #fff;\n      font-size: 12px;\n      font-family: Verdana, Geneva, Tahoma, sans-serif;\n      font-weight: 700;\n      padding: 8px 10px;\n      border: 2px outset #003399;\n      border-radius: 4px;\n      box-shadow: 2px 2px 8px rgba(0, 51, 153, 0.8);\n      white-space: nowrap;\n      opacity: 0;\n      visibility: hidden;\n      pointer-events: none;\n      z-index: 10;\n      transition:\n        opacity 0.35s ease,\n        transform 0.35s ease,\n        visibility 0s linear 0.35s;\n      text-shadow: 1px 1px 2px #000044;\n      filter: drop-shadow(0 0 2px #0033aa);\n    }\n\n    .tooltip-word:hover .tooltip-content {\n      opacity: 1;\n      visibility: visible;\n      pointer-events: none;\n      transition-delay: 0s;\n      transform: translateX(-50%) translateY(0);\n    }\n\n    .tooltip-content img {\n      display: block;\n      margin-top: 5px;\n      max-width: 180px;\n      max-height: 120px;\n      border: 1px solid #fff;\n      box-shadow: 0 0 5px #000055;\n    }\n\n    .bold {\n      font-weight: 700;\n    }\n\n    .underline {\n      text-decoration: underline;\n    }\n\n    .caps {\n      text-transform: uppercase;\n      font-weight: 700;\n    }\n  </style>\n</head>\n<body>\n\n<div class=\"xp-text\">\n  <span class=\"tooltip-word\">\n    2028. The nation reels in dysfunction.\n    <span class=\"tooltip-content\">\n      Inflation soars, institutions fray.\n      <img src=\"https://i.imgur.com/WraYo57.png\" alt=\"Crumbling Capitol\">\n    </span>\n  </span>  \n  Major cities are hollowed out by crime and flight. Faith, law, and civil order—<span class=\"tooltip-word\">\n    corroded\n    <span class=\"tooltip-content\">\n      Eroded by policy and neglect.\n      <img src=\"https://i.imgur.com/a1eWV3Q.png\" alt=\"Abandoned Church\">\n    </span>\n  </span> in the name of making America Great Again.\n  <br><br>\n  Donald Trump emerges once more—<span class=\"tooltip-word underline bold\">\n    for a third term\n    <span class=\"tooltip-content\">\n      Legal challenges linger, but the campaign rolls on.\n      <img src=\"https://i.imgur.com/nTac31I.png\" alt=\"Rally Crowd\">\n    </span>\n  </span>—flanked now by Senator Marco Rubio, after Vance was pushed aside in a silent intraparty coup. Kamala Harris, unpopular and embattled, secures renomination with no real challenger.\n  <br><br>\n  The campaign is a <span class=\"tooltip-word\">\n    re-match\n    <span class=\"tooltip-content\">\n      But stakes have only grown.\n      <img src=\"https://i.imgur.com/r0FSxKU.png\">\n    </span>\n  </span>—but one weighed down by four more years of division, censorship, and economic instability.\n  <span class=\"tooltip-word caps\">\n    The soul of the nation\n    <span class=\"tooltip-content\">\n      It won’t survive another wrong turn.\n      <img src=\"https://i.imgur.com/jhGpEog.jpeg\" alt=\"Abandoned Schoolhouse\">\n    </span>\n  </span> hangs in the balance. There are no more guardrails. There is no next time.\n</div>\n\n</body>\n</html>\n",
+            "site_description": "<style>.xp-text { color: #00224d; font-size: 14px; font-style: italic; letter-spacing: 0.02em; font-weight: 500; text-shadow: 1px 1px 0 #aaccff88; padding: 5px; line-height: 1.2; } .xp-text .xp-bold { font-weight: 700; } .xp-text .xp-underline { text-decoration: underline; } .xp-text .xp-caps { text-transform: uppercase; font-weight: 700; }</style><div class='xp-text'>2028. The nation reels in dysfunction. Major cities are hollowed out by crime and flight. Faith, law, and civil order—corroded in the name of making America Great Again.<br><br>Donald Trump emerges once more—<span class='xp-underline xp-bold'>for a third term</span>—flanked now by Senator Marco Rubio, after Vance was pushed aside in a silent intraparty coup. Kamala Harris, unpopular and embattled, secures renomination with no real challenger.<br><br>The campaign is a re-match—but one weighed down by four more years of division, censorship, and economic instability. <span class='xp-caps'>The soul of the nation</span> hangs in the balance. There are no more guardrails. There is no next time.</div>",
             "image_url": "https://i.imgur.com/afAOQxi.png",
             "winning_electoral_vote_number": 270,
             "advisor_url": "https://i.imgur.com/I8tCNit.png",
@@ -361,7 +362,7 @@ jet_data = {
 //#startcode
 
 
-corrr = '\n              <h2><span style="text-shadow: 2px 2px 0 black;">FOR THE SOUL OF THE NATION <style>    #.inner_window_question {     background: background: linear-gradient(185deg, rgb(228 228 228), #ffffff);      padding: 20px;     border-radius: 0px; /* changed to 0 */     min-height: 150px;   } </style> </span></h2><font id="wittyquote" size="4" color="white"><em><span style="text-shadow: 2px 2px 0 black;">“Let us not seek to satisfy our thirst for freedom by drinking from the cup of bitterness and hatred.” ― MLK Jr.<style>    #.inner_window_question {     background: background: linear-gradient(185deg, rgb(228 228 228), #ffffff);      padding: 20px;     border-radius: 0px; /* changed to 0 */     min-height: 150px;   } </style> </span></em></font>\n            ';
+corrr = '\n              <h2><span style="text-shadow: 2px 2px 0 black;">FOR THE SOUL OF THE NATION <style>    #.inner_window_question {     background: background: linear-gradient(185deg, rgb(228 228 228), #ffffff);      padding: 20px;     border-radius: 0px; /* changed to 0 */     min-height: 150px;   } </style> </span></h2><font id="wittyquote" size="4" color="white"><em><span style="text-shadow: 2px 2px 0 black;">“Let us not seek to satisfy our thirst for freedom by drinking from the cup of bitterness and hatred.” ― MLK Jr.<style>    #.inner_window_question {     background: background: linear-gradient(185deg, rgb(228 228 228), #ffffff);      padding: 20px;     border-radius: 0px; /* changed to 0 */     min-height: 150px;   } </style> </em></span></em></font>\n            ';
 
 
 nct_stuff.themes[nct_stuff.selectedTheme].coloring_title = "#547aab";
@@ -382,27 +383,27 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
 
   $("#music_player")[0].children[0].style.display="none"
   $("#music_player")[0].children[1].style.display="none"
-  
+
   document.getElementById("modLoadReveal").style.display="none"
   document.getElementById("modloaddiv").style.display="none"
-  
+
   musicBox = document.getElementById("music_player")
   musicBox.style.display=""
-  
+
   var trackSel;
   e = campaignTrail_temp
   e.selectedSoundtrack = 0
-  
+
   toTime = (seconds) => {
     var date = new Date(null);
     date.setSeconds(seconds);
     return date.toISOString().substr(11, 8);
   }
-  
+
   generateTime = () => {
       // Get the audio element
       var audio = document.getElementById("campaigntrailmusic");
-  
+
       timeTracker = document.createElement("div");
       timeTracker.style = `
         text-align:left;
@@ -417,11 +418,11 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       `
       $("#trackSelParent")[0].prepend(timeTracker);
       $("#trackSelParent")[0].prepend(document.createElement("br"));
-  
+
       // Create a new element to display the current position of the audio
       var positionDisplay = document.createElement("gg");
       positionDisplay.id = "position-display";
-  
+
       // Create a new slider element to change the time
       var timeSlider = document.createElement("input");
       timeSlider.type = "range";
@@ -431,13 +432,13 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       timeSlider.value = 0;
       timeSlider.style.width = "200px";
       timeSlider.id = "time-slider";
-  
+
       var pausePlay = document.createElement("button");
       pausePlay.id = "position-display";
       pausePlay.innerHTML = "<b>Pause</b>"
       pausePlay.style.width = "100%";
-  
-  
+
+
       pausePlay.addEventListener("click", event => {
         event.preventDefault();
         updatePositionDisplay();
@@ -451,11 +452,11 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
         event.target.innerHTML = "<b>Play</b>";
         return;
       })
-  
+
       var volumeLabel = document.createElement("gg");
       volumeLabel.id = "volume-label";
       volumeLabel.innerHTML = "<br><b>Volume: </b>"
-  
+
       var volumeSlider = document.createElement("input");
       volumeSlider.type = "range";
       volumeSlider.min = 0;
@@ -464,9 +465,9 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       volumeSlider.value = 0;
       volumeSlider.style.width = "200px";
       volumeSlider.id = "volume-slider";
-  
+
       volumeSlider.value = audio.volume;
-  
+
       timeTracker.appendChild(pausePlay);
       timeTracker.appendChild(document.createElement("br"));
       timeTracker.appendChild(document.createElement("br"));
@@ -474,37 +475,37 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       timeTracker.appendChild(timeSlider);
       timeTracker.appendChild(volumeLabel);
       timeTracker.appendChild(volumeSlider);
-  
+
       updatePositionDisplay();
-  
+
       //for (let i = 0; i < 10; i++)
       //timeTracker.append(document.createElement("br"));
-  
-  
+
+
       // Function to update the position display
       function updatePositionDisplay() {
         positionDisplay.innerHTML = "<b>Time:</b> " + toTime(audio.currentTime) + "<br>";
         timeSlider.value = audio.duration ? audio.currentTime / audio.duration : 0;
       }
-  
+
       // Function to change the time of the audio
       function changeTime() {
         positionDisplay.innerHTML = "<b>Time:</b> " + toTime(audio.currentTime) + "<br>";
         audio.currentTime = timeSlider.value * audio.duration;
       }
-  
+
       updateVolume = event => {
         audio.volume = event.target.value;
       }
-      
+
       // Update the position display and slider every second
       setInterval(updatePositionDisplay, 1000);
-  
+
       // Listen for changes to the time slider and change the time of the audio
       timeSlider.addEventListener("input", changeTime);
       volumeSlider.addEventListener("input", updateVolume)
   }
-  
+
   function newMusicPlayer() {
     trackSel = document.createElement("div");
     trackSel.id = "trackSelParent"
@@ -524,16 +525,16 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
     }
     z += "</div><br><br>"
     trackSel.innerHTML = z
-  
+
     // select correct song
-  
+
     musicBox.appendChild(trackSel);
     Array.from(document.getElementById("trackSel").children).filter(f=>{
       return f.tagName == "LABEL"
     }).map(f=>f.children[0])[0].checked = true
-  
+
     // set soundtrack changer
-  
+
     soundtrackSelector = document.getElementById("selectSoundtrack")
     soundtrackSelector.onchange = function() {
       for (i in soundtracks) {
@@ -545,9 +546,9 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       document.getElementById("trackSelParent").remove()
       newMusicPlayer()
     }
-  
+
     var matches = document.querySelectorAll('.trackSelector');
-  
+
     for (match in matches) {
       matches[match].onchange = function() {
         audio = $("#campaigntrailmusic")[0];
@@ -555,10 +556,10 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
         audio.currentTime = 0
       }
     }
-  
+
     musicBox.children[2].loop = false
     musicBox.children[2].src = soundtracks[e.selectedSoundtrack].tracklist[0].url
-  
+
     musicBox.children[2].onended = function() {
       console.log("next track")
       let selected = Number(document.querySelector('input[name="trackSelector"]:checked').value);
@@ -569,24 +570,24 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       //let selectedIndex = buttons.map(f=>f.children[0]).map(f=>f.checked)
       buttons[newSel].click()
     }
-  
+
     for (w = 0; w < 7; w++) {
       document.getElementById("trackSelParent").appendChild(document.createElement("br"))
     }
-    
+
     generateTime();
   }
-  
+
   clamp = function(a, max, min, overflow=true) {
     if (overflow) {
       return a > max ? min : a < min ? max : a;
     }
     return a > max ? max : a < min ? min : a;
   }
-  
-  
+
+
   // Track list
-  
+
   var soundtracks = {
     0: {
       name: "Battle for the Soul of the Nation",
@@ -622,8 +623,8 @@ document.head.innerHTML += "<style>#results_container {color:#ffffff;} .inner_wi
       ]
     }
   }
-  
+
   // Set up new music player
-  
+
   newMusicPlayer()
 //#endcode

@@ -49,7 +49,7 @@ function changeFavicon(src) {
   link.href = src;
 }
 
-changeFavicon("./static/showcase-fav.png");
+changeFavicon("./static/34starcircle-2.png");
 
 function choose(choices) {
   return choices[Math.floor(Math.random() * choices.length)];
