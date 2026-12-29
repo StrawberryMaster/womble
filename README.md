@@ -79,6 +79,10 @@ For example, this (tested on 2012 Redux) shows Romney unable to be selected:
 
 You may need to replace all instances of "Ted Kennedy" with the name your character uses and "Teddy Kennedy" with the name you want.
 
+### Candidate tooltips
+The [candidate tooltips](./codes/candidate_tooltips.js), as seen on *Things That Never Were* and *Duke*, serve to give you some context into the characters you are facing. The version here was rewritten for *Obamanation Deluxe*, and had their design adjusted to better match their old version here. It is also meant to be easily customizeable!
+![Candidate tooltips](./images/candidate_tooltips.png)
+
 ### Change turnout
 The [change turnout](./codes/changeturnout.js) function is a simple tool for changing the turnout of a state or the overall turnout of the election. It includes a single function, `changeTurnout()`, which takes a percentage as an argument and updates the turnout to that percentage. For example:
 ```javascript
