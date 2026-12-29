@@ -83,6 +83,19 @@ You may need to replace all instances of "Ted Kennedy" with the name your charac
 The [candidate tooltips](./codes/candidate_tooltips.js), as seen on *Things That Never Were* and *Duke*, serve to give you some context into the characters you are facing. The version here was rewritten for *Obamanation Deluxe*, and had their design adjusted to better match their old version here. It is also meant to be easily customizeable!
 ![Candidate tooltips](./images/candidate_tooltips.png)
 
+For examples on how you can do with the styling, this gives it a design similar to that of LBM:
+```css
+.ce-tooltip {
+	background: linear-gradient(180deg, #4b5d3f 0%, #24301c 100%);
+	border: 1px solid #7d9268;
+	box-shadow: 0px 6px 16px rgba(18, 26, 13, 0.45);
+}
+.ce-tooltip .ce-position { color: #d5e2c8; }
+.ce-tooltip .ce-name     { color: #ffffff; }
+.ce-tooltip .ce-desc     { color: #e8efe2; }
+.ce-tooltip img          { border: 1px solid rgba(213, 226, 200, 0.35); }
+```
+
 ### Change turnout
 The [change turnout](./codes/changeturnout.js) function is a simple tool for changing the turnout of a state or the overall turnout of the election. It includes a single function, `changeTurnout()`, which takes a percentage as an argument and updates the turnout to that percentage. For example:
 ```javascript
