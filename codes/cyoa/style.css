@@ -11,7 +11,6 @@ h1 {
     /* This will center the text horizontally */
 }
 
-
 table {
     width: 100%;
     border-collapse: collapse;
@@ -158,16 +157,12 @@ a:hover {
     border: 1px solid black;
 }
 
-
-
 .site-banner {
-    width: 60%;
-    /* Adjust as needed */
+    display: block;
+    width: 100%;
+    max-width: 720px;
     height: auto;
     border: 2px solid black;
-    /* Adds a black border */
-    display: inline-block;
-    /* Helps center the image */
 }
 
 .main-container {
@@ -186,8 +181,6 @@ a:hover {
     flex-direction: column;
     width: 80%;
 }
-
-
 
 .filters-container {
     text-align: center;
@@ -218,8 +211,6 @@ a:hover {
         /* Stack graphs on smaller screens */
     }
 }
-
-
 
 #selected-mods {
     display: none;
@@ -252,7 +243,6 @@ a:hover {
     background-color: #c0392b;
 }
 
-
 .search-results {
     display: none;
     position: absolute;
@@ -282,8 +272,6 @@ a:hover {
     /* Adjust this based on your design */
 }
 
-
-
 #mod-play-comparison-graph,
 #market-share-pie-chart,
 #cumulative-mod-plays-graph {
@@ -292,7 +280,6 @@ a:hover {
     padding: 10px;
     border-radius: 5px;
 }
-
 
 @media (max-width: 768px) {
     .graphs-container {
@@ -305,7 +292,6 @@ a:hover {
         /* optional, for some space between the graphs */
     }
 }
-
 
 /* Card game stuff here */
 #game-outer-container {
@@ -400,40 +386,96 @@ a:hover {
     /* Light red for right slots */
 }
 
-@media screen and (min-width: 768px) {
-    .blog {
-        margin-left: 300px;
-        margin-right: 300px;
-    }
+/* Blog layout & images */
+.blog {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+    box-sizing: border-box;
 }
 
+.blog img,
+#post-content img {
+    max-width: 100%;
+    height: auto;
+}
 
 .image-row {
     display: flex;
+    flex-wrap: nowrap;
     justify-content: center;
-}
-
-@media screen and (max-width: 768px) {
-    .image-row {
-        flex-direction: column;
-        align-items: center;
-    }
+    align-items: stretch;
+    gap: 18px;
+    margin: 24px 0;
 }
 
 .image-container {
-    margin: 0 10px;
+    flex: 1 1 0;
+    min-width: 0;
+    max-width: 100%;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
 }
 
 .image-container img {
-    height: 150px;
-    /* Adjust this value to set the height of your images */
-    width: auto;
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    max-height: 420px;
+    object-fit: contain;
+    margin: auto 0;
+    border: 1px solid #d5d5e0;
+    border-radius: 4px;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+    box-sizing: border-box;
+}
+
+.image-row:has(> .image-container:only-child) .image-container {
+    flex: 0 1 780px;
+}
+
+.image-row:has(> .image-container:only-child) .image-container img {
+    width: 100%;
+    height: auto;
+    max-height: 75vh;
+    object-fit: contain;
 }
 
 .image-caption {
+    margin-top: auto;
+    padding-top: 8px;
     font-style: italic;
-    font-size: 0.8em;
+    font-size: 0.875rem;
+    line-height: 1.4;
+    color: #444;
+    max-width: 48ch;
+}
+
+@media screen and (max-width: 767px) {
+    .blog {
+        padding: 0 14px;
+    }
+
+    .image-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .image-container,
+    .image-row:has(> .image-container:only-child) .image-container {
+        flex: none;
+        width: 100%;
+    }
+
+    .image-container img,
+    .image-row:has(> .image-container:only-child) .image-container img {
+        max-height: 75vh;
+    }
 }
 
 .code {
