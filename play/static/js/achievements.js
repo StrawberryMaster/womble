@@ -674,6 +674,9 @@ async function fetchAndExtractSingleModMetadata(modName) {
   }
 
   const isCustom = typeof customMods !== "undefined" && customMods instanceof Set && customMods.has(modName);
+  const repoMod = window.repoModsByValue instanceof Map
+    ? window.repoModsByValue.get(modName)
+    : null;
 
   const loadPromise = (async () => {
     if (isCustom) {
@@ -685,7 +688,7 @@ async function fetchAndExtractSingleModMetadata(modName) {
     }
 
     const safeFileName = modName.replace(/:/g, " -");
-    const res = await fetch(`../static/mods/${safeFileName}_init.js`);
+    const res = await fetch(repoMod ? repoMod.code1 : `../static/mods/${safeFileName}_init.js`);
     if (!res.ok) return null;
     return await res.text();
   })();
