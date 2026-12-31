@@ -81,15 +81,43 @@ async function getModMetadata(modName) {
 
   const repoMod = repoModsByValue.get(modName);
 
-  // otherwise, perform standard fetch from server
+  // otherwise, perform standard fetch from server (psst, this is shared with achievements.js)
   try {
-    const res = await fetch(repoMod ? repoMod.code1 : `./static/mods/${modName}_init.html`);
-    if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
-    const rawModText = await res.text();
-    const modText = repoMod ? normalizeRepoModCode(rawModText) : rawModText;
+    window.inFlightModMetadata = window.inFlightModMetadata instanceof Map
+      ? window.inFlightModMetadata
+      : new Map();
 
-    const temp = extractElectionDetails(modText, modName);
-    extractModMetadata(modText, modName);
+    let rawPromise = window.inFlightModMetadata.get(modName);
+    let ownsPromise = false;
+
+    if (!rawPromise) {
+      ownsPromise = true;
+      const safeFileName = modName.replace(/:/g, " -");
+      rawPromise = (async () => {
+        const res = await fetch(`../static/mods/${safeFileName}_init.js`);
+        if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
+        return await res.text();
+      })();
+      window.inFlightModMetadata.set(modName, rawPromise);
+    }
+
+    let rawModText;
+    try {
+      rawModText = await rawPromise;
+    } finally {
+      if (ownsPromise) {
+        window.inFlightModMetadata.delete(modName);
+      }
+    }
+
+    if (!rawModText) {
+      throw new Error(`Empty response for ${modName}`);
+    }
+
+    const temp = extractElectionDetails(rawModText, modName);
+    if (!window.loadedMetadataMods?.has(modName)) {
+      extractModMetadata(rawModText, modName);
+    }
 
     let imageUrl = "";
     let description = "";
