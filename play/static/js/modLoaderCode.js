@@ -94,7 +94,7 @@ async function getModMetadata(modName) {
       ownsPromise = true;
       const safeFileName = modName.replace(/:/g, " -");
       rawPromise = (async () => {
-        const res = await fetch(`../static/mods/${safeFileName}_init.js`);
+        const res = await fetch(`./static/mods/${safeFileName}_init.js`);
         if (!res.ok) throw new Error(`HTTP error! status: ${res.status}`);
         return await res.text();
       })();
