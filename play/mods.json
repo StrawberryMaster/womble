@@ -11,7 +11,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -25,7 +25,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical"
       ]
     },
     {
@@ -39,7 +39,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -53,7 +53,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Althist", "Restored"
       ]
     },
     {
@@ -71,7 +71,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical"
       ]
     },
     {
@@ -85,7 +85,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical", "International"
       ]
     },
     {
@@ -99,7 +99,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical", "International"
       ]
     },
     {
@@ -117,7 +117,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -131,7 +131,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -145,7 +145,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -159,7 +159,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -173,7 +173,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -187,7 +187,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -201,7 +201,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -215,7 +215,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -229,7 +229,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical"
       ]
     },
     {
@@ -243,7 +243,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -257,7 +257,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -271,7 +271,7 @@
         }
       ],
       "tags": [
-        "Featured"
+        "Althist"
       ]
     },
     {
@@ -285,7 +285,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -299,7 +299,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -313,7 +313,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical", "Funny"
       ]
     },
     {
@@ -331,7 +331,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist", "Funny"
       ]
     },
     {
@@ -345,7 +345,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -359,7 +359,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -368,7 +368,7 @@
       "code1": "../mods/restored/1993_init.js",
       "code2": [],
       "tags": [
-        "Restored"
+        "Restored", "Funny"
       ]
     },
     {
@@ -382,7 +382,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "International"
       ]
     },
     {
@@ -396,7 +396,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -410,7 +410,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "International", "Funny"
       ]
     },
     {
@@ -428,7 +428,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -442,7 +442,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Althist"
       ]
     },
     {
@@ -456,7 +456,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -470,7 +470,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "Funny"
       ]
     },
     {
@@ -484,7 +484,7 @@
         }
       ],
       "tags": [
-        "Featured"
+        "Restored", "Althist"
       ]
     },
     {
@@ -498,7 +498,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Restored", "International", "Althist"
       ]
     },
     {
@@ -512,7 +512,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "International", "Historical"
       ]
     },
     {
@@ -526,7 +526,7 @@
         }
       ],
       "tags": [
-        "Others", "State"
+        "State"
       ]
     },
     {
@@ -540,7 +540,7 @@
         }
       ],
       "tags": [
-        "Others", "State"
+        "State"
       ]
     },
     {
@@ -554,7 +554,7 @@
         }
       ],
       "tags": [
-        "Restored"
+        "Restored", "International", "Funny"
       ]
     },
     {
@@ -568,7 +568,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -582,7 +582,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -596,7 +596,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical"
       ]
     },
     {
@@ -610,7 +610,7 @@
         }
       ],
       "tags": [
-        "Featured"
+        "Restored", "Althist"
       ]
     },
     {
@@ -624,7 +624,7 @@
         }
       ],
       "tags": [
-        "Others"
+          "State", "Historical"
       ]
     },
     {
@@ -638,7 +638,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "International", "Althist"
       ]
     },
     {
@@ -652,7 +652,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -666,7 +666,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist", "Funny"
       ]
     },
     {
@@ -680,7 +680,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -694,7 +694,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Althist"
       ]
     },
     {
@@ -708,7 +708,7 @@
         }
       ],
       "tags": [
-        "Others"
+        "Historical", "State"
       ]
     }
   ]
