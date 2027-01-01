@@ -518,7 +518,7 @@
     {
       "value": "2026MI",
       "text": "2026 Michigan Senate",
-      "code1": "../mods/restored/2026MI_init.js",
+      "code1": "../mods/others/2026MI_init.js",
       "code2": [
         {
           "ticket": "El-SayedParty",
@@ -532,7 +532,7 @@
     {
       "value": "2026 SC Senate",
       "text": "2026 South Carolina Senate",
-      "code1": "../mods/restored/2026%20SC%20Senate_init.js",
+      "code1": "../mods/others/2026%20SC%20Senate_init.js",
       "code2": [
         {
           "ticket": "AndrewsDemocrats",
